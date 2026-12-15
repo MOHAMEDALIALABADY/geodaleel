@@ -41,7 +41,9 @@ describe('Esri worldwide', () => {
   })
   it('times own steps at real chapters, in order', () => {
     const own = esriVideos.filter((v) => v.how === 'stops')
-    expect(own.length).toBeGreaterThan(30)
+    // A video leaves this group when someone reads or views it in full, so guard the total instead.
+    expect(esriVideos.filter((v) => v.how).length).toBeGreaterThan(100)
+    expect(own.length).toBeGreaterThan(0)
     for (const v of own) v.own!.forEach((s, i) => {
       expect(v.chapters.map((c) => c[0]), v.id).toContain(s.at)
       expect(s.ar && s.en, v.id).toBeTruthy()
