@@ -291,6 +291,13 @@ legend small { display: block; font-weight: 400; }
 .strip { display: flex; flex-wrap: wrap; gap: 0.55rem; }
 .strip a { border-radius: 50%; }
 .strip a:hover .flag { box-shadow: 0 0 0 3px var(--green); }
+.flagchips { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 1rem 0; }
+.flagchips button { display: inline-flex; align-items: center; gap: 0.4rem; background: var(--sheet); border: 1px solid var(--line); border-radius: 8px; padding: 0.25rem 0.65rem; font-size: 0.92rem; }
+.flagchips button:hover { border-color: var(--green); }
+.flagchips [aria-pressed='true'] { background: var(--green); color: var(--green-ink); border-color: var(--green); }
+.block > h2 + .cards { margin-top: 1rem; }
+.region > .bar { margin-bottom: 0.4rem; }
+.region h2 { font-size: 1.3rem; }
 .region { margin-top: 2rem; }
 .region .cards { margin-top: 0.8rem; }
 .flags { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 210px), 1fr)); gap: 0.6rem; margin-top: 0.8rem; }
@@ -356,6 +363,8 @@ legend small { display: block; font-weight: 400; }
   .filters input { grid-column: 1 / -1; }
 }
 @media (max-width: 560px) {
+  .swipe, .flagchips { flex-wrap: nowrap; overflow-x: auto; padding-bottom: 0.5rem; }
+  .swipe a, .flagchips button { flex: none; }
   .stats { grid-template-columns: 1fr 1fr; }
   .search-box { flex-direction: column; }
   .roi form { grid-template-columns: 1fr; }

@@ -93,7 +93,7 @@ lA-Vlghh9AY|webmap|رفع البيانات وتنسيقها في ArcGIS Online
 i6WjKCkYGFk|ai|مقدمة إلى مساعدات الذكاء الاصطناعي
 MYxQOAgMixw|utility|مقدمة إلى Utility Network
 956vNypziz0|publish|النشر على الويب
-LXkcGSU4nDw|overlay|التحليل المكاني مع ArcGIS Pro
+LXkcGSU4nDw|network|الوصول إلى المدارس بالنقل العام
 99cH1LEwntA|webmap|محتوى جاهز للاستخدام
 RIPUAvt0Y98|imagery|إدارة الصور وتحليلها
 c6FiHN61YpY|deep|التعلّم العميق

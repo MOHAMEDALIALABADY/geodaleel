@@ -1,4 +1,6 @@
 import { describe, expect, it } from 'vitest'
+import { themes } from '../src/content/themes'
+import { topics } from '../src/lib/data'
 import { workflows, workflowById } from '../src/content/workflows'
 import { countries, countryById, esriVideos, flagUrl, noChannel, parseTime, successor } from '../src/lib/world'
 import { tour } from '../src/pages/World'
@@ -25,8 +27,20 @@ describe('Esri worldwide', () => {
       if (i) expect(s).toBeGreaterThan(v.chapters[i - 1][0])
     })
   })
+  it('puts every workflow and library topic in exactly one theme', () => {
+    expect(themes.flatMap((x) => x.flows).sort()).toEqual(workflows.map((f) => f.id).sort())
+    expect(themes.flatMap((x) => x.topics).sort()).toEqual(topics.map((x) => x.id).sort())
+  })
+  it('times steps from reading inside the video, in order', () => {
+    const went = esriVideos.filter((v) => v.how === 'read' || v.how === 'seen')
+    expect(went.length).toBeGreaterThan(30)
+    for (const v of went) v.own!.forEach((s, i) => {
+      expect(s.at, v.id).toBeLessThan(v.seconds)
+      if (i) expect(s.at, v.id).toBeGreaterThan(v.own![i - 1].at)
+    })
+  })
   it('times own steps at real chapters, in order', () => {
-    const own = esriVideos.filter((v) => v.own)
+    const own = esriVideos.filter((v) => v.how === 'stops')
     expect(own.length).toBeGreaterThan(30)
     for (const v of own) v.own!.forEach((s, i) => {
       expect(v.chapters.map((c) => c[0]), v.id).toContain(s.at)

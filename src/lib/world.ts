@@ -13,8 +13,12 @@ export interface EsriVideo {
   seconds: number
   year: number
   chapters: [number, string][]
-  /** Steps taken from the video's own chapters. Present only where the chapters describe a task. */
+  /** The video's own steps, with their times. Missing where we have only the title and description. */
   own?: (L & { at: number })[]
+  /** Where own steps came from: the chapter list, the full transcript, or frames of the video. */
+  how?: 'stops' | 'read' | 'seen'
+  /** The speaker's own advice. */
+  tip?: L
 }
 export interface Country extends L { cc: string; region: Region; lang: L; channels: string[]; note?: L }
 export type Region = 'arab' | 'afri' | 'asia' | 'euro' | 'amer'

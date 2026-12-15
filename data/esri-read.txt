@@ -1,0 +1,414 @@
+# Steps written after going through the video itself. "read": its full transcript. "seen": frames across the video, when it has no captions.
+# @id|read or seen, then second|Arabic|English. A line starting with ! is the speaker's own advice or warning.
+@VSz6x5H20hI|seen
+19|جهّز المشروع الأصلي: خريطة ومشهد ثلاثي الأبعاد متجاوران بخلفية World Imagery.|Prepare the source project: a map and a 3D scene side by side on World Imagery.
+32|أضف Bookmarks للمناطق التي ستعود إليها.|Add bookmarks for areas you will return to.
+44|راجع من Catalog الخرائط والأدوات وقاعدة البيانات التي ستدخل في القالب.|Check in Catalog which maps, toolboxes and database will go into the template.
+57|من تبويب Share اختر Project Template واكتب الاسم والملخص.|On the Share tab choose Project Template and fill in name and summary.
+69|أضف الوسوم وحدد من تشاركه، ثم اضغط Analyze.|Add tags, choose who to share with, then press Analyze.
+82|تأكد أن الرسائل بلا أخطاء ثم أنشئ القالب.|Confirm there are no errors, then create it.
+94|افتح صفحة القالب في ArcGIS Online وأضف وصفًا.|Open the template’s page in ArcGIS Online and add a description.
+107|ابدأ مشروعًا جديدًا من Portal واختر القالب.|Start a new project from Portal and pick the template.
+131|تأكد أن الخرائط والمجلدات ظهرت كما صممتها.|Check the maps and folders came through as designed.
+@_4njTwjlrQs|seen
+58|اعرف موقع ArcGIS Pro بين برامج سطح المكتب والبوابة والخادم.|See where Pro sits among desktop, portal and server.
+94|راجع ما يميزه: 64 بت، وعدة خرائط وتخطيطات، وعمل ثنائي وثلاثي الأبعاد معًا.|Review what sets it apart: 64-bit, many maps and layouts, 2D and 3D together.
+167|استورد خرائطك القديمة mxd وsxd و3dd بأمر Import Map.|Bring in old mxd, sxd and 3dd files with Import Map.
+203|تعرّف على الشريط واللوحات Panes.|Learn the ribbon and panes.
+240|افهم محتوى المشروع: خرائط واتصالات وأدوات وأنماط وقاعدة افتراضية.|Understand what a project holds: maps, connections, tools, styles and a default geodatabase.
+349|في العرض العملي افتح الخرائط من Catalog.|In the demo, open maps from Catalog.
+422|حوّل الخريطة إلى مشهد ثلاثي الأبعاد واعرضهما متجاورين بـLink Views.|Convert the map to a 3D scene and view both with Link Views.
+@sxdtwLXw42Q|seen
+32|راجع المتصفح القديم: الخلفيات وأدوات التحليل.|Look at the classic viewer: basemaps and analysis.
+87|افتح المتصفح الجديد: الشريط الداكن للمحتوى، والفاتح للإعدادات.|Open the new viewer: dark bar for content, light bar for settings.
+142|أضف طبقة نقاط وفعّل Clustering لتجميعها.|Add a point layer and turn on clustering.
+197|أنشئ Filter بحسب قيمة حقل، وسترى التجميع يتغير فورًا.|Create a filter on a field value and watch the clusters change.
+252|قارن قيمتين بنمط Compare A to B واختر تدرج الألوان.|Compare two values with Compare A to B and choose the colour ramp.
+307|اضبط النافذة المنبثقة واختر الحقول الظاهرة.|Configure the pop-up and pick the fields.
+362|اجمع الطبقات المتشابهة في مجموعة واحدة.|Group related layers.
+417|استخدم نمط Predominant Category لإظهار الفئة الغالبة.|Use Predominant Category to show the leading class.
+527|اكتب تسمية للتجميع بتعبير Arcade مخصص.|Label the clusters with a custom Arcade expression.
+582|حسّن الخلفية بدمج الطبقات Blending بوضع Multiply.|Improve the basemap with Multiply blending.
+@tzy-Iw_3b7M|seen
+77|من SketchUp صدّر المبنى بأمر Export ثم 3D Model.|In SketchUp export the building with Export, then 3D Model.
+106|افتح مشهدًا في ArcGIS Pro.|Open a scene in ArcGIS Pro.
+136|أضف إلى المشهد طبقة Multipatch من قاعدة بيانات المشروع.|Add a multipatch layer from the project geodatabase.
+166|من Create Features حمّل النموذج وراجع ارتفاعه وعرضه وعمقه.|In Create Features load the model and check its height, width and depth.
+195|ضع المبنى على الأرض الحقيقية وعدّله بـMove وRotate وScale.|Place it on its real plot and adjust with Move, Rotate and Scale.
+225|انشره طبقة مشهد بأمر Share As Web Layer.|Publish it as a scene layer with Share As Web Layer.
+284|افتح ArcGIS Urban وأنشئ نموذجًا حضريًا جديدًا بقالب فارغ.|Open ArcGIS Urban and create a new urban model from the empty template.
+314|أنشئ Project داخل Urban واملأ بياناته وتواريخه.|Create a project in Urban and fill in its details and dates.
+344|اعرض المبنى ضمن السيناريو في موقعه من المدينة.|View the building in its scenario within the city.
+@8bEgg3Vp-EY|seen
+46|اعرف أدوات الحل، وأولها ArcGIS Field Maps.|Know the tools used, starting with ArcGIS Field Maps.
+76|ابحث عن عمود الإنارة برقمه في مركز العمليات.|Find the street light by its number in the operations centre.
+105|شغّل أداة توزيع الفنيين: ترتبهم حسب الزمن والمسافة والمهام المفتوحة، ثم أنشئ مهمة الصيانة.|Run the dispatch tool, which ranks technicians by time, distance and open tasks, then create the maintenance task.
+134|للمهام المجدولة شغّل تحسين المسارات.|For planned work run the route optimisation.
+164|راجع ترتيب الزيارات وزمن القيادة لكل فني ثم اعتمد الخطة.|Review visit order and driving time per technician, then approve.
+193|يفتح الفني خريطة المهام من هاتفه في Field Maps.|The technician opens the task map in Field Maps.
+251|يصوّر العمل ويسجل النتيجة وما تم تنفيذه.|They photograph the work and record the result.
+310|يراجع المشرف الصور والبيانات ثم يغلق المهمة.|The supervisor checks photos and data, then closes the job.
+@BcPCvdAlw-M|seen
+5|اعرض خطي حافتي الطريق في الخريطة.|Show the two road edge lines.
+13|افتح أداة Feature Vertices To Points.|Open Feature Vertices To Points.
+22|اختر طبقة حواف الطريق مدخلًا وشغّل الأداة.|Choose the road edges as input and run it.
+39|ستظهر نقاط عند رؤوس الخطين، وبها تلتصق أثناء الرسم.|Points appear at the vertices, to snap to while drawing.
+47|ابدأ التحرير واختر طبقة خط المنتصف.|Start editing and pick the centreline layer.
+64|استخدم Midpoint بين كل نقطتين متقابلتين وكرر على طول الطريق.|Use Midpoint between each facing pair and repeat along the road.
+90|أوقف العرض المساعد وراجع الخط الناتج.|Turn off the helpers and review the line.
+!الفيديو على ArcMap القديم. في ArcGIS Pro توجد أداة Midpoint نفسها ضمن أدوات إنشاء المعالم.|The video uses old ArcMap. ArcGIS Pro has a Midpoint method among its construction tools too.
+@0XVce1jiT4s|read
+11|افتح خريطتك في Map Viewer واختر Basemap تخدم بياناتك.|Open your map in Map Viewer and choose a basemap that suits the data.
+33|حدد الطبقة وافتح إعدادات Pop-ups.|Select the layer and open its pop-up settings.
+47|اختصر العنوان واحذف ما يكرر اسم الطبقة.|Shorten the title and drop what repeats the layer name.
+55|أبقِ ثلاثة حقول مفيدة فقط.|Keep only three useful fields.
+66|من Edit حدد المعلم وأرفق صورته.|In Edit select a feature and attach its photo.
+100|أضف ظلًا من قائمة Effects لإبراز النقاط.|Add a drop shadow from Effects to lift the points.
+115|احفظ الخريطة.|Save the map.
+@2bQ6kf2nkGc|read
+11|افهم الفرق: User Type يحدد الإمكانات، وRole يحدد الأعمال المسموحة.|Know the difference: user type sets capabilities, role sets permitted actions.
+42|افتح المؤسسة واضغط Invite members.|Open the organisation and press Invite members.
+54|أضف شخصًا يدويًا، أو مجموعة بملف CSV تنزّل قالبه من النظام.|Add one person by hand, or many by CSV using the system’s template.
+67|اكتب الاسم والبريد، وسيُولَّد اسم المستخدم آليًا.|Enter name and email; the username is generated.
+86|اختر User Type.|Choose the user type.
+97|اختر الدور: Publisher ينشئ ويشارك دون صلاحيات إدارية.|Choose the role: a Publisher creates and shares without admin rights.
+133|اضبط الخصائص الإضافية ثم راجع الملخص.|Set extra properties, then review the summary.
+151|أضف الأعضاء.|Add the members.
+159|عند مغادرة عضو انقل محتواه إلى غيره قبل حذفه.|When someone leaves, move their content to another member before deleting.
+!انقل محتوى العضو قبل حذف حسابه.|Transfer a member’s content before you delete the account.
+@4-H9OglQ4Bw|read
+47|افتح Filter على طبقة الآبار وأضف شرطًا.|Open the filter on the wells layer and add an expression.
+53|اجعل الشرط: النترات أكبر من 50 ملغ/لتر، وهو الحد المسموح لمياه الشرب في الدنمارك.|Set nitrate above 50 mg/l, the drinking water limit in Denmark.
+72|اعرض طبقة حقول القمح وهي مضلعات.|Show the wheat field polygons.
+120|افتح Analysis ثم Tools.|Open Analysis, then Tools.
+128|من Manage Data اختر Overlay Layers.|Under Manage Data choose Overlay Layers.
+143|اجعل الآبار المدخل والحقول طبقة التراكب.|Use the wells as input and the fields as overlay.
+159|اختر طريقة التقاطع Intersect.|Choose Intersect.
+169|سمِّ الناتج وأضف الأحرف الأولى من اسمك إن كنتم مجموعة.|Name the output, adding your initials if you work in a group.
+214|راجع تكلفة الرصيد Credits قبل التشغيل.|Check the credit cost before running.
+224|شغّل التحليل ثم أضف الناتج إلى الخريطة.|Run it, then add the result to the map.
+!اعرف تكلفة الرصيد قبل تشغيل أي تحليل، واسأل المدير عند الشك.|Check the credit cost before any analysis and ask your administrator if unsure.
+@8O578ASIq1o|read
+17|أنشئ طبقة فارغة بحقولها كما تفعل لخريطة ثنائية.|Create an empty layer with its fields, as for a 2D map.
+24|افتح الطبقة من صفحتها في Scene Viewer.|Open the layer in Scene Viewer from its item page.
+31|غيّر الخلفية إلى Imagery Hybrid لترى التضاريس.|Switch to Imagery Hybrid to see the terrain.
+39|اضغط Edit وضع النقطة في موقعها واملأ بياناتها.|Press Edit, place the point and fill in its attributes.
+103|كرر ذلك لبقية المواقع.|Repeat for the other sites.
+117|احفظ المشهد وانتقل إلى التنسيق.|Save the scene and go to styling.
+124|استخدم رمزًا خاصًا وفعّل التسميات وCallout ليبقى الرمز مرتبطًا بمكانه.|Use your own symbol, labels and callouts so it stays tied to its place.
+142|جرّب Line of Sight من نقطة مراقبة إلى عدة أهداف.|Try Line of Sight from an observer to several targets.
+@980OEnnKQug|read
+98|افتح نتائج Survey123 في Map Viewer.|Open the Survey123 results in Map Viewer.
+105|احفظ نسخة من الخريطة في محتواك.|Save the map to your content.
+137|الطريقة الأسرع: افتح الجدول ثم معلومات الحقل، وستجد الانحراف المعياري في الأسفل.|Quickest way: open the table, then field information; standard deviation is at the bottom.
+183|للتحليل افتح Tools ثم Summarize Data ثم Summarize Within.|For analysis open Tools, Summarize Data, then Summarize Within.
+229|ارسم مضلعًا حول المنطقة إن لم تكن لديك طبقة حدود.|Draw an area if you have no boundary layer.
+258|اختر حقلًا رقميًا.|Choose a numeric field.
+286|حدد الإحصاءات المطلوبة، ومنها Standard Deviation.|Tick the statistics, including standard deviation.
+347|افتح جدول الناتج واقرأ القيمة للمضلع كله.|Open the result table and read the value for the whole area.
+400|أعد التحليل بخلايا سداسية Hexagon وحدد حجمها.|Run again with hexagon bins and set their size.
+466|قارن قيمة كل خلية في الجدول.|Compare each cell’s value in the table.
+!اضبط حجم الخلية بحسب تباعد نقاطك: 30 مترًا تناسب موقعًا صغيرًا لا مدينة.|Match bin size to your spacing: 30 m suits a small site, not a city.
+@B4pAP67UUJw|read
+50|ابحث عن الخريطة الجاهزة وافتحها في Map Viewer.|Find the ready map and open it in Map Viewer.
+67|سجّل الدخول واحفظ نسخة باسمك عبر Save As.|Sign in and keep your own copy with Save As.
+102|تنقّل وكبّر بالأزرار أو العجلة أو Shift مع السحب.|Move and zoom with buttons, wheel or Shift and drag.
+136|افتح Layers وراجع الطبقات والخلفية.|Open Layers and review layers and basemap.
+187|أضف Filter يعرض دولة واحدة.|Add a filter that shows one country.
+233|عدّل النمط ليظهر الحد الخارجي فقط.|Change the style to show only the outline.
+300|أضف طبقة الأنهار وغيّر لونها.|Add the rivers layer and change its colour.
+427|اعرض السكان بدوائر يكبر حجمها مع العدد.|Show population as circles that grow with the number.
+@ESdA4ihlsY8|read
+60|ارفع ملفًا مضغوطًا فيه صور تحمل إحداثياتها.|Upload a zip of geotagged photos.
+106|أنشئ منها طبقة نقاط مستضافة.|Turn it into a hosted point layer.
+126|من Data أضف حقلًا رقميًا لرقم المرفق.|In Data add an integer field for the attachment ID.
+155|احسب الحقل بتعبير Arcade يقرأ رقم أول مرفق.|Calculate it with an Arcade expression that reads the first attachment.
+205|افتح الطبقة في الخريطة ونسّقها بحسب الموقع.|Open the layer in a map and style it by location.
+276|افتح إعدادات النافذة المنبثقة وأضف تعبيرًا.|Open the pop-up settings and add an expression.
+292|ركّب الرابط من ثلاثة أجزاء: عنوان الخدمة، ثم رقم المعلم، ثم رقم المرفق.|Build the link in parts: service address, feature ID, attachment ID.
+422|اختبر الناتج وافتح الرابط في المتصفح.|Test the output and open the link.
+450|أخفِ بقية الحقول وأضف صورة يكون رابطها هو التعبير.|Hide other fields and add an image whose link is the expression.
+474|اضغط نقطة: تظهر الصورة مباشرة.|Click a point: the photo shows directly.
+@EzLdobwxTd4|read
+10|من Design ثم Theme اختر الألوان، أو أنشئ سمة خاصة.|In Design, then Theme, choose colours or make your own theme.
+37|أضف فقرة افتتاحية بزر + وحدد نوع النص.|Add an opening paragraph with + and set the text type.
+60|أضف خريطة من محتواك، وستبقى تفاعلية للقارئ.|Add a map from your content; it stays interactive.
+90|أضف صورة 360 درجة من الموقع.|Add a 360-degree photo of the site.
+107|أضف Infographic يلخص رقمًا مهمًا.|Add an infographic with a key figure.
+136|اختم بلوحة أو تطبيق تفاعلي فيه بيانات حديثة.|End with a live dashboard or app.
+@GDDqXJ841EE|read
+43|اضغط Add element واختر List.|Press Add element and choose List.
+51|اختر مصدر البيانات من الخريطة.|Choose the data from the map.
+78|صفِّ السجلات إن لزم، وحدد العدد والترتيب.|Filter if needed, and set the count and sort order.
+103|من إعدادات القائمة أدرج الحقول داخل النص ونسّقها.|In the list settings insert fields into the text and format it.
+132|فعّل البحث إن كانت القائمة طويلة.|Turn on search for long lists.
+140|أعطِ كل عنصر اسمًا واضحًا من General.|Give each element a clear name in General.
+155|من Actions فعّل Filter وPan وZoom على الخريطة.|In Actions turn on filter, pan and zoom for the map.
+193|اضبط محدد الفئة بالطريقة نفسها.|Set the category selector the same way.
+230|لربط طبقتين مختلفتين حدد الحقل المشترك في كل طبقة.|To link two layers, name the matching field in each.
+269|فعّل الإجراء من الرسم البياني أيضًا.|Add an action from the chart too.
+!سمِّ عناصر اللوحة بوضوح قبل ضبط Actions، وإلا صعب التفريق بينها.|Name elements clearly before setting actions, or you will not tell them apart.
+@HGYJSRv16WM|read
+25|من Add اختر Add layer from file واسحب shapefile أو CSV أو GeoJSON.|From Add choose Add layer from file and drop a shapefile, CSV or GeoJSON.
+50|أنشئ طبقة مستضافة وحدد الاسم والمجلد.|Create a hosted layer and set its name and folder.
+73|غيّر الخلفية من Basemap.|Change the basemap.
+94|افتح Styles وجرّب الموقع أو الخريطة الحرارية أو نمطًا بحسب حقل.|Open Styles and try location, heat map or a field-based style.
+123|جرّب Clustering أو Binning للنقاط الكثيرة.|Try clustering or binning for many points.
+157|أضف طبقة من Living Atlas وصفِّ النتائج بمنطقتك.|Add a Living Atlas layer and filter to your region.
+198|إن ظهرت الطبقة رمادية فعدّل Visible range.|If a layer is greyed out, adjust its visible range.
+262|رتّب الطبقات واجعل النقاط في الأعلى، ثم خفف شفافية الأنهار.|Put points on top and soften the rivers with transparency.
+292|أضف Filter يعرض النوع الذي يهمك.|Add a filter for the type you need.
+334|غيّر الرمز من مكتبة الرموز بالبحث عن اسمه.|Change the symbol by searching the library.
+364|احفظ الخريطة بعنوان.|Save the map with a title.
+@LXkcGSU4nDw|read
+32|حمّل بيانات النقل العام بصيغة GTFS.|Get public transport data in GTFS format.
+40|أنشئ شبكة نقل عام بأدوات GTFS في Pro.|Build a transit network with the GTFS tools in Pro.
+68|افتح أداة Closest Facility.|Open Closest Facility.
+79|اجعل المدارس Facilities والمنازل Incidents.|Set schools as facilities and homes as incidents.
+94|حدد وقت الوصول 8:45 صباحًا ليُستخدم جدول الحافلات الصحيح.|Set arrival at 8:45 a.m. so the right timetable is used.
+120|اقرأ النتيجة: أقرب مدرسة لكل منزل وزمن الوصول إليها.|Read the result: each home’s most accessible school and travel time.
+190|قارنها بحدود النطاق الرسمي واكتشف التعارض.|Compare with official zones and find the mismatches.
+290|ارسم نطاقات بديلة مبنية على الوصول.|Draw alternative zones based on access.
+365|درّب Forest-based Classification and Regression للتنبؤ بالتصنيف الجديد.|Train Forest-based Classification and Regression to predict the new rating.
+403|اقرأ أهمية كل متغير قبل الاعتماد على النتيجة.|Read variable importance before trusting the result.
+@NzkwTV8MTwM|read
+18|أنشئ نموذجًا جديدًا من الصفر أو من قالب.|Create a new survey from blank or a template.
+34|اكتب عنوان النموذج.|Give the survey a title.
+42|أضف سؤال نص متعدد الأسطر ثم سؤالًا رقميًا.|Add a multiline text question, then a number.
+52|أضف قائمة منسدلة بخيارات محددة.|Add a dropdown with set choices.
+67|أضف سؤال الموقع، وستُحفظ الإجابات في طبقة.|Add the location question; answers are stored in a layer.
+78|أضف سؤال الصورة.|Add a photo question.
+90|أضف التسجيل الصوتي والتاريخ عند الحاجة.|Add audio and date if needed.
+110|حسّن الشكل من Appearance.|Improve the look in Appearance.
+124|ابحث عن الطبقة في مجلد النموذج وأضفها إلى خريطة.|Find the layer in the survey’s folder and add it to a map.
+@O2Mwyhq8wE0|read
+25|أنشئ مشروعًا جديدًا، ومعه قاعدة بياناته.|Create a project, which brings its own geodatabase.
+111|اضبط نظام إحداثيات الخريطة على نظام المسح لديك.|Set the map’s coordinate system to your survey’s.
+133|أضف ورقة إكسل من Add Data.|Add the Excel sheet with Add Data.
+164|افتح الجدول وتأكد من رقم المخطط وترتيب الرؤوس والإحداثيات.|Open the table and check plan number, vertex order and coordinates.
+179|حوّل الورقة بأداة Excel To Table ليُضاف حقل OBJECTID.|Convert it with Excel To Table so it gains an OBJECTID.
+243|من الجدول اختر Display XY Data وحدد حقلي X وY والنظام.|From the table choose Display XY Data and set X, Y and the system.
+315|شغّل Points To Line.|Run Points To Line.
+339|اجعل Line Field رقم المخطط، وSort Field ترتيب الرأس، وفعّل Close Line.|Set Line Field to the plan number, Sort Field to vertex order, and tick Close Line.
+436|حوّل الخطوط إلى مضلعات بـFeature To Polygon.|Turn lines into polygons with Feature To Polygon.
+506|راجع المساحة والطول في الجدول.|Check area and length in the table.
+596|أظهر المساحة تسميةً وقرّبها بتعبير.|Label the area, rounded with an expression.
+643|صدّر إلى Shapefile في مجلد عند الحاجة.|Export to a shapefile in a folder if needed.
+707|أغلق المشروع قبل ضغط الملف، وإلا بقي مقفلًا.|Close the project before zipping, or the file stays locked.
+!لا تضع مسافات أو رموزًا في أسماء الجداول، وأغلق المشروع قبل نسخ Shapefile.|No spaces or symbols in table names, and close the project before copying the shapefile.
+@P60DjV0HWew|read
+106|تأكد أن الطبقتين في قاعدة البيانات الجغرافية نفسها.|Make sure both layers are in the same geodatabase.
+138|تأكد أن لهما نظام الإحداثيات نفسه.|Make sure they share one coordinate system.
+172|أضف Global IDs إلى الطبقة التي ستحمل القواعد.|Add Global IDs to the layer that will hold the rules.
+222|افتح Data Design ثم Attribute Rules.|Open Data Design, then Attribute Rules.
+233|أضف قاعدة حساب للإحداثي الشرقي بتعبير يقرأ الهندسة.|Add a calculation rule for easting that reads the geometry.
+271|فعّلها عند الإضافة والتعديل.|Trigger it on insert and update.
+298|كررها للإحداثي الشمالي.|Repeat for northing.
+335|احفظ وأضف نقطة للاختبار.|Save and add a test point.
+376|أضف قاعدة تحسب المسافة إلى أقرب طريق ضمن نصف قطر بحث متزايد.|Add a rule for distance to the nearest road, searching in growing radii.
+481|أضف قاعدة تجلب رقم ذلك الطريق.|Add a rule that brings in that road’s number.
+570|حرّك نقطة وتأكد أن القيم تتحدث.|Move a point and check the values update.
+608|اختبر الكمية بأداة Append مع بيانات أكثر.|Test at scale by appending more data.
+!القواعد لا تعمل على Shapefile. تحتاج قاعدة بيانات واحدة ونظام إحداثيات واحدًا وGlobal IDs.|Rules do not work on shapefiles. You need one geodatabase, one coordinate system and Global IDs.
+@QRuiiv8Axs8|read
+53|فعّل التحرير على الطبقة من إعداداتها.|Enable editing in the layer’s settings.
+67|أدرج الخريطة في صفحة SharePoint بـArcGIS for SharePoint.|Embed the map in a SharePoint page with ArcGIS for SharePoint.
+100|اضغط Edit لتحرير الصفحة.|Press Edit to edit the page.
+126|افتح أداة Geotag and Geosearch.|Open Geotag and Geosearch.
+134|اختر الربط بالإحداثيات أو بالحقول Attributes.|Choose to tag by coordinates or by attributes.
+149|حدد الطبقة والحقل الذي يعرّف المعلم.|Pick the layer and the field that identifies the feature.
+161|فعّل Add document URLs ليبقى الرابط حيًا.|Turn on Add document URLs to keep links live.
+172|افتح مجلد المستندات وحدد الملفات.|Open the document folder and tick the files.
+200|اسحبها فوق المعلم حتى يظهر باللون الأزرق ثم أفلتها.|Drag them over the feature until it turns blue, then drop.
+223|انشر الصفحة لتثبيت التغييرات.|Publish the page to save the changes.
+260|افتح المعلم في ArcGIS Online وتأكد من ظهور المستندات.|Open the feature in ArcGIS Online and check the documents.
+!لا تُحفظ الروابط حتى تنشر صفحة SharePoint.|Links are not saved until you publish the SharePoint page.
+@QZ-MTmdygM0|read
+14|افتح Instant Apps واختر قالب Sidebar.|Open Instant Apps and choose the Sidebar template.
+36|اكتب العنوان واضغط Create app.|Give it a title and press Create app.
+50|اختر الخريطة.|Select the map.
+63|أضف الترويسة ونافذة تعريف للزائر.|Add the header and an introduction window.
+102|حدد ما يظهر في الشريط الجانبي، مثل المفتاح والعلامات المرجعية.|Choose what the sidebar shows, such as legend and bookmarks.
+121|فعّل البحث عن الأماكن.|Turn on place search.
+132|اختر السمة ورتّب الأدوات بالسحب.|Pick a theme and drag widgets into place.
+161|أضف محدد اللغة إن احتجته.|Add a language switcher if needed.
+178|أوقف Express mode لتظهر خيارات أكثر.|Turn off Express mode for more options.
+222|انشر وحدد المشاركة.|Publish and set sharing.
+!إيقاف Express mode يفتح القياس والتحرير والغلاف وموقع المستخدم.|Turning off Express mode opens measuring, editing, a cover page and user location.
+@RsAyBJBEK8M|read
+10|ابدأ بقالب Jewelry Box.|Start from the Jewelry Box template.
+31|اربط الخريطة الجاهزة، ثم اربط الجدول بها.|Connect your map, then link the table to it.
+48|أضف إجراءً: عند اختيار معلم يُفتح الجدول السفلي.|Add an action: selecting a feature opens the bottom table.
+56|أضف العنوان والشعار.|Add the title and logo.
+65|أضف Filter إلى أدوات الخريطة بتعبير SQL يعتمد القيم الفريدة.|Add a filter to the map controls with a SQL expression on unique values.
+94|اجعل الخريطة تنتقل إلى نتائج التصفية.|Make the map move to the filtered results.
+100|أضف عمودًا في الشريط الجانبي وضع فيه Elevation Profile.|Add a column in the side panel with an elevation profile.
+124|أضف List واربطها بالطبقة نفسها.|Add a list tied to the same layer.
+149|اربط القائمة بالخريطة والمقطع حتى تتحرك معًا.|Link the list to the map and profile so they move together.
+167|اختر السمة والخطوط.|Choose theme and fonts.
+180|احفظ وانشر.|Save and publish.
+@Sy2Vkef6U5A|read
+12|أضف إلى المشهد طبقة مبانٍ وأشجار جاهزة من محتوى الشركة.|Add a ready layer of buildings and trees from shared content.
+35|غيّر ساعة النهار وراقب الظلال.|Change the time of day and watch the shadows.
+42|غيّر التاريخ وقارن.|Change the date and compare.
+57|تنقّل بالشرائح المحفوظة Slides.|Move through saved slides.
+79|أنشئ شريحة من زاويتك عبر Slide manager.|Create your own slide with the slide manager.
+106|افتح أدوات القياس ثلاثية الأبعاد وقِس مسافة.|Open the 3D measuring tools and measure a distance.
+129|استخدم Elevation Profile بين نقطتين.|Use an elevation profile between two points.
+@V6QItSxIvfE|read
+11|من Analysis افتح Tools وابحث عن Create LAS Dataset.|From Analysis open Tools and search for Create LAS Dataset.
+26|أضف ملفات LAS، واضغط Ctrl لاختيار أكثر من ملف.|Add the LAS files, holding Ctrl to pick several.
+61|أضف قيد السطح Surface Constraint مثل خطوط المجاري، وحدد نوعه.|Add a surface constraint such as streams, and set its type.
+75|اختر نظام إحداثيات أحد ملفات LAS.|Use the coordinate system of one of the LAS files.
+98|تأكد أن Compute Statistics مفعّل.|Check Compute Statistics is on.
+117|سمِّ الناتج.|Name the output.
+150|شغّل الأداة وكبّر حتى تظهر النقاط.|Run it and zoom in until the points show.
+208|احفظ المشروع.|Save the project.
+@WdsJiXxlSXk|read
+39|افرق بين الصيغ المتجهة مثل PDF وSVG، والصور مثل PNG وTIFF.|Tell vector formats such as PDF and SVG from images such as PNG and TIFF.
+216|من Share اختر Export Map.|On Share choose Export Map.
+240|قارن PDF النقطي وPDF المتجه وGeoTIFF.|Compare raster PDF, vector PDF and GeoTIFF.
+254|حدد النوع والاسم والمسار.|Set type, name and path.
+284|اضبط الضغط والجودة.|Set compression and quality.
+324|افتح المعاينة واضبط المقاس.|Open the preview and set the size.
+358|اختر الدقة DPI.|Choose the DPI.
+375|ضمّن الخطوط Embed fonts.|Embed the fonts.
+391|صدّر الإحداثيات والطبقات والبيانات داخل PDF إن احتجتها.|Include georeference, layers and attributes in the PDF if needed.
+409|أضف كلمة مرور إن كان الملف حساسًا.|Add a password if the file is sensitive.
+448|للتسليم الرسمي صدّر Layout، فمقاسه محدد مسبقًا.|For formal delivery export the layout, whose size is already set.
+506|أضف العنوان والكاتب والكلمات المفتاحية.|Add title, author and keywords.
+@ZvnOsddB7kM|read
+28|اعرف ترتيب العمل: قاعدة، ثم Feature Dataset، ثم Service Territory، ثم الشبكة، ثم المجال.|Know the order: geodatabase, feature dataset, service territory, network, domain.
+79|من Tasks أنشئ File Geodatabase.|From Tasks create the file geodatabase.
+119|أنشئ Feature Dataset وحدد نظام الإحداثيات.|Create the feature dataset and set its coordinate system.
+205|انسخ مضلع منطقة الخدمة إلى داخل Feature Dataset نفسه.|Copy the service territory polygon into that same feature dataset.
+291|أنشئ Utility Network وطبقات الهيكل.|Create the utility network and structure classes.
+371|اختر إصدار الشبكة، والافتراضي هنا هو المتوافق.|Choose the network version; the default here is the compatible one.
+420|حدّث القاعدة وتأكد من ظهور طبقات Structure.|Refresh and confirm the structure classes appeared.
+454|أضف Domain Network للمورد، مثل الماء.|Add a domain network for the resource, such as water.
+508|اختر Hierarchical أو Partitioned.|Choose hierarchical or partitioned.
+537|حدد نوع المتحكم: Source للتغذية، وSink للتصريف مثل السيول.|Set the controller type: source for supply, sink for collection such as stormwater.
+600|راجع الهيكل الكامل للشبكة.|Review the finished framework.
+!يجب أن تكون منطقة الخدمة داخل Feature Dataset نفسه. ولشبكة السيول اختر Sink.|The service territory must sit in the same feature dataset. For stormwater choose sink.
+@bGihrqJOboc|read
+101|افهم الفرق: NDVI من الأشعة القريبة والأحمر، وNDRE من القريبة والحافة الحمراء.|Know the difference: NDVI uses near infrared and red, NDRE uses near infrared and red edge.
+151|اكتب المعادلتين لـSentinel-2: النطاق 8 مع 4 لـNDVI، والنطاق 8 مع 6 لـNDRE كما في الفيديو.|Write both formulas for Sentinel-2: bands 8 and 4 for NDVI, 8 and 6 for NDRE as in the video.
+266|تعلّم قراءة المدى من -1 إلى 1.|Learn to read the range from −1 to 1.
+489|أضف النطاقات الثلاثة إلى Pro.|Add the three bands to Pro.
+528|افتح Raster Calculator.|Open Raster Calculator.
+555|اكتب معادلة NDVI بأقواس واضحة.|Type the NDVI formula with clear brackets.
+614|غيّر النطاق في الموضعين لتحصل على NDRE.|Change the band in both places to get NDRE.
+679|صنّف الناتج Classify واختر ألوانًا مفهومة.|Classify the result and choose clear colours.
+761|أنشئ خريطة ثانية واعرضهما متجاورتين.|Create a second map and view them side by side.
+842|قارن القيم وفسّر الاختلاف بحسب عمر الزراعة.|Compare values and explain differences by crop age.
+!لا يغني مؤشر عن الآخر، وNDRE يحتاج نطاق الحافة الحمراء المتوفر في Sentinel-2.|Neither index replaces the other, and NDRE needs the red edge band that Sentinel-2 has.
+@c9IHs2hidKw|read
+25|اعرف الفرق: Append يضيف إلى طبقة موجودة، وMerge ينشئ طبقة جديدة.|Know the difference: Append adds to an existing layer, Merge makes a new one.
+62|افتح Append من Data Management ثم General.|Open Append under Data Management, General.
+79|حدد Target Dataset، وهي الطبقة التي ستستقبل البيانات.|Set the target dataset that will receive the features.
+96|شغّلها وتأكد من جدول الطبقة المستهدفة.|Run it and check the target’s table.
+121|للحصول على طبقة جديدة افتح Merge.|For a new layer open Merge.
+127|أضف كل الطبقات وحدد اسم الناتج.|Add all layers and name the output.
+142|تأكد أن الناتج يضم كل المعالم والبيانات.|Check the output holds every feature and attribute.
+!أداة Append تعدّل الطبقة المستهدفة مباشرة، فخذ نسخة أولًا.|Append changes the target itself, so make a copy first.
+@fjWKPAIXv2c|read
+30|افتح الجدول وحدد الحقل الذي تتكرر فيه قيم محدودة.|Open the table and find a field with a few repeated values.
+72|افتح خصائص قاعدة البيانات ثم تبويب Domains.|Open the geodatabase properties, then Domains.
+80|اكتب اسم Domain يدل على محتواه.|Name the domain after its content.
+96|اجعل نوع الحقل Text ونوع القائمة Coded Values.|Set field type Text and domain type Coded Values.
+104|اكتب كل رمز ووصفه.|Enter each code and description.
+127|للأرقام استخدم Range بدلًا منه.|For numbers use a range domain instead.
+182|افتح خصائص الطبقة واختر الحقل.|Open the layer’s properties and pick the field.
+205|اربط الحقل بالقائمة.|Assign the domain to the field.
+228|ابدأ التحرير وجرّب الاختيار من القائمة.|Start editing and choose from the list.
+@gezUSkfXECU|read
+18|أرجع الصورة جغرافيًا قبل كل شيء.|Georeference the image first.
+27|سجّل الدخول إلى ArcGIS Online من Pro.|Sign in to ArcGIS Online from Pro.
+33|انقر الطبقة بالزر الأيمن ثم Sharing ثم Share As Web Layer.|Right-click the layer, Sharing, Share As Web Layer.
+47|اكتب الاسم والملخص وتاريخ النسخة.|Enter name, summary and version date.
+81|أضف وسمًا واحدًا على الأقل.|Add at least one tag.
+103|اختر نوع الطبقة Tile.|Choose layer type Tile.
+162|من Configuration حدد Tiling Scheme يطابق نظام إحداثياتك.|In Configuration pick a tiling scheme that matches your coordinate system.
+216|حدد مستويات التكبير والامتداد، وراقب الحجم المتوقع.|Set zoom levels and extent, and watch the estimated size.
+287|اضغط Analyze ثم Publish.|Press Analyze, then Publish.
+357|انتظر حتى يكتمل بناء المربعات قبل استخدامها.|Wait until the tiles finish building before use.
+396|أضف الطبقة إلى مشهد واضبط الشفافية واحفظ.|Add it to a scene, set transparency and save.
+!خطأ missing root node يعني غالبًا أن المربعات لم يكتمل بناؤها. انتظر ثم أعد المحاولة.|A “missing root node” error usually means tiles are still building. Wait and try again.
+@hCfGza8LMw0|read
+34|افهم الفرق بين النظام الجغرافي والنظام المسقط.|Know the difference between geographic and projected systems.
+99|أضف الطبقة من Catalog.|Add the layer from Catalog.
+129|من Properties ثم Source اقرأ Spatial Reference.|In Properties, Source, read the spatial reference.
+154|افتح Tools وابحث عن Project.|Open Tools and find Project.
+178|اختر الطبقة واكتب اسم الناتج.|Choose the layer and name the output.
+197|حدد Output Coordinate System من أنظمة بلدك الرسمية.|Set the output system from your country’s official grids.
+265|شغّل الأداة وتأكد أن الوحدات أصبحت مترية.|Run it and check the units are now metric.
+@hxs4Z7xK8Ik|read
+164|احفظ الترتيب: نقاط تحكم، ثم إحداثيات، ثم طريقة تحويل، ثم تطبيق، ثم تحقق.|Remember the order: control points, coordinates, transformation, apply, validate.
+462|أنشئ مشروعًا جديدًا.|Create a new project.
+537|أضف الصورة، وسيظهر أن نظامها غير معروف.|Add the image; its system shows as unknown.
+586|انتقل إليها بـZoom To Layer.|Zoom to the layer.
+621|من Imagery اختر Georeference ثم Add Control Points.|On Imagery choose Georeference, then Add Control Points.
+638|كبّر كثيرًا على تقاطع الشبكة وضع النقطة.|Zoom right into the grid crossing and place the point.
+674|انقر بالزر الأيمن واكتب الإحداثيات بالدرجات والدقائق.|Right-click and type the coordinates in degrees and minutes.
+739|كرر لأربع نقاط على الأطراف باتجاه واحد.|Repeat for four corner points in one direction.
+936|أخفِ الصورة وتأكد من موقعها على الخلفية.|Toggle the image and check it against the basemap.
+953|احفظ الإرجاع وأغلق الأداة.|Save the georeferencing and close.
+!كبّر قبل كل نقطة، فدقة النتيجة تتبع دقة النقر.|Zoom in before each point: accuracy follows your click.
+@lA-Vlghh9AY|read
+77|شاهد درس رفع جدول CSV وتنسيقه.|Watch the lesson on uploading and styling a CSV.
+124|نظّف الجدول قبل الرفع.|Clean the table before uploading.
+146|تعلّم إنشاء نموذج Survey123 يدويًا ثم بالذكاء الاصطناعي.|Learn to build a Survey123 form by hand, then with AI.
+187|اعرض نتائج النموذج على الخريطة وشاركها.|Map and share the survey results.
+220|أنشئ أول StoryMap وأضف إليها فيديو وخريطة.|Create a first StoryMap with a video and map.
+!قاعدة المتحدثة: ما لا يمكن وضعه على الخريطة لا تضعه في الجدول.|Her rule: if it can’t be mapped, it shouldn’t be in the spreadsheet.
+@mMJSx16JHsw|read
+62|افتح إعدادات Pop-ups واضغط Add content.|Open pop-up settings and press Add content.
+120|اختر الحقول التي ستُرسم.|Choose the fields to chart.
+162|بدّل بين الأعمدة والخطوط والدائرة حتى تجد الأنسب.|Switch between bar, line and pie to find the best fit.
+187|أعد ترتيب الحقول في الرسم.|Reorder the fields.
+219|اجمع الرسوم والصور في مجموعة تُعرض بالتتابع.|Group charts and images into a carousel.
+282|انسخ رسمًا جاهزًا بدل إعادة ضبطه.|Duplicate a finished chart rather than start again.
+324|أضف نصًا بديلًا لقارئات الشاشة.|Add alternative text for screen readers.
+383|اضغط معلمًا وراجع النافذة.|Click a feature and review the pop-up.
+@tyMCvSoYlcc|read
+28|افتح صفحة الطبقة المستضافة واختر Create view layer.|Open the hosted layer’s page and choose Create view layer.
+42|اختر View layer العادي.|Choose the standard view layer.
+59|تأكد من الطبقات المختارة.|Check the selected layers.
+77|أضف شرطًا يحدد السجلات الظاهرة.|Add a filter for the records shown.
+89|حدد منطقة اهتمام بالرسم على الخريطة.|Draw an area of interest.
+114|أخفِ الحقول التي لا يحتاجها القارئ.|Hide fields readers do not need.
+124|سمِّ العرض وأنشئه.|Name and create the view.
+180|افتح العرض وتأكد من اختفاء الحقول والسجلات.|Open the view and confirm fields and records are gone.
+!العرض مرتبط بالطبقة الأصلية: كل تعديل فيها يظهر فيه.|The view refers to the source layer, so every edit there shows up in it.
+@vBSsNPX9WJQ|read
+23|اختر الطبقة التي ستُحفظ فيها البيانات.|Choose the layer that stores the data.
+36|أضف Group وسمِّها وحدد عدد الأعمدة.|Add a group, name it and set its columns.
+64|اسحب زرًا إلى المجموعة.|Drag a button into the group.
+85|غيّر النص والشكل واللون وأضف صورة.|Set text, shape, colour and image.
+140|من Data حدد الطبقة التي يحفظ فيها الزر.|In Data choose the layer the button writes to.
+155|اختر نقطة واحدة أو نقاطًا متتابعة أثناء الحركة.|Choose a single point or streaming points while moving.
+182|فعّل عرض الخريطة بعد الالتقاط للتأكد من الموقع.|Turn on showing the map after capture to confirm position.
+198|فعّل الكاميرا إن كانت الطبقة تقبل المرفقات.|Turn on the camera if the layer takes attachments.
+221|اجعل الزر يملأ نوع الضرر آليًا من القائمة.|Have the button fill the damage type from the domain.
+272|كرر الزر بـDuplicate وغيّر النوع والصورة.|Duplicate the button and change type and image.
+322|أضف مجموعة ثانية لالتقاط المساحات.|Add a second group to capture areas.
+!جهّز القوائم والمرفقات في الطبقة أولًا، فالزر يعتمد عليها.|Set up domains and attachments in the layer first; the button relies on them.
+@wGyCZglUA4I|read
+24|أنشئ مجلدًا للبيانات من ArcCatalog.|Create a data folder in ArcCatalog.
+59|انقر المجلد بالزر الأيمن وأنشئ File Geodatabase.|Right-click and create a file geodatabase.
+78|انقر القاعدة بالزر الأيمن واختر New ثم Feature Class.|Right-click it and choose New, Feature Class.
+104|سمِّ الطبقة وحدد نوعها، مثل Polygon.|Name it and choose its type, such as polygon.
+129|اختر نظام الإحداثيات UTM المناسب لمنطقتك.|Choose the UTM zone for your area.
+179|أضف الحقول وحدد نوعها وطولها.|Add fields with type and length.
+216|أنهِ وتأكد من ظهور الطبقة.|Finish and check the layer appears.
+!الفيديو على ArcCatalog القديم. في Pro نفّذ الخطوات نفسها من لوحة Catalog. الرياض في UTM 38N.|The video uses old ArcCatalog. In Pro do the same from the Catalog pane. Riyadh is in UTM 38N.
+@z2QdmKNRGG8|read
+11|من Content أضف ملف Geospatial PDF عنصرًا جديدًا.|In Content add a geospatial PDF as a new item.
+39|فعّل Use in ArcGIS Field Maps من إعدادات العنصر.|Enable use in ArcGIS Field Maps in the item settings.
+46|راجع الاسم والصورة في Field Maps Designer.|Check name and thumbnail in Field Maps Designer.
+67|شارك برابط أو QR.|Share by link or QR code.
+83|افتح الرابط من الهاتف ونزّل الخريطة.|Open the link on the phone and download the map.
+114|ضع دبوسًا وجرّب الاتجاهات والبوصلة والقياس.|Drop a pin and try directions, compass and measuring.
+144|أضف ملاحظة بأداة Markup.|Add a note with markup.
+177|يمكن فتح PDF من موقع خارجي مباشرة، لكن لن تصلك تحديثاته.|You can open an outside PDF directly, but it will not update.
+!الخريطة هنا للقراءة فقط، ولا تصلح لجمع البيانات.|This map is read only, so it cannot collect data.

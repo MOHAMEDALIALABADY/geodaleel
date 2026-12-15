@@ -4,6 +4,7 @@ import { ProblemSearch, SolutionCard } from '../components/bits'
 import { Terrain, ViewSwitch, type View } from '../components/Terrain'
 import { firms } from '../content/firms'
 import { paths } from '../content/paths'
+import { themes } from '../content/themes'
 import { solutions } from '../content/solutions'
 import { store, useApp } from '../lib/app'
 import { videos } from '../lib/data'
@@ -65,6 +66,14 @@ export function Home() {
           <a href="#ai">{t('الأوامر والمتخصصون', 'Prompts and specialists')}</a>
         </div>
         <p className="sub">{t('أوامر جاهزة على مقاس بياناتك، ومشاريع GitHub لربط Claude بـ ArcGIS Pro وQGIS، وفحص سريع قبل مشاركة أي بيانات.', 'Prompts fitted to your data, GitHub projects that link Claude to ArcGIS Pro and QGIS, and a quick check before sharing any data.')}</p>
+      </section>
+
+      <section>
+        <div className="bar">
+          <h2>{t('كل موضوع في صفحة واحدة', 'Each topic on one page')}</h2>
+          <a href="#topics">{t('كل المواضيع', 'All topics')}</a>
+        </div>
+        <div className="chips parts">{themes.map((x) => <a key={x.id} href={`#topics--${x.id}`}>{t(x.title)}</a>)}</div>
       </section>
 
       <section>

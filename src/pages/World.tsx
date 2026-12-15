@@ -8,9 +8,9 @@ import { blank, countries, countryById, esriById, esriVideos, flagUrl, flowOf, i
 
 const watch = (id: string, at = 0) => `https://www.youtube.com/watch?v=${id}${at ? `&t=${at}s` : ''}`
 /** Twelve stops, from opening the program to running the system, each a new task from a new country. */
-export const tour = ['poqaJRppnZo', 'hxs4Z7xK8Ik', 'k0W1F-KWOY4', 'fjWKPAIXv2c', 'LXkcGSU4nDw', 'uLgOIzWeKv8', 'B4pAP67UUJw', 'zG3yAgj_vMo', 'rni0vTLodZE', 'RsAyBJBEK8M', 'tH-ONUnyxqs', 'YJdizsAPsaw']
+export const tour = ['poqaJRppnZo', 'hxs4Z7xK8Ik', 'k0W1F-KWOY4', 'fjWKPAIXv2c', '4-H9OglQ4Bw', 'uLgOIzWeKv8', 'B4pAP67UUJw', 'zG3yAgj_vMo', 'rni0vTLodZE', 'RsAyBJBEK8M', 'tH-ONUnyxqs', 'YJdizsAPsaw']
 
-const Flag = ({ cc, size = 40 }: { cc: string; size?: number }) => <img className="flag" src={flagUrl(cc)} alt="" width={size} height={size} />
+export const Flag = ({ cc, size = 40 }: { cc: string; size?: number }) => <img className="flag" src={flagUrl(cc)} alt="" width={size} height={size} />
 
 export function World({ id }: { id?: string }) {
   const video = id && esriById.get(id)
@@ -58,7 +58,8 @@ function WorldHome() {
         <h2>{t('كيف بُني هذا القسم', 'How this section was built')}</h2>
         <ul>
           <li>{t('الفيديوهات مختارات تعليمية من كل قناة، وليست كل ما نشرته. استبعدنا المؤتمرات والدعاية واللقاءات قدر الإمكان.', 'These are teaching videos picked from each channel, not everything it posted. Conferences, promotion and interviews were left out where possible.')}</li>
-          <li>{t(`في ${num(esriVideos.filter((v) => v.own).length)} فيديو أخذنا الخطوات من محطات الفيديو نفسه وبتوقيتها، وعليها عبارة «خطوات الفيديو نفسه».`, `For ${num(esriVideos.filter((v) => v.own).length)} videos the steps come from the video’s own timed stops, and are marked “the video’s own steps”.`)}</li>
+          <li>{t(`راجعنا ${num(esriVideos.filter((v) => v.how === 'read').length)} فيديو بقراءة نصها كاملًا، و${num(esriVideos.filter((v) => v.how === 'seen').length)} فيديوهات بلا نص بمشاهدة لقطات منها. عليها عبارة «راجعناه بأنفسنا»، ونضيف غيرها تباعًا.`, `We went through ${num(esriVideos.filter((v) => v.how === 'read').length)} videos by reading the full transcript, and ${num(esriVideos.filter((v) => v.how === 'seen').length)} without captions by viewing frames. They are marked “we went through it”, with more to come.`)}</li>
+          <li>{t(`في ${num(esriVideos.filter((v) => v.how === 'stops').length)} فيديو أخرى أخذنا الخطوات من محطات الفيديو نفسه وبتوقيتها، وعليها عبارة «خطوات الفيديو نفسه».`, `For ${num(esriVideos.filter((v) => v.how === 'stops').length)} more the steps come from the video’s own timed stops, marked “the video’s own steps”.`)}</li>
           <li>{t('في بقية الفيديوهات كتبنا نحن خطوات المهمة بحسب عنوان الفيديو ووصفه. ليست نصًا منقولًا منه، وقد يتبع المتحدث ترتيبًا آخر.', 'For the rest we wrote the steps of the task, judging by the title and description. They are not a transcript, and the speaker may follow another order.')}</li>
           <li>{t(`محطات الفيديو الزمنية تأتي من يوتيوب كما هي، وهي متاحة في ${num(esriVideos.filter((v) => v.chapters.length).length)} فيديو.`, `Timed stops come from YouTube as they are, and exist for ${num(esriVideos.filter((v) => v.chapters.length).length)} videos.`)}</li>
           <li>{t('جُمعت القائمة في 15 ديسمبر 2026. قد تُحذف فيديوهات أو تُنشر أخرى بعد ذلك.', 'The list was gathered on 15 December 2026. Videos may be removed or added since.')}</li>
@@ -159,7 +160,7 @@ function Tasks() {
   )
 }
 
-const hay = new Map(esriVideos.map((v) => {
+export const hay = new Map(esriVideos.map((v) => {
   const f = flowOf(v)
   const c = countryById.get(v.cc)!
   return [v.id, normalize([v.ar, v.title, f.title.ar, f.title.en, f.tool, c.ar, c.en, ...v.chapters.map((x) => x[1])].join(' '))]
@@ -176,7 +177,7 @@ function Search() {
     const words = normalize(q).split(' ').filter(Boolean)
     return esriVideos
       .filter((v) => (!cc || v.cc === cc) && (!flow || v.flow === flow))
-      .filter((v) => (kind === 'own' ? !!v.own : kind === 'stops' ? v.chapters.length > 0 : kind === 'short' ? v.seconds <= 600 : kind === 'new' ? v.year >= 2025 : true))
+      .filter((v) => (kind === 'went' ? v.how === 'read' || v.how === 'seen' : kind === 'own' ? !!v.own : kind === 'stops' ? v.chapters.length > 0 : kind === 'short' ? v.seconds <= 600 : kind === 'new' ? v.year >= 2025 : true))
       .filter((v) => words.every((w) => hay.get(v.id)!.includes(w)))
   }, [q, cc, flow, kind])
   return (
@@ -193,6 +194,7 @@ function Search() {
         </select>
         <select value={kind} onChange={(e) => setKind(e.target.value)} aria-label={t('النوع', 'Type')}>
           <option value="">{t('الكل', 'Everything')}</option>
+          <option value="went">{t('راجعناها بأنفسنا', 'We went through it')}</option>
           <option value="own">{t('بخطوات الفيديو نفسه', 'With the video’s own steps')}</option>
           <option value="stops">{t('بمحطات زمنية', 'With timed stops')}</option>
           <option value="short">{t('عشر دقائق أو أقل', 'Ten minutes or less')}</option>
@@ -206,7 +208,7 @@ function Search() {
   )
 }
 
-function Rows({ list, flag = true }: { list: EsriVideo[]; flag?: boolean }) {
+export function Rows({ list, flag = true }: { list: EsriVideo[]; flag?: boolean }) {
   const { t, lang } = useApp()
   const all = loadProgress()
   return (
@@ -223,7 +225,7 @@ function Rows({ list, flag = true }: { list: EsriVideo[]; flag?: boolean }) {
                 {lang === 'ar' && <small dir="auto" className="orig">{v.title}</small>}
                 <small>
                   {flag && <>{t(countryById.get(v.cc)!)} · <bdi>{clock(v.seconds)}</bdi> · </>}{t(f.title)} · {v.year}
-                  {v.own ? ` · ${t('خطوات الفيديو نفسه', 'the video’s own steps')}` : v.chapters.length > 0 && ` · ${t('بمحطات زمنية', 'timed stops')}`}
+                  {v.how === 'read' || v.how === 'seen' ? ` · ${t('راجعناه بأنفسنا', 'we went through it')}` : v.own ? ` · ${t('خطوات الفيديو نفسه', 'the video’s own steps')}` : v.chapters.length > 0 && ` · ${t('بمحطات زمنية', 'timed stops')}`}
                   {n > 0 && ` · ${n >= stepsOf(v).length ? t('مكتمل', 'done') : t(`أنجزت ${n} من ${stepsOf(v).length}`, `${n} of ${stepsOf(v).length} steps`)}`}
                 </small>
               </span>
@@ -353,7 +355,8 @@ function VideoFlow({ v }: { v: EsriVideo }) {
               </li>
             ))}
           </ol>
-          {v.own ? <p className="sub">{t('هذه خطوات الفيديو بترتيبه، أخذناها من عناوين محطاته الزمنية. اضغط الوقت لتشاهد الخطوة. وللصورة الكاملة راجع', 'These are the video’s own steps in order, taken from its timed stops. Press a time to watch that step. For the wider picture see')} <a href={`#world--task-${f.id}`}>{t('خطوات المهمة العامة', 'the general steps')}</a>.</p> : <p className="sub">{t('كتبنا هذه الخطوات للمهمة التي يشرحها الفيديو، وليست نصًا منه. اكتب بجوار كل خطوة دقيقتها في الفيديو، مثل 3:20، لتعود إليها.', 'We wrote these steps for the task the video covers; they are not a transcript. Type each step’s minute, such as 3:20, so you can return to it.')}</p>}
+          {v.tip && <p className="warn"><b>{t('انتبه', 'Note')}:</b> {t(v.tip)}</p>}
+          {v.own ? <p className="sub">{v.how === 'read' ? t('كتبنا هذه الخطوات بعد قراءة نص الفيديو كاملًا، بترتيب المتحدث. النص الآلي قد يخطئ في بعض الكلمات.', 'We wrote these after reading the video’s full transcript, in the speaker’s order. Automatic captions can get words wrong.') : v.how === 'seen' ? t('ليس للفيديو نص، فكتبنا هذه الخطوات من 12 لقطة موزعة على مدته، دون سماع الشرح. قد تفوتنا تفاصيل بين اللقطات.', 'The video has no captions, so we wrote these from 12 frames across it, without the audio. Details between frames may be missing.') : t('هذه خطوات الفيديو بترتيبه، أخذناها من عناوين محطاته الزمنية.', 'These are the video’s own steps in order, taken from its timed stops.')} {t('اضغط الوقت لتشاهد الخطوة. وللصورة الكاملة راجع', 'Press a time to watch that step. For the wider picture see')} <a href={`#world--task-${f.id}`}>{t('خطوات المهمة العامة', 'the general steps')}</a>.</p> : <p className="sub">{t('كتبنا هذه الخطوات للمهمة التي يشرحها الفيديو، وليست نصًا منه. اكتب بجوار كل خطوة دقيقتها في الفيديو، مثل 3:20، لتعود إليها.', 'We wrote these steps for the task the video covers; they are not a transcript. Type each step’s minute, such as 3:20, so you can return to it.')}</p>}
           {mustDo.map(([h, x]) => <div key={h.en}><h3>{t(h)}</h3><p>{t(x)}</p></div>)}
           <label className="field wide"><span>{t('ملاحظاتك', 'Your notes')}</span><textarea className="prose" rows={4} value={p.note} onChange={(e) => save({ ...p, note: e.target.value })} placeholder={t('ما فعله المتحدث بطريقة مختلفة، وما ستطبقه في مشروعك', 'What the speaker did differently, and what you will use')} /></label>
         </div>
