@@ -61,7 +61,8 @@ export function Terrain({ view }: { view: View }) {
       .cellSize(4)
       .bandwidth(narrow ? 15 : 22)
     // Levels are closer together at the low end, so one very dense topic does not flatten the rest.
-    const { max } = density.contours(points) as unknown as { max: number }
+    // The library documents contours().max, but its type package leaves it out.
+    const { max } = (density as unknown as { contours: (p: typeof points) => { max: number } }).contours(points)
     return density.thresholds(Array.from({ length: 11 }, (_, i) => max * ((i + 1) / 12) ** 1.9))(points)
   }, [points, width, height, plot, narrow])
 
