@@ -909,3 +909,240 @@
 648|اربط صور القائمة بحقل في الطبقة.|Link the list’s images to a field in the layer.
 715|ابحث عن محطة لتنتقل الخريطة إليها.|Search for a station and the map moves to it.
 783|ضع نموذج Survey123 داخل الصفحة نفسها.|Place a Survey123 form on the same page.
+@ZCsRVvBoIqs|read
+182|حدد الجمهور والسؤال والجهاز قبل البناء.|Settle audience, question and device before building.
+277|ابنِ نسخة للهاتف بتبويبات، فالحجم لا يتكيف وحده.|Build a phone version with tabs, since the layout does not adapt by itself.
+1003|اضبط الخلفية وفاصل التحديث داخل الخريطة نفسها.|Set the basemap and refresh interval in the map itself.
+1122|أضف عدّادات بفلتر لكل نوع.|Add counters, each filtered to one type.
+1292|أضف مخططًا لعدد المركبات لكل خط، ورتبه بحسب العدد.|Add a chart of vehicles per line, sorted by count.
+1594|أضف مقياس Gauge لمتوسط التأخير وحدد مجاله.|Add a gauge for average delay and set its range.
+1667|لوّن المجالات: أحمر، ثم برتقالي، ثم أخضر.|Colour the ranges: red, orange, green.
+1823|أضف مؤشر أكبر تأخير بأخذ أصغر قيمة سالبة.|Add a largest delay indicator from the lowest negative value.
+2163|أضف قائمة المتأخرين مرتبة من الأسوأ.|Add a list of late vehicles, worst first.
+2485|اجعل اختيار عنصر يصفّي الباقي ويقرّب الخريطة.|Make choosing an item filter the rest and zoom the map.
+2665|أضف شريطًا جانبيًا فيه أزرار اختيار الخط.|Add a side panel with buttons to choose the line.
+2851|مرّر فلترًا في الرابط بمعاملات URL.|Pass a filter in the link with URL parameters.
+!نبّه المتحدث إلى أن اختيار بداية المحور قد يضخم التغير ويضلل القارئ. ابدأ من الصفر عند مقارنة الأعمدة.|The speaker warns that where the axis starts can exaggerate change. Start bars at zero when comparing.
+@JW03oLXRRPg|read
+1091|ابحث في Living Atlas عن بيانات جاهزة.|Look in Living Atlas for ready data.
+1456|أنشئ خريطة ويب وأضف طبقاتك أو ارفع Shapefile.|Create a web map and add your layers or upload a shapefile.
+1660|خفف ألوان الحدود واختر خلفية مناسبة.|Tone down boundaries and choose a fitting basemap.
+1817|جمّع النقاط الكثيرة في Clusters.|Group many points into clusters.
+1906|لوّن النقاط بحسب حقل، مثل القطاع.|Colour points by a field, such as sector.
+1951|وسّع نطاق الظهور حتى لا تختفي النقاط عند التصغير.|Widen the visible range so points stay when zooming out.
+2042|من Create app اختر Instant Apps وعاين القوالب.|From Create app choose Instant Apps and preview templates.
+2363|فعّل خيار الذكاء الاصطناعي للخريطة واسألها بالكلمات.|Turn on the map’s AI option and ask it in words.
+2643|أنشئ لوحة من الخريطة نفسها.|Create a dashboard from the same map.
+2826|أضف مخططًا، واستبعد الفئات الصغيرة جدًا.|Add a chart, leaving out very small categories.
+3212|أضف في العنوان قائمة المنطقة تصفّي كل العناصر.|Add an area list in the header that filters everything.
+3336|أضف بحثًا باسم المنشأة، واجعل الاختيار غير إلزامي.|Add search by facility name and make selection optional.
+!المساعد يجيب من جدول بياناتك فقط، وكان تجريبيًا Beta وقت الفيديو. راجع أرقامه.|The assistant answers only from your table and was in beta at the time. Check its numbers.
+@oGeo73GxYdU|read
+702|فرّق بين الطبقة المستضافة Hosted وطبقة العرض View.|Tell a hosted layer from a view layer.
+1430|حدد حدًا للرصيد لكل مستخدم.|Set a credit limit for each user.
+1871|راقب استهلاك الرصيد: التخزين والتحليل.|Watch credit use: storage and analysis.
+2730|من Pro شارك الطبقة Share As Web Layer.|From Pro share the layer as a web layer.
+2850|حلّل: الأخطاء تمنع النشر، والتحذيرات لا تمنعه.|Analyze: errors stop publishing, warnings do not.
+2899|ارفع CSV من الموقع وعدّل أسماء الحقول.|Upload a CSV on the website and tidy field names.
+3256|لوّن حالات التشغيل بعبارة Arcade.|Style operating states with an Arcade expression.
+3763|أنشئ View وحدد الحقول التي تظهر للناس.|Create a view and choose the fields people can see.
+4069|صمم النافذة المنبثقة برسالة واضحة.|Design the pop-up with a clear message.
+4627|ابنِ لوحة بعدّاد لكل حالة.|Build a dashboard with a counter per state.
+5079|عدّل حالة في الأصل وشاهد اللوحة تتحدث.|Change a state in the source and see the dashboard update.
+!انشر View لا الطبقة الأصلية: تحمي البيانات ولا تكرر التخزين.|Share the view, not the original: it protects the data and does not duplicate storage.
+@m9FPg_bjgOU|read
+71|اربط الأنظمة القائمة ولا تستبدلها.|Connect existing systems; do not replace them.
+285|اجمع المصادر في Pro ثم شاركها في بوابة واحدة.|Combine sources in Pro, then share them in one portal.
+576|صفِّ التفتيشات غير المطابقة حسب المقاول ونوع الأصل.|Filter failed inspections by contractor and asset type.
+702|حوّلها إلى خريطة حرارية لتحديد الأولوية.|Turn them into a heat map to set priorities.
+944|قارن خريطة الحوادث بخريطة التفتيش لتجد الفجوات.|Compare the incident map with the inspection map to find gaps.
+1104|حوّل مواقع العيوب من مسافة على الأنبوب إلى إحداثيات.|Convert defects from distance along the pipe to coordinates.
+1352|أضف ملفًا مؤقتًا بالسحب لتراه في سياقه.|Drag in a temporary file to see it in context.
+1474|ابحث عما يقع على بعد 200 متر من الموقع.|Search for what lies within 200 metres.
+1567|احسب درجة خطر لكل منطقة بمعادلة معلنة.|Score each area’s risk with a stated formula.
+1860|أرسل تنبيهًا حين تتجاوز القراءة حدها.|Send an alert when a reading crosses its limit.
+2538|قارن كل مؤشر بهدفه شهريًا.|Compare each indicator with its target monthly.
+!فكرة تستحق النقل: منطقة كثرت حوادثها ولا توجد فيها تفتيشات فاشلة قد تعني ضعف التفتيش لا سلامة الأصول.|An idea worth copying: many incidents but no failed inspections may mean weak inspection, not healthy assets.
+@Ba8w55P0Nm4|read
+1605|اتبع أربع خطوات: خريطة، ثم قالب، ثم ضبط، ثم نشر.|Follow four steps: map, template, configure, publish.
+1705|اختر من الخريطة إنشاء تطبيق ويب وابحث في القوالب.|From the map choose to create a web app and search the templates.
+1776|عاين القالب قبل اختياره.|Preview the template before choosing.
+1878|حدد الطبقات التي تظهر: المستشفيات والصرافات.|Choose the layers to show: hospitals and ATMs.
+1905|اضبط نصف قطر البحث الافتراضي وفعّل الاتجاهات.|Set the default search radius and turn on directions.
+2005|جرّب: ابحث عن موقع وشاهد أقرب النتائج.|Test: search for a place and see the nearest results.
+2134|للتخصيص أنشئ التطبيق بأداة البناء.|For custom work create the app in the builder.
+2257|أضف أداة الملخص لجمع السكان حسب الحي.|Add a summary widget to add up population by district.
+2379|عاين على أجهزة مختلفة ثم شغّل.|Preview on several devices, then launch.
+2579|عدّل قيمة من الهاتف وشاهدها تتغير في الويب.|Edit a value on the phone and see it change on the web.
+!الفيديو يستخدم Web AppBuilder وقد انتهى. نفّذه اليوم في Experience Builder، واستخدم Field Maps على الهاتف.|The video uses Web AppBuilder, now retired. Do it today in Experience Builder, with Field Maps on the phone.
+@9WXNgXZSL0Q|read
+291|اختر مظهر لوحة المتابعة: خريطة ومؤشرات حولها.|Choose the dashboard theme: a map with indicators around it.
+535|كبّر الخريطة وشاهد المؤشرات تُحسب من جديد.|Zoom the map and watch the indicators recalculate.
+627|استخدم أداة التصفية لمعرفة ما يقع ضمن مسافة.|Use the screening widget to find what lies within a distance.
+675|حدد المسافة وأنشئ تقريرًا بالمعالم والسكان.|Set the distance and make a report of features and population.
+866|اسحب المؤشرات لترتيبها أو إضافتها.|Drag indicators to arrange or add them.
+985|أضف مصدر بيانات خارجيًا لا يوجد في الخريطة.|Add an outside data source that is not in the map.
+1102|حدد حقول المخطط وجمّعها حسب الفئة.|Choose the chart’s fields and group by category.
+1200|اجعل المخطط يستخدم ألوان مفتاح الخريطة.|Have the chart use the map legend’s colours.
+1318|سجّل الأداة الخاصة عنصرًا في البوابة وشاركها مع مجموعة.|Register a custom widget as a portal item and share it with a group.
+!الفيديو من 2017 والأداة انتهت. فكرتان ما زالتا نافعتين: مؤشرات تتبع الخريطة، وتقرير لما حول الموقع.|The video is from 2017 and the tool is retired. Two ideas still help: indicators that follow the map, and a report of what surrounds a site.
+@jNWewP49PQg|read
+874|اختر قالبًا أو ابدأ من تخطيط فارغ.|Choose a template or start from a blank layout.
+965|اربط التطبيق بخريطة ويب أو مشهد.|Connect the app to a web map or scene.
+1059|حرّك القائمة والجدول إلى المكان المناسب.|Move the menu and table where they fit.
+1183|أضف مخططًا يتغير مع المعالم المحددة.|Add a chart that changes with the selected features.
+1230|انشر من التطوير إلى الإنتاج مع تبديل القيم.|Publish from development to production, swapping values.
+1378|شغّل مسار عمل من المعلم نفسه.|Run a workflow from the feature itself.
+2125|للجوال فعّل العمل بلا اتصال في الخريطة.|For mobile enable offline use on the map.
+2188|دع العامل يحدد منطقته وينزّلها.|Let the worker mark and download their own area.
+2305|أنشئ بلاغًا بصورة يلتقط الموقع والمستخدم آليًا.|Create a request with a photo that fills in place and user automatically.
+2524|حوّل البلاغ إلى أمر عمل وأسنده.|Turn the request into a work order and assign it.
+2758|اقرأ رمز QR من البريد لتفتح الأصل على الهاتف.|Scan the QR code in the email to open the asset on the phone.
+!منتج إضافي مدفوع، واسمه اليوم VertiGIS Studio. الفكرة قابلة للتنفيذ بـField Maps وSurvey123.|A paid add-on, now called VertiGIS Studio. The idea can be done with Field Maps and Survey123.
+@1EF4M0aXPbc|read
+170|اطلع على أمثلة منشورة لتعرف الممكن.|Look at published examples to see what is possible.
+857|أنشئ تجربة جديدة واختر قالبًا.|Create a new experience and choose a template.
+939|افتح قفل التخطيط قبل التعديل.|Unlock the layout before changing it.
+953|أضف خريطة ومشهدًا ثلاثي الأبعاد.|Add a map and a 3D scene.
+1093|أضف حركة ظهور للعناصر عند الحاجة.|Add entry animation where useful.
+1142|عاين على الأحجام الثلاثة وعدّل كلًا منها.|Preview all three sizes and adjust each.
+1508|اجعل تحريك الخريطة يحرّك المشهد معها.|Make moving the map move the scene with it.
+1656|احفظ التصميم قالبًا لجهتك.|Save the design as a template for your organisation.
+1778|أضف صفحة فيها نموذج Survey123.|Add a page with a Survey123 form.
+1835|أضف زرًا على الخريطة ينقل إلى النموذج.|Add a button on the map that goes to the form.
+2154|انشر، فالتعديلات اللاحقة تبقى مسودة حتى تنشرها.|Publish; later changes stay a draft until you publish again.
+!قال المتحدثون عام 2020 إن Web AppBuilder مستمر، وقد تغيّر هذا لاحقًا.|In 2020 the speakers said Web AppBuilder would continue. That has since changed.
+# ArcGIS Pro
+@HNMVmV560o8|read
+15|اعرف الفرق: ملف ArcMap فيه تخطيط واحد، ومشروع Pro يجمع الكل.|Know the difference: an ArcMap file has one layout, a Pro project holds everything.
+26|ضع في المشروع خرائط ومشاهد وتخطيطات واتصالات.|Keep maps, scenes, layouts and connections in the project.
+40|اختر قالبًا: خريطة، أو كتالوج، أو مشهد، أو بلا قالب.|Choose a template: map, catalog, scene, or none.
+52|حدد مجلدًا، فتُنشأ فيه قاعدة بيانات وصندوق أدوات.|Pick a folder; a geodatabase and toolbox are created in it.
+@BXbpl-rsHXk|read
+31|لاحظ أن معرض الخلفيات يستبدل الخلفية ولا يضيف.|Notice the basemap gallery replaces, it does not add.
+42|من تبويب Map اختر Add Data.|On the Map tab choose Add Data.
+55|افتح Portal ثم Living Atlas.|Open Portal, then Living Atlas.
+64|ابحث عن الخلفية وأضفها طبقة.|Search for the basemap and add it as a layer.
+78|بدّل بين الخلفيات من قائمة المحتويات.|Switch between basemaps in the Contents pane.
+@QXP0H4MSTAI|read
+18|افتح مجلد التنزيلات وابحث عن ملف الخط المضغوط.|Open the downloads folder and find the zipped font.
+27|فك الضغط عن الملف.|Extract the file.
+38|انقر الخط بالزر الأيمن واختر Install.|Right-click the font and choose Install.
+50|أغلق Pro ثم افتحه من جديد.|Close Pro and open it again.
+64|من Settings ثم Options افتح Text and Graphics.|From Settings, Options open Text and Graphics.
+74|اكتب اسم الخط وتأكد من ظهوره.|Type the font’s name and check it appears.
+!مفيد للخطوط العربية في الخرائط. ثبّت الخط نفسه على كل جهاز يفتح المشروع.|Useful for Arabic fonts on maps. Install the same font on every computer that opens the project.
+@WZ8lZxDNXaY|read
+16|فعّل Simplified Ribbon لتوسيع مساحة الخريطة.|Turn on the simplified ribbon for more map space.
+36|استخدم أيقونات الألواح المكدسة وقائمتها.|Use the icons and list for stacked panes.
+55|ابحث عن أي إعداد بكلمة داخل نافذة الخيارات.|Search any setting by keyword in the options window.
+78|صغّر النوافذ العائمة مثل جدول السمات.|Minimise floating views such as the attribute table.
+102|صدّر اختصارات لوحة المفاتيح إلى PDF.|Export your keyboard shortcuts to PDF.
+!هذه الميزات من الإصدار 3.4 فما بعده.|These features need version 3.4 or later.
+@1fBuNs8FHJw|read
+18|اعرف شريط العرض: أدوات بجانب الخريطة مباشرة.|Know the view toolbar: tools right beside the map.
+40|انقر الخريطة بالزر الأيمن واختر Customize Toolbar.|Right-click the view and choose Customize Toolbar.
+54|أضف الأوامر التي تستخدمها وطبّق التغيير.|Add the commands you use and apply.
+80|انقر الشريط العلوي بالزر الأيمن وأنشئ شريطًا عامًا.|Right-click the ribbon and create a global toolbar.
+107|اختر: شريط العرض لنافذة واحدة، والعام لكل البرنامج.|Choose: view toolbars for one view, global ones for the whole application.
+@o8KYYVRTaok|read
+5|افتح موقع وثائق ArcGIS Pro.|Open the ArcGIS Pro documentation site.
+25|ابدأ من قسم البداية ثم المهام الأساسية.|Start with getting started, then the basic tasks.
+62|افتح دروس البدء السريع.|Open the quick-start tutorials.
+74|اختر Learn the basics ودرسًا يناسبك.|Choose Learn the basics and a lesson that suits you.
+98|اقرأ الخطوات وشاهد الفيديو المرفق.|Read the steps and watch the video.
+120|نزّل بيانات الدرس وطبّق بنفسك.|Download the lesson’s data and do it yourself.
+@CVQVJ6sbCSg|read
+9|اعرف أن Pro برنامج جديد لا تحديث لـArcMap.|Know that Pro is a new application, not an ArcMap update.
+45|لاحظ الشريط: أدواته تتغير بحسب ما تعمل عليه.|Notice the ribbon: its tools change with what you do.
+64|رتّب الألواح والنوافذ كما يناسبك.|Arrange panes and views to suit you.
+82|اعمل داخل مشروع يجمع الخرائط والمشاهد والتخطيطات.|Work in a project holding maps, scenes and layouts.
+95|صدّر المشروع حزمة لمشاركته.|Package the project to share it.
+113|شارك الطبقات مع ArcGIS Online واستخدم Living Atlas.|Share layers to ArcGIS Online and use Living Atlas.
+@poqaJRppnZo|read
+30|أنشئ مشروعًا من قالب Map وسمّه.|Create a project from the Map template and name it.
+46|ابحث عن منطقتك بأداة Locate واحفظ Bookmark.|Find your area with Locate and save a bookmark.
+92|أضف علامة ثابتة من نتيجة البحث.|Add a permanent graphic from the search result.
+165|أضف طبقة من Living Atlas.|Add a layer from Living Atlas.
+195|حدد معلمًا وأنشئ منه طبقة بـLayer From Selection.|Select a feature and make a layer with Layer From Selection.
+257|احفظ لونك في Favorites لتستخدمه في كل مشروع.|Save your colour to Favorites for every project.
+369|قص الطبقة على منطقتك بـPairwise Clip.|Clip the layer to your area with Pairwise Clip.
+416|لوّن المعالم بقيمها الفريدة.|Style features by unique values.
+464|أزل رمز القيم الأخرى All other values.|Remove the symbol for all other values.
+!الطبقة المنشأة من التحديد عرض للبيانات نفسها وليست نسخة جديدة. للنسخة استخدم التصدير أو القص.|A layer from selection is a view of the same data, not a copy. For a copy, export or clip.
+@X0xuwLouIpY|read
+76|استورد خريطة ArcMap (MXD) من Insert.|Import an ArcMap map (MXD) from Insert.
+110|انقر المعلم لترى بياناته مباشرة.|Click a feature to see its data directly.
+121|راقب التبويبات تتغير بحسب الطبقة المختارة.|Watch the tabs change with the chosen layer.
+168|أنشئ أكثر من تخطيط للخريطة الواحدة.|Make more than one layout for one map.
+191|ارفع المباني بحقل الارتفاع لتصبح ثلاثية الأبعاد.|Extrude buildings by their height field.
+225|اربط الخريطة بالمشهد ليتحركا معًا.|Link the map and scene so they move together.
+261|حرّر مباشرة دون بدء جلسة تحرير.|Edit directly, with no editing session to start.
+359|اجمع أدواتك المفضلة في معرض التحليل.|Keep favourite tools in the analysis gallery.
+372|أضف خدمة حية من حسابك في ArcGIS Online.|Add a live service from your ArcGIS Online account.
+!الفيديو من بدايات البرنامج، وشكل الواجهة تغيّر منذ ذلك الوقت.|This dates from the program’s early days, and the interface has changed since.
+@6xNpCDLUgGI|read
+35|افتح حزمة المشروع التدريبية من ArcGIS Online.|Open the training project package from ArcGIS Online.
+78|انقر المعلم ثم افتح جدول السمات.|Click a feature, then open the attribute table.
+96|حدد عدة معالم بالمستطيل واعرض المحدد فقط.|Select several with a rectangle and show only those.
+166|أخفِ الحقول الزائدة وعدّل الأسماء وتنسيق الأرقام.|Hide extra fields and fix names and number formats.
+248|ابنِ استعلامًا بشرطين مربوطين بـAnd.|Build a query with two clauses joined by And.
+317|حدد مجموعة بالمضلع وافتح Data Engineering.|Select a group with a polygon and open Data Engineering.
+365|أضف الحقول واضغط Calculate لترى الإحصاءات.|Add the fields and press Calculate for statistics.
+418|صدّر الإحصاءات إلى جدول.|Export the statistics to a table.
+487|أنشئ مخطط أعمدة ورتبه تنازليًا.|Create a bar chart sorted descending.
+595|أضف مخططًا وصورة إلى النافذة المنبثقة.|Add a chart and image to the pop-up.
+!الإحصاءات تُحسب على المعالم المحددة فقط إن وُجد تحديد. ألغِ التحديد لتحسب الكل.|Statistics cover only selected features if any are selected. Clear the selection to count everything.
+@0_kXMq1eZ4g|read
+26|افتح Pro وسجّل الدخول.|Open Pro and sign in.
+76|افتح حزمة المشروع التدريبية.|Open the training project package.
+97|تعرّف على الشريط والعروض والألواح.|Learn the ribbon, views and panes.
+138|إن ضاع لوح فاستعده من View ثم Reset Panes.|If a pane is lost, use View, then Reset Panes.
+223|تنقّل بأداة Explore وارجع بـBookmarks.|Navigate with Explore and return with bookmarks.
+341|افتح جدول الطبقة من تبويب Data.|Open the layer’s table from the Data tab.
+436|حدد المعالم بعبارة Select By Attributes.|Select features with Select By Attributes.
+503|غيّر الخلفية ثم رمز الطبقة.|Change the basemap, then the layer’s symbol.
+577|تحرك داخل المشهد ثلاثي الأبعاد.|Move around the 3D scene.
+650|افتح التخطيط وعدّل مفتاح الخريطة.|Open the layout and edit the legend.
+!إغلاق نافذة الخريطة لا يحذفها. افتحها ثانية من Catalog ثم Maps.|Closing a map view does not delete it. Reopen it from Catalog, Maps.
+@_QGwyfsz39Y|read
+75|أضف Graphics Layer للرسم والنص دون إنشاء بيانات.|Add a graphics layer for drawings and text without creating data.
+125|ارسم منطقة وغيّر رمزها واكتب اسمها.|Draw an area, change its symbol and label it.
+211|اعرض بيانات ثلاثية الأبعاد بطبقة Voxel وقطّعها.|Show volume data with a voxel layer and slice it.
+406|احسب الارتباط المكاني بين فئتين، مثل الحوادث والإنارة المعطلة.|Measure the spatial link between two categories, such as crashes and broken lights.
+489|اربط كل نقطة بأقرب وجهة بخطوط.|Join each point to its nearest destination with lines.
+586|ابنِ نموذج ملاءمة من عدة طبقات بأوزان.|Build a suitability model from several weighted layers.
+708|حدد أفضل المواقع بالمساحة المطلوبة.|Find the best sites for the area you need.
+749|استخرج المواقع والتواريخ من مستندات نصية.|Extract places and dates from text documents.
+!مثال الحوادث والإنارة المعطلة يصلح لطرق الرياض. الارتباط المكاني لا يعني أن أحدهما سبب الآخر.|The crashes and broken lights example suits Riyadh’s roads. A spatial link does not mean one causes the other.
+@peZh-Fidi5Q|read
+197|اختر قالب التطبيق بالغرض والوظيفة والشكل.|Choose an app template by purpose, function and look.
+327|أنشئ مظهرًا موحدًا لجهتك واستخدم أكواد ألوانه في كل التطبيقات.|Create one theme for your organisation and reuse its colour codes.
+589|نظّف النافذة المنبثقة: احذف الزائد وقدّم الأهم.|Clean up the pop-up: drop extras, put key fields first.
+745|حوّل قيمة «نعم» إلى تحذير واضح بـArcade.|Turn a “yes” value into a clear warning with Arcade.
+921|أكمل البيانات الوصفية من محرر Metadata.|Complete the documentation in the metadata editor.
+1126|افحص المحتوى المهمل بـNotebook: بلا مشاهدات أو وصف.|Check neglected content with a notebook: no views or description.
+1374|نظّم المحتوى بفئات عامة قليلة المستويات.|Organise content with broad, shallow categories.
+1523|حوّل سلسلة الأدوات المتكررة إلى نموذج Model Builder.|Turn a repeated chain of tools into a Model Builder model.
+1641|للأعمال متعددة الأشخاص استخدم Workflow Manager.|For jobs passing between people use Workflow Manager.
+2064|اربط البريد بالطبقة عبر Power Automate.|Link email to a layer with Power Automate.
+!حدود ذكرها المتحدث: 250 طلبًا في الدقيقة، و1000 سجل في الطلب. قسّم الطبقات الكبيرة على عدة طلبات.|Limits the speaker gave: 250 calls a minute and 1,000 records per call. Split large layers over several calls.
+@F8e6TZdgLLo|seen
+17|شغّل ArcGIS Pro من قائمة البرامج.|Start ArcGIS Pro from the programs menu.
+28|سجّل الدخول بحساب ArcGIS Online.|Sign in with your ArcGIS Online account.
+39|أنشئ مشروعًا جديدًا وحدد اسمه ومجلده.|Create a new project with its name and folder.
+49|أضف خريطة من تبويب Insert.|Add a map from the Insert tab.
+71|تنقّل بين تبويبات الشريط.|Move through the ribbon’s tabs.
+82|غيّر الخلفية إلى صور الأقمار.|Change the basemap to imagery.
+93|أضف بيانات المباني بـAdd Data.|Add the buildings data with Add Data.
+114|انقر مبنى لترى بياناته.|Click a building to see its data.
+!واجهة 2015 قديمة الشكل، لكن التسلسل نفسه ما زال صحيحًا.|The 2015 interface looks old, but the sequence still holds.
+@0S0ev3dhaVI|seen
+22|اختر التبويب حسب المهمة: Analysis للتحليل وEdit للتحرير.|Pick the tab for the job: Analysis to analyse, Edit to edit.
+35|ابحث عن الأدوات داخل الشريط.|Find the tools in the ribbon.
+49|اعرف اللوحين: Contents يسارًا وCatalog يمينًا.|Know the two panes: Contents on the left, Catalog on the right.
+63|انقر الطبقة بالزر الأيمن للرموز والتسميات والجدول.|Right-click a layer for symbology, labels and its table.
+77|افتح مجلدات المشروع وقواعده من Catalog.|Open the project’s folders and databases in Catalog.
+90|أضف طبقة من Catalog إلى الخريطة.|Add a layer from Catalog to the map.
+118|في المشهد استخدم الحلقة للتحرك وتغيير الزاوية.|In a scene use the ring to move and change the angle.
+146|أعد أي لوح مغلق من تبويب View.|Bring back any closed pane from the View tab.
