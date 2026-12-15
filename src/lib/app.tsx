@@ -62,7 +62,10 @@ export function AppProvider({ children }: { children: ReactNode }) {
 
 export function useRoute(): [string, string | undefined] {
   const read = () => {
-    const [page = '', arg] = location.hash.slice(1).split('--')
+    // Only the first "--" separates: some video ids contain one themselves.
+    const hash = location.hash.slice(1)
+    const cut = hash.indexOf('--')
+    const [page, arg] = cut < 0 ? [hash, undefined] : [hash.slice(0, cut), hash.slice(cut + 2)]
     return [page, arg && decodeURIComponent(arg)] as [string, string | undefined]
   }
   const [route, setRoute] = useState(read)

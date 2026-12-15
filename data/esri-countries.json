@@ -1,0 +1,1092 @@
+{
+ "countries": [
+  {
+   "cc": "SA",
+   "ar": "السعودية",
+   "en": "Saudi Arabia",
+   "region": "arab",
+   "lang": {
+    "ar": "العربية والإنجليزية",
+    "en": "Arabic and English"
+   },
+   "channels": [
+    "EsriSaudiArabiaTraining"
+   ]
+  },
+  {
+   "cc": "AE",
+   "ar": "الإمارات",
+   "en": "United Arab Emirates",
+   "region": "arab",
+   "lang": {
+    "ar": "الإنجليزية",
+    "en": "English"
+   },
+   "channels": [
+    "gistecommunity"
+   ]
+  },
+  {
+   "cc": "OM",
+   "ar": "عُمان",
+   "en": "Oman",
+   "region": "arab",
+   "lang": {
+    "ar": "الإنجليزية",
+    "en": "English"
+   },
+   "channels": [
+    "esrimuscat"
+   ],
+   "note": {
+    "ar": "أغلب القناة لقاءات واحتفالات، ووجدنا فيها فيديو تعليميًا واحدًا.",
+    "en": "Mostly interviews and events; one tutorial found."
+   }
+  },
+  {
+   "cc": "BH",
+   "ar": "البحرين",
+   "en": "Bahrain",
+   "region": "arab",
+   "lang": {
+    "ar": "الإنجليزية",
+    "en": "English"
+   },
+   "channels": [
+    "microcentergroup4888"
+   ],
+   "note": {
+    "ar": "قناة الموزع تغطي برامج أخرى أيضًا.",
+    "en": "The distributor also covers other software."
+   }
+  },
+  {
+   "cc": "JO",
+   "ar": "الأردن",
+   "en": "Jordan",
+   "region": "arab",
+   "lang": {
+    "ar": "العربية",
+    "en": "Arabic"
+   },
+   "channels": [
+    "infographjordan3067"
+   ]
+  },
+  {
+   "cc": "TN",
+   "ar": "تونس",
+   "en": "Tunisia",
+   "region": "arab",
+   "lang": {
+    "ar": "الفرنسية",
+    "en": "French"
+   },
+   "channels": [
+    "esritunisia"
+   ],
+   "note": {
+    "ar": "القناة تعرض أخبارًا ومؤتمرات، ولم نجد فيها درسًا عمليًا بعد.",
+    "en": "News and conference sessions only; no hands-on lesson found yet."
+   }
+  },
+  {
+   "cc": "US",
+   "ar": "الولايات المتحدة",
+   "en": "United States",
+   "region": "amer",
+   "lang": {
+    "ar": "الإنجليزية",
+    "en": "English"
+   },
+   "channels": [
+    "esri_arcgis",
+    "esrimaps",
+    "EsriDevs"
+   ],
+   "note": {
+    "ar": "القناة العالمية لـEsri، ومنها تبدأ الميزات الجديدة.",
+    "en": "Esri’s global channel, where new features appear first."
+   }
+  },
+  {
+   "cc": "CA",
+   "ar": "كندا",
+   "en": "Canada",
+   "region": "amer",
+   "lang": {
+    "ar": "الإنجليزية",
+    "en": "English"
+   },
+   "channels": [
+    "ESRICanadaTV",
+    "esricanadahighereducationr7164"
+   ]
+  },
+  {
+   "cc": "MX",
+   "ar": "المكسيك",
+   "en": "Mexico",
+   "region": "amer",
+   "lang": {
+    "ar": "الإسبانية",
+    "en": "Spanish"
+   },
+   "channels": [
+    "esrimx"
+   ]
+  },
+  {
+   "cc": "CR",
+   "ar": "كوستاريكا",
+   "en": "Costa Rica",
+   "region": "amer",
+   "lang": {
+    "ar": "الإسبانية",
+    "en": "Spanish"
+   },
+   "channels": [
+    "GeotecnologiasCR"
+   ]
+  },
+  {
+   "cc": "SV",
+   "ar": "السلفادور",
+   "en": "El Salvador",
+   "region": "amer",
+   "lang": {
+    "ar": "الإسبانية",
+    "en": "Spanish"
+   },
+   "channels": [
+    "geosiss.a.9301"
+   ]
+  },
+  {
+   "cc": "PA",
+   "ar": "بنما",
+   "en": "Panama",
+   "region": "amer",
+   "lang": {
+    "ar": "الإسبانية",
+    "en": "Spanish"
+   },
+   "channels": [
+    "esripanama7644",
+    "EsriColombia"
+   ]
+  },
+  {
+   "cc": "DO",
+   "ar": "الدومينيكان",
+   "en": "Dominican Republic",
+   "region": "amer",
+   "lang": {
+    "ar": "الإسبانية",
+    "en": "Spanish"
+   },
+   "channels": [
+    "geomaticaytecnologiagmt5679"
+   ]
+  },
+  {
+   "cc": "CO",
+   "ar": "كولومبيا",
+   "en": "Colombia",
+   "region": "amer",
+   "lang": {
+    "ar": "الإسبانية",
+    "en": "Spanish"
+   },
+   "channels": [
+    "EsriColombia"
+   ]
+  },
+  {
+   "cc": "VE",
+   "ar": "فنزويلا",
+   "en": "Venezuela",
+   "region": "amer",
+   "lang": {
+    "ar": "الإسبانية",
+    "en": "Spanish"
+   },
+   "channels": [
+    "EsriVenezuelaTV"
+   ]
+  },
+  {
+   "cc": "EC",
+   "ar": "الإكوادور",
+   "en": "Ecuador",
+   "region": "amer",
+   "lang": {
+    "ar": "الإسبانية",
+    "en": "Spanish"
+   },
+   "channels": [
+    "esriecuador2864",
+    "EsriColombia"
+   ]
+  },
+  {
+   "cc": "PE",
+   "ar": "بيرو",
+   "en": "Peru",
+   "region": "amer",
+   "lang": {
+    "ar": "الإسبانية",
+    "en": "Spanish"
+   },
+   "channels": [
+    "telematicagis"
+   ]
+  },
+  {
+   "cc": "BR",
+   "ar": "البرازيل",
+   "en": "Brazil",
+   "region": "amer",
+   "lang": {
+    "ar": "البرتغالية",
+    "en": "Portuguese"
+   },
+   "channels": [
+    "imagemesri"
+   ]
+  },
+  {
+   "cc": "BO",
+   "ar": "بوليفيا",
+   "en": "Bolivia",
+   "region": "amer",
+   "lang": {
+    "ar": "الإسبانية",
+    "en": "Spanish"
+   },
+   "channels": [
+    "inteligenciageoespacial"
+   ]
+  },
+  {
+   "cc": "PY",
+   "ar": "باراغواي",
+   "en": "Paraguay",
+   "region": "amer",
+   "lang": {
+    "ar": "الإسبانية",
+    "en": "Spanish"
+   },
+   "channels": [
+    "EsriParaguay"
+   ]
+  },
+  {
+   "cc": "CL",
+   "ar": "تشيلي",
+   "en": "Chile",
+   "region": "amer",
+   "lang": {
+    "ar": "الإسبانية",
+    "en": "Spanish"
+   },
+   "channels": [
+    "esri-chile"
+   ]
+  },
+  {
+   "cc": "AR",
+   "ar": "الأرجنتين",
+   "en": "Argentina",
+   "region": "amer",
+   "lang": {
+    "ar": "الإسبانية",
+    "en": "Spanish"
+   },
+   "channels": [
+    "Aeroterra_GIS"
+   ]
+  },
+  {
+   "cc": "UY",
+   "ar": "أوروغواي",
+   "en": "Uruguay",
+   "region": "amer",
+   "lang": {
+    "ar": "الإسبانية",
+    "en": "Spanish"
+   },
+   "channels": [
+    "ICAUruguay"
+   ],
+   "note": {
+    "ar": "قناة شريك لـEsri وليست قناة الموزع.",
+    "en": "A partner channel, not the distributor’s."
+   }
+  },
+  {
+   "cc": "GB",
+   "ar": "بريطانيا",
+   "en": "United Kingdom",
+   "region": "euro",
+   "lang": {
+    "ar": "الإنجليزية",
+    "en": "English"
+   },
+   "channels": [
+    "ESRIUK1",
+    "esriukeducation"
+   ]
+  },
+  {
+   "cc": "IE",
+   "ar": "أيرلندا",
+   "en": "Ireland",
+   "region": "euro",
+   "lang": {
+    "ar": "الإنجليزية",
+    "en": "English"
+   },
+   "channels": [
+    "EsriIreland"
+   ]
+  },
+  {
+   "cc": "FR",
+   "ar": "فرنسا",
+   "en": "France",
+   "region": "euro",
+   "lang": {
+    "ar": "الفرنسية",
+    "en": "French"
+   },
+   "channels": [
+    "esrifrance"
+   ]
+  },
+  {
+   "cc": "DE",
+   "ar": "ألمانيا وسويسرا",
+   "en": "Germany and Switzerland",
+   "region": "euro",
+   "lang": {
+    "ar": "الألمانية",
+    "en": "German"
+   },
+   "channels": [
+    "EsriDeutschlandTV"
+   ]
+  },
+  {
+   "cc": "AT",
+   "ar": "النمسا",
+   "en": "Austria",
+   "region": "euro",
+   "lang": {
+    "ar": "الألمانية",
+    "en": "German"
+   },
+   "channels": [
+    "synergisinformationssysteme"
+   ]
+  },
+  {
+   "cc": "BE",
+   "ar": "بلجيكا ولوكسمبورغ",
+   "en": "Belgium and Luxembourg",
+   "region": "euro",
+   "lang": {
+    "ar": "الهولندية والفرنسية",
+    "en": "Dutch and French"
+   },
+   "channels": [
+    "EsriBeLux"
+   ]
+  },
+  {
+   "cc": "NL",
+   "ar": "هولندا",
+   "en": "Netherlands",
+   "region": "euro",
+   "lang": {
+    "ar": "الهولندية",
+    "en": "Dutch"
+   },
+   "channels": [
+    "esrinederland"
+   ]
+  },
+  {
+   "cc": "ES",
+   "ar": "إسبانيا",
+   "en": "Spain",
+   "region": "euro",
+   "lang": {
+    "ar": "الإسبانية",
+    "en": "Spanish"
+   },
+   "channels": [
+    "esriSpainTV"
+   ]
+  },
+  {
+   "cc": "PT",
+   "ar": "البرتغال",
+   "en": "Portugal",
+   "region": "euro",
+   "lang": {
+    "ar": "البرتغالية",
+    "en": "Portuguese"
+   },
+   "channels": [
+    "EsriPortugalOficial"
+   ]
+  },
+  {
+   "cc": "IT",
+   "ar": "إيطاليا",
+   "en": "Italy",
+   "region": "euro",
+   "lang": {
+    "ar": "الإيطالية",
+    "en": "Italian"
+   },
+   "channels": [
+    "esriitalia2025"
+   ]
+  },
+  {
+   "cc": "PL",
+   "ar": "بولندا",
+   "en": "Poland",
+   "region": "euro",
+   "lang": {
+    "ar": "البولندية",
+    "en": "Polish"
+   },
+   "channels": [
+    "EsriPolska"
+   ]
+  },
+  {
+   "cc": "CZ",
+   "ar": "التشيك",
+   "en": "Czechia",
+   "region": "euro",
+   "lang": {
+    "ar": "التشيكية",
+    "en": "Czech"
+   },
+   "channels": [
+    "ArcdataPrahaTV"
+   ]
+  },
+  {
+   "cc": "RO",
+   "ar": "رومانيا",
+   "en": "Romania",
+   "region": "euro",
+   "lang": {
+    "ar": "الرومانية",
+    "en": "Romanian"
+   },
+   "channels": [
+    "esrirotv"
+   ]
+  },
+  {
+   "cc": "BG",
+   "ar": "بلغاريا",
+   "en": "Bulgaria",
+   "region": "euro",
+   "lang": {
+    "ar": "البلغارية",
+    "en": "Bulgarian"
+   },
+   "channels": [
+    "EsriBulgaria-gis"
+   ]
+  },
+  {
+   "cc": "SE",
+   "ar": "السويد",
+   "en": "Sweden",
+   "region": "euro",
+   "lang": {
+    "ar": "السويدية",
+    "en": "Swedish"
+   },
+   "channels": [
+    "EsriSverigeTV"
+   ]
+  },
+  {
+   "cc": "NO",
+   "ar": "النرويج",
+   "en": "Norway",
+   "region": "euro",
+   "lang": {
+    "ar": "النرويجية",
+    "en": "Norwegian"
+   },
+   "channels": [
+    "GeodataAS"
+   ]
+  },
+  {
+   "cc": "DK",
+   "ar": "الدنمارك",
+   "en": "Denmark",
+   "region": "euro",
+   "lang": {
+    "ar": "الدنماركية",
+    "en": "Danish"
+   },
+   "channels": [
+    "geoinfoas1487"
+   ]
+  },
+  {
+   "cc": "FI",
+   "ar": "فنلندا",
+   "en": "Finland",
+   "region": "euro",
+   "lang": {
+    "ar": "الفنلندية",
+    "en": "Finnish"
+   },
+   "channels": [
+    "esrifinland"
+   ]
+  },
+  {
+   "cc": "EE",
+   "ar": "إستونيا",
+   "en": "Estonia",
+   "region": "euro",
+   "lang": {
+    "ar": "الإستونية",
+    "en": "Estonian"
+   },
+   "channels": [
+    "alphagis_ee"
+   ]
+  },
+  {
+   "cc": "LT",
+   "ar": "ليتوانيا",
+   "en": "Lithuania",
+   "region": "euro",
+   "lang": {
+    "ar": "الليتوانية",
+    "en": "Lithuanian"
+   },
+   "channels": [
+    "HnitBaltic-GIS"
+   ]
+  },
+  {
+   "cc": "UA",
+   "ar": "أوكرانيا",
+   "en": "Ukraine",
+   "region": "euro",
+   "lang": {
+    "ar": "الأوكرانية",
+    "en": "Ukrainian"
+   },
+   "channels": [
+    "ESRIUkraine",
+    "ECOMMCo"
+   ]
+  },
+  {
+   "cc": "TR",
+   "ar": "تركيا",
+   "en": "Türkiye",
+   "region": "euro",
+   "lang": {
+    "ar": "التركية",
+    "en": "Turkish"
+   },
+   "channels": [
+    "esri-turkiye",
+    "esriturkiyeegitim152"
+   ]
+  },
+  {
+   "cc": "IL",
+   "ar": "إسرائيل",
+   "en": "Israel",
+   "region": "asia",
+   "lang": {
+    "ar": "العبرية والإنجليزية",
+    "en": "Hebrew and English"
+   },
+   "channels": [
+    "systematicsgisesri6861"
+   ]
+  },
+  {
+   "cc": "KZ",
+   "ar": "كازاخستان ووسط آسيا",
+   "en": "Kazakhstan and Central Asia",
+   "region": "asia",
+   "lang": {
+    "ar": "الروسية",
+    "en": "Russian"
+   },
+   "channels": [
+    "esricis"
+   ],
+   "note": {
+    "ar": "قناة Data+ International، وتذكر أنها تغطي أيضًا أرمينيا وقيرغيزستان.",
+    "en": "Data+ International, which says it also covers Armenia and Kyrgyzstan."
+   }
+  },
+  {
+   "cc": "IN",
+   "ar": "الهند",
+   "en": "India",
+   "region": "asia",
+   "lang": {
+    "ar": "الإنجليزية",
+    "en": "English"
+   },
+   "channels": [
+    "esriindia"
+   ]
+  },
+  {
+   "cc": "BD",
+   "ar": "بنغلاديش",
+   "en": "Bangladesh",
+   "region": "asia",
+   "lang": {
+    "ar": "الإنجليزية",
+    "en": "English"
+   },
+   "channels": [
+    "EsriBangladesh"
+   ],
+   "note": {
+    "ar": "في القناة فيديوهان تعريفيان فقط.",
+    "en": "The channel has only two promotional videos."
+   }
+  },
+  {
+   "cc": "LK",
+   "ar": "سريلانكا",
+   "en": "Sri Lanka",
+   "region": "asia",
+   "lang": {
+    "ar": "الإنجليزية",
+    "en": "English"
+   },
+   "channels": [
+    "GISSolutions-sl"
+   ],
+   "note": {
+    "ar": "لم نتأكد من صفة القناة الرسمية لدى Esri.",
+    "en": "We could not confirm the channel’s official status with Esri."
+   }
+  },
+  {
+   "cc": "JP",
+   "ar": "اليابان",
+   "en": "Japan",
+   "region": "asia",
+   "lang": {
+    "ar": "اليابانية",
+    "en": "Japanese"
+   },
+   "channels": [
+    "esrijapan"
+   ]
+  },
+  {
+   "cc": "KR",
+   "ar": "كوريا الجنوبية",
+   "en": "South Korea",
+   "region": "asia",
+   "lang": {
+    "ar": "الكورية",
+    "en": "Korean"
+   },
+   "channels": [
+    "esrikorea8834"
+   ]
+  },
+  {
+   "cc": "TW",
+   "ar": "تايوان",
+   "en": "Taiwan",
+   "region": "asia",
+   "lang": {
+    "ar": "الصينية",
+    "en": "Chinese"
+   },
+   "channels": [
+    "IDT-EsriTW"
+   ]
+  },
+  {
+   "cc": "HK",
+   "ar": "هونغ كونغ",
+   "en": "Hong Kong",
+   "region": "asia",
+   "lang": {
+    "ar": "الصينية والإنجليزية",
+    "en": "Chinese and English"
+   },
+   "channels": [
+    "esrichinahk"
+   ]
+  },
+  {
+   "cc": "TH",
+   "ar": "تايلاند",
+   "en": "Thailand",
+   "region": "asia",
+   "lang": {
+    "ar": "التايلاندية",
+    "en": "Thai"
+   },
+   "channels": [
+    "esri_Thailand",
+    "esrithsupport"
+   ]
+  },
+  {
+   "cc": "VN",
+   "ar": "فيتنام",
+   "en": "Vietnam",
+   "region": "asia",
+   "lang": {
+    "ar": "الفيتنامية",
+    "en": "Vietnamese"
+   },
+   "channels": [
+    "esrivietnam"
+   ]
+  },
+  {
+   "cc": "MY",
+   "ar": "ماليزيا",
+   "en": "Malaysia",
+   "region": "asia",
+   "lang": {
+    "ar": "الإنجليزية",
+    "en": "English"
+   },
+   "channels": [
+    "EsriMalaysia"
+   ]
+  },
+  {
+   "cc": "SG",
+   "ar": "سنغافورة",
+   "en": "Singapore",
+   "region": "asia",
+   "lang": {
+    "ar": "الإنجليزية",
+    "en": "English"
+   },
+   "channels": [
+    "Esri-Singapore",
+    "EsriSouthAsia"
+   ]
+  },
+  {
+   "cc": "ID",
+   "ar": "إندونيسيا",
+   "en": "Indonesia",
+   "region": "asia",
+   "lang": {
+    "ar": "الإندونيسية والإنجليزية",
+    "en": "Indonesian and English"
+   },
+   "channels": [
+    "EsriIndonesia",
+    "esriindonesiaeducationcomm172"
+   ]
+  },
+  {
+   "cc": "PH",
+   "ar": "الفلبين",
+   "en": "Philippines",
+   "region": "asia",
+   "lang": {
+    "ar": "الإنجليزية",
+    "en": "English"
+   },
+   "channels": [
+    "geodatasystems204"
+   ]
+  },
+  {
+   "cc": "AU",
+   "ar": "أستراليا",
+   "en": "Australia",
+   "region": "asia",
+   "lang": {
+    "ar": "الإنجليزية",
+    "en": "English"
+   },
+   "channels": [
+    "EsriAustralia"
+   ]
+  },
+  {
+   "cc": "NZ",
+   "ar": "نيوزيلندا",
+   "en": "New Zealand",
+   "region": "asia",
+   "lang": {
+    "ar": "الإنجليزية",
+    "en": "English"
+   },
+   "channels": [
+    "eagletechnologynz"
+   ]
+  },
+  {
+   "cc": "ZA",
+   "ar": "جنوب أفريقيا",
+   "en": "South Africa",
+   "region": "afri",
+   "lang": {
+    "ar": "الإنجليزية",
+    "en": "English"
+   },
+   "channels": [
+    "esrisouthafrica2773"
+   ]
+  },
+  {
+   "cc": "KE",
+   "ar": "كينيا وشرق أفريقيا",
+   "en": "Kenya and Eastern Africa",
+   "region": "afri",
+   "lang": {
+    "ar": "الإنجليزية",
+    "en": "English"
+   },
+   "channels": [
+    "EsriEA"
+   ]
+  },
+  {
+   "cc": "RW",
+   "ar": "رواندا",
+   "en": "Rwanda",
+   "region": "afri",
+   "lang": {
+    "ar": "الإنجليزية",
+    "en": "English"
+   },
+   "channels": [
+    "esrirwanda9534"
+   ],
+   "note": {
+    "ar": "في القناة عرض مؤتمر واحد فقط.",
+    "en": "The channel has a single conference talk."
+   }
+  },
+  {
+   "cc": "GH",
+   "ar": "غانا وغرب أفريقيا",
+   "en": "Ghana and West Africa",
+   "region": "afri",
+   "lang": {
+    "ar": "الإنجليزية",
+    "en": "English"
+   },
+   "channels": [
+    "Sambusgeospatial"
+   ]
+  },
+  {
+   "cc": "SN",
+   "ar": "السنغال",
+   "en": "Senegal",
+   "region": "afri",
+   "lang": {
+    "ar": "الفرنسية",
+    "en": "French"
+   },
+   "channels": [
+    "esrisenegal4851"
+   ]
+  },
+  {
+   "cc": "AO",
+   "ar": "أنغولا",
+   "en": "Angola",
+   "region": "afri",
+   "lang": {
+    "ar": "البرتغالية",
+    "en": "Portuguese"
+   },
+   "channels": [
+    "SINFICESRI"
+   ]
+  }
+ ],
+ "none": [
+  {
+   "cc": "EG",
+   "ar": "مصر",
+   "en": "Egypt"
+  },
+  {
+   "cc": "SD",
+   "ar": "السودان",
+   "en": "Sudan"
+  },
+  {
+   "cc": "LY",
+   "ar": "ليبيا",
+   "en": "Libya"
+  },
+  {
+   "cc": "MA",
+   "ar": "المغرب",
+   "en": "Morocco"
+  },
+  {
+   "cc": "DZ",
+   "ar": "الجزائر",
+   "en": "Algeria"
+  },
+  {
+   "cc": "QA",
+   "ar": "قطر",
+   "en": "Qatar"
+  },
+  {
+   "cc": "KW",
+   "ar": "الكويت",
+   "en": "Kuwait"
+  },
+  {
+   "cc": "IQ",
+   "ar": "العراق",
+   "en": "Iraq"
+  },
+  {
+   "cc": "LB",
+   "ar": "لبنان",
+   "en": "Lebanon"
+  },
+  {
+   "cc": "GR",
+   "ar": "اليونان",
+   "en": "Greece"
+  },
+  {
+   "cc": "HU",
+   "ar": "المجر",
+   "en": "Hungary"
+  },
+  {
+   "cc": "SK",
+   "ar": "سلوفاكيا",
+   "en": "Slovakia"
+  },
+  {
+   "cc": "HR",
+   "ar": "كرواتيا",
+   "en": "Croatia"
+  },
+  {
+   "cc": "SI",
+   "ar": "سلوفينيا",
+   "en": "Slovenia"
+  },
+  {
+   "cc": "RS",
+   "ar": "صربيا",
+   "en": "Serbia"
+  },
+  {
+   "cc": "IS",
+   "ar": "آيسلندا",
+   "en": "Iceland"
+  },
+  {
+   "cc": "GE",
+   "ar": "جورجيا",
+   "en": "Georgia"
+  },
+  {
+   "cc": "AZ",
+   "ar": "أذربيجان",
+   "en": "Azerbaijan"
+  },
+  {
+   "cc": "UZ",
+   "ar": "أوزبكستان",
+   "en": "Uzbekistan"
+  },
+  {
+   "cc": "PK",
+   "ar": "باكستان",
+   "en": "Pakistan"
+  },
+  {
+   "cc": "NP",
+   "ar": "نيبال",
+   "en": "Nepal"
+  },
+  {
+   "cc": "MN",
+   "ar": "منغوليا",
+   "en": "Mongolia"
+  },
+  {
+   "cc": "ET",
+   "ar": "إثيوبيا",
+   "en": "Ethiopia"
+  },
+  {
+   "cc": "UG",
+   "ar": "أوغندا",
+   "en": "Uganda"
+  },
+  {
+   "cc": "ZM",
+   "ar": "زامبيا",
+   "en": "Zambia"
+  },
+  {
+   "cc": "CM",
+   "ar": "الكاميرون",
+   "en": "Cameroon"
+  },
+  {
+   "cc": "CI",
+   "ar": "ساحل العاج",
+   "en": "Côte d’Ivoire"
+  },
+  {
+   "cc": "MZ",
+   "ar": "موزمبيق",
+   "en": "Mozambique"
+  },
+  {
+   "cc": "JM",
+   "ar": "جامايكا",
+   "en": "Jamaica"
+  },
+  {
+   "cc": "TT",
+   "ar": "ترينيداد وتوباغو",
+   "en": "Trinidad and Tobago"
+  },
+  {
+   "cc": "PR",
+   "ar": "بورتوريكو",
+   "en": "Puerto Rico"
+  }
+ ]
+}

@@ -1,0 +1,410 @@
+# video id | workflow id | Arabic title written by us. Facts come from esri-raw.json.
+VSz6x5H20hI|pro-tips|إنشاء قالب مشروع في ArcGIS Pro
+_4njTwjlrQs|pro-start|مقدمة إلى ArcGIS Pro
+sxdtwLXw42Q|webmap|متصفح الخرائط الجديد Map Viewer
+tzy-Iw_3b7M|urban|إدخال نماذج SketchUp إلى ArcGIS Urban
+ysxBD0xDBw0|indoors|التعريف بـArcGIS Indoors
+8bEgg3Vp-EY|field|إدارة المهام الميدانية الذكية
+9lzB-GXD01E|twin|التوأم الرقمي في التطبيق
+ZTHkoFjx-Qk|deep|قدرات GeoAI في ArcGIS
+JuEeTa2aTu4|ai|نظم المعلومات الجغرافية والذكاء الاصطناعي
+oBLgRjwBgyY|strategy|ما هي نظم المعلومات الجغرافية؟
+iINb7sTfx24|news|تحديثات تقنيات ArcGIS
+kPQmT2pGhEI|enterprise|ورش مؤتمر Esri MENA: التحليل والنشر والبيانات اللحظية
+OtE8AT9ihWw|deep|تعلّم الآلة والتعلّم العميق مع صور ArcGIS
+cQsgS9xAE4c|dashboard|نصائح تصميم لوحة العمليات
+opWCWJ43JzM|integrate|مزامنة SAP مع GIS
+MfjZN85DeNI|strategy|تحقيق قيمة للأعمال من GIS
+jNWewP49PQg|webapp|واجهات حديثة بـGeocortex للويب والجوال
+GYfLG_Q16ZI|drone|صور الدرون في منصة ArcGIS
+s0V4cg5erOo|twin|كيف تنشئ توأمًا رقميًا
+ZQAlPGTxSW4|ops|بناء نظام GIS حرج ومراقبته وصيانته
+YeCv1RP862g|ops|أفضل ممارسات أمان ArcGIS Enterprise
+jzTXN6shEdY|enterprise|تصميم أنظمة ArcGIS بمعمارية سليمة
+tt_tEkfOeDE|pro-start|ArcGIS Pro: العمود الفقري لنظامك
+MRAX6oK8eX4|drone|خرائط الواقع من الدرون والطائرة والقمر
+KP1HMa24LEM|imagery|إدارة الصور وتحليلها على نطاق واسع
+C1iMxjOeQZc|ai|GeoAI والذكاء التوليدي في ArcGIS
+om0JahVChCc|realtime|بنية إدارة الأزمات والطوارئ
+Xxgz-pf_kUA|survey|نماذج ذكية تعمل بالشبكة وبدونها
+oRsPGBOBGbA|hub|إشراك المجتمع بالبيانات المفتوحة
+HGIP4hnoxKc|ops|التوافر العالي والتعافي من الكوارث
+PcRirgdKlxg|visibility|خرائط تغطية شبكات الاتصالات
+2ZH9diSPx6g|stats|تحليل مبسط مع ArcGIS Insights
+Hq1p6X1KLFE|raster|مؤشرات Sentinel-2 في ArcGIS Online
+TAj8X71Z19M|indoors|خرائط داخلية ثلاثية الأبعاد
+xq34OQnDPlE|dashboard|لوحات ArcGIS: اصنع قرارات أفضل
+uArB3YOAUCE|enterprise|إنشاء نظام ArcGIS Enterprise آمن ومرن
+1EF4M0aXPbc|webapp|ندوة Experience Builder
+lTt2joKTD-g|webapp|التعرف على واجهة Experience Builder
+twShvAvVgZc|field|نصائح Field Maps
+zjQhPOi35mM|bigdata|البيانات الضخمة مع GeoAnalytics Engine
+A6i63FntbM4|stats|أدوات التحليل المكاني: جديد 2026
+0_kXMq1eZ4g|pro-start|التعريف بـArcGIS Pro
+6xNpCDLUgGI|pro-start|استكشاف البيانات في ArcGIS Pro
+poqaJRppnZo|pro-start|إنشاء مشروع في ArcGIS Pro
+z2QdmKNRGG8|field|هل تعمل خرائط PDF في Field Maps؟
+sJvfUugrBjg|arcade|تطبيق تعبيرات Arcade في ArcGIS Pro
+jjcv6V0Qy_s|news|الجديد في ArcGIS Online، نوفمبر 2026
+SuS4m0_CyNY|news|الجديد في ArcGIS Enterprise 12.2
+rBH7TvJ-KcE|news|الجديد في ArcGIS Pro 3.8
+ailBP64xOY4|webapp|أساسيات التطبيقات في ArcGIS
+cagRrk8Pr3o|publish|أساسيات المشاركة في ArcGIS
+c9IHs2hidKw|join|Append أم Merge: أيهما تستخدم؟
+j-cCXNSfdAc|ai|نماذج ووكلاء الذكاء الاصطناعي داخل ArcGIS
+CwLe0BCVqlc|deep|الذكاء الاصطناعي المكاني: جديد 2026
+Zx7d_fuP3A0|ops|بناء أنظمة حرجة على ArcGIS
+p_nKN90SUSE|webmap|أدوات الخريطة في ArcGIS Online
+dagIHEx8wPs|join|أداة Join في ArcGIS Online
+3voyyopbhrc|admin|إعداد تسجيل الدخول الموحد
+xmKhCD_Uyj8|arcade|أساسيات Arcade لمحتوى مخصص
+peZh-Fidi5Q|pro-tips|نصائح خبراء لزيادة الكفاءة
+k0W1F-KWOY4|edit|إنشاء البيانات وتحريرها في ArcGIS Pro
+QZ-MTmdygM0|webapp|إعداد قالب Sidebar في Instant Apps
+rfF6R6-OzRU|pro-start|أساسات أقوى في ArcGIS Pro
+kreTvvezrC4|field|تطبيق توزيع المهام على الفرق الميدانية
+oX570lcPce8|integrate|البداية مع ArcGIS for Excel
+UOIkN8-NpIw|webapp|تضمين خريطة ويب داخل صفحة
+vBSsNPX9WJQ|field|إعداد زر في QuickCapture
+QRuiiv8Axs8|integrate|ربط مستندات SharePoint بمواقعها
+h6UFRNg97NE|field|العمليات الميدانية للبنية التحتية
+hQ29P-xwBLQ|pro-start|البداية مع ArcGIS Pro
+g71qL-Ughd4|business|التعرف على Business Analyst
+IhEn8yRQ_-c|story|كيف تنشئ ArcGIS StoryMap
+Xh8ifSbKlkU|scene|إنشاء مشهد ويب من ArcGIS Pro
+Fo9tP9qkm8k|gdb|تصميم السجلات المرتبطة للنشر على الويب
+g1LVo1aYw-U|imagery|تحليل الصور في ArcGIS
+oprEyMCKyug|edit|تحرير بياناتك في ArcGIS Pro
+uLgOIzWeKv8|layout|بناء تخطيط الخريطة
+q_7XrbLZrMc|admin|تثبيت ArcGIS Pro وترخيصه
+BXbpl-rsHXk|pro-tips|إضافة أكثر من خلفية للخريطة
+1fBuNs8FHJw|pro-tips|تخصيص أشرطة الأدوات
+U7Oj4oUzccM|stats|الانحدار الجغرافي متعدد المقاييس MGWR
+9ZzCXdqS-q0|flood|محاكاة الفيضان في ArcGIS Pro
+WZ8lZxDNXaY|pro-tips|خمس نصائح سريعة للإنتاجية
+IvmaeQhnJVA|layout|إنشاء سلسلة خرائط موضوعية
+uGkxvCbccP0|ops|لوحة حالة خدمات ArcGIS Online
+rni0vTLodZE|dashboard|لوحة ArcGIS تفاعلية
+8if1f7JHuRM|dashboard|إنشاء لوحة وتصميمها
+PaMNnWwPDT0|imagery|تجنب أخطاء الذكاء الاصطناعي في تحليل الصور
+980OEnnKQug|stats|تحليل الانحراف المعياري في Map Viewer
+lA-Vlghh9AY|webmap|رفع البيانات وتنسيقها في ArcGIS Online
+5NC9LoSdEGk|webmap|تحسين استخدام ArcGIS Online
+i6WjKCkYGFk|ai|مقدمة إلى مساعدات الذكاء الاصطناعي
+MYxQOAgMixw|utility|مقدمة إلى Utility Network
+956vNypziz0|publish|النشر على الويب
+LXkcGSU4nDw|overlay|التحليل المكاني مع ArcGIS Pro
+99cH1LEwntA|webmap|محتوى جاهز للاستخدام
+RIPUAvt0Y98|imagery|إدارة الصور وتحليلها
+c6FiHN61YpY|deep|التعلّم العميق
+IOq7htGv3wc|pro-tips|نصائح وحيل ArcGIS Pro
+UUPoQ_lajQM|overlay|تحليلات متقدمة في ArcGIS Pro
+EhFIdSVeJVw|symbology|دروس خرائطية من جون نيلسون
+OHT_fUvhCuA|model|الشكل الجديد لـModelBuilder في Pro 3.6
+CVQVJ6sbCSg|pro-start|مقدمة ArcGIS Pro وأهم ميزاته
+b8h7YYhO2ZA|join|هندسة البيانات في ArcGIS Pro
+CvW_y6sKciU|symbology|رسم الخرائط مع ArcGIS والذكاء الاصطناعي
+HIIrdu42eBc|news|تحديثات ArcGIS Online وEnterprise
+uuFGKDBAe6M|symbology|فن الخرائط في ArcGIS
+UvyfxX9mKrs|ops|الحوكمة في ArcGIS
+hl3Dpb55Uvg|utility|تخطيط فصل الشبكة رقميًا
+p8VqPOSy6_4|bim|تجهيز بيانات BIM آليًا لـArcGIS Enterprise
+7GthK3WeT4Y|webapp|كل ما تحتاجه عن Experience Builder
+lCajE80kzP0|model|إعداد المهام Tasks في ArcGIS Pro
+fTbwfu5wn-o|webmap|إدخال البيانات الجغرافية في عملك اليومي
+Sa73WVp2BAg|lidar|إدارة الغابات ببيانات LiDAR
+hqhyGu2o48w|drone|ابدأ توأمك الرقمي بخرائط الواقع
+vC8PC9T0fUE|ai|رؤية Esri للذكاء الاصطناعي
+MGY70B5nl74|edit|تعرّف على ArcGIS Web Editor (فرنسي)
+FvmOx6Lfus4|edit|تعرّف على ArcGIS Web Editor (هولندي)
+LzvOwyJ-NBM|pro-tips|نصائح وحيل ArcGIS Pro
+uXJYb-Pz6z4|pro-tips|نصائح Pro 2.6 (فرنسي)
+NdQwzODexD8|model|أتمتة Pro بالمهام والنماذج وبايثون
+hUiohVHoSgM|symbology|خلفية خريطة مخصصة
+gLI9tqxBkEE|field|العمل الميداني بذكاء مع Field Maps
+tSQjOhayOtQ|bigdata|ArcGIS مع Microsoft Fabric
+YAf0zFx9E2c|symbology|صنع الخرائط في ArcGIS Pro
+Y2YnF_XklM0|pro-start|البداية مع ArcGIS Pro
+ZCsRVvBoIqs|dashboard|البداية مع لوحات العمليات
+pBgXgoyXs5g|deep|عرض GeoAI
+T8ls23MfU9c|deep|التعلّم العميق وEmbeddings
+XjISGYdCmus|publish|الفرق بين النشر في Online وEnterprise
+kGmpnREjonY|webapp|مهارات التطوير في Experience Builder
+C8zwpdoGSz0|ai|تحليل النص والصورة بالذكاء الاصطناعي
+XRD0GBLM0jw|imagery|ما هو ArcGIS Image وكيف تستخدمه
+vv1B91QoLys|ai|تطوير وكلاء مكانيين مخصصين
+_QGwyfsz39Y|pro-start|عروض تقنية لـArcGIS Pro
+GGemrIG_Ne0|indoors|حالات عملية لـArcGIS Indoors
+4vo59ab9EaI|ai|الذكاء الاصطناعي عبر ArcGIS
+rWJBx5JhN_o|strategy|مقدمة إلى GIS مع ArcGIS
+gu-wNfd-mIM|field|إدارة المهام بـField Maps
+uy-W801i5ok|realtime|من البيانات اللحظية إلى القرار مع Velocity
+HJua_6qa1Wg|twin|نحو التوأم الرقمي بلا برمجة
+LDTKj8POkf0|migrate|الانتقال من ArcMap إلى Pro
+A9bF--rdWN8|stats|علم البيانات المكانية والنماذج التنبؤية
+sTpg11TsFkE|urban|تجارب غامرة مع CityEngine ومحركات الألعاب
+JHoUfhK0bKw|network|مسألة توجيه المركبات VRP
+8O578ASIq1o|scene|مشاهد ثلاثية الأبعاد بـScene Viewer
+RsAyBJBEK8M|webapp|تطبيقات تفاعلية بـExperience Builder
+Sy2Vkef6U5A|scene|تصوير ثلاثي الأبعاد بـScene Viewer
+NzkwTV8MTwM|survey|جمع بيانات الميدان بـSurvey123
+2bQ6kf2nkGc|admin|إدارة المستخدمين في ArcGIS Online
+EzLdobwxTd4|story|قصة مؤثرة بـStoryMaps
+0XVce1jiT4s|webmap|تحسين شكل خريطة الويب
+juY7wkpeen4|overlay|إنشاء النطاقات Buffer في ArcGIS Online
+3c_zeOBb3iY|business|أفضل موقع لمحطة شحن سيارات
+FqwjWo4kDR8|webapp|تطبيق خريطة بسيط بـWeb AppBuilder
+TEIeDOBBBVc|business|تحليل السكان بـBusiness Analyst
+b7GjEgPJ7YA|webapp|أداة التصفية في Web AppBuilder
+w4B1FoeKWd0|utility|من أنابيب الخشب إلى شبكة مياه رقمية
+LyBFJCNIy5I|flood|تقييم آثار الفيضان بـGIS
+ddI0NSNLNEs|deep|معالجة الصور: التعلّم العميق
+tes8oAjMVe8|urban|مقدمة إلى ArcGIS Urban
+wKfY03kyJi4|edit|التحرير والطوبولوجيا في ArcGIS Pro
+cOgrTDuRUiw|webapp|تخصيص أدوات Web AppBuilder
+_sWZB0YxbdU|pro-start|ندوة ArcGIS Pro
+KtrxtjR6gR4|python|ArcGIS للمطورين
+3ltWVlUrPm8|overlay|قوة التحليل في ArcGIS
+2yRO8NTq2mY|layout|العرض والمشاركة من ArcGIS Pro
+jvzLf1zsEWw|edit|استيراد البيانات وتحريرها وتحليلها
+GDDqXJ841EE|dashboard|لوحات تفاعلية في ArcGIS
+OZaH2flrlv4|publish|نشر الخرائط وطبقاتها من Pro
+tyMCvSoYlcc|publish|إعداد عروض الطبقات المستضافة
+HGYJSRv16WM|webmap|مقدمة إلى Map Viewer
+K7j-5tTG5qM|twin|توائم رقمية مبنية بـArcGIS
+Ij4G9YNKgJs|symbology|أساسيات Smart Mapping
+blk-Sgt9aZs|scene|صنع عروض فيديو في ArcGIS Pro
+gIGhcXVy89U|deep|اكتشاف الآليات في الصور بالتعلّم العميق
+tH-ONUnyxqs|model|استخدام ModelBuilder في Pro
+1mkHJpccrog|publish|إنشاء Vector Tiles في Pro
+vjReZbdwxGg|webapp|متى VertiGIS ومتى Experience Builder؟
+aWtuDU5WvIY|classify|تعلّم الآلة مع Image Analyst
+Ya8cQ5YylLQ|overlay|التحليلات في ArcGIS
+gezUSkfXECU|imagery|رفع ملف Raster إلى ArcGIS Online
+9eEbbtVNatM|deep|التعلّم العميق مع ArcGIS
+W8qOjoqtEuc|webmap|صنع خريطة في ArcGIS Online
+YRVlmE8k_ek|webapp|التعرف على Experience Builder
+tdO9AByEH7Y|drone|عرض Drone2Map
+iPYAusG0BWk|deep|كيف تدرّب نموذج GeoAI
+9ZWgrtZNW10|survey|Survey123 مع الذكاء الاصطناعي التوليدي
+4-H9OglQ4Bw|overlay|أين النترات في الآبار؟ تحليل التراكب
+mo8LgXzXVUY|deep|ندوة GeoAI
+cCZF0I-orow|webapp|إنشاء تطبيقات بـExperience Builder
+Zr_dD8tkSqw|admin|إنشاء حساب مؤسسة تعليمية خطوة بخطوة
+iMtVSt_yjaU|bim|ورشة GIS مع BIM
+PHg1ZRiTnKg|edit|تطبيق ويب للتحرير بـWeb Editor
+z-JrT5mpKMk|raster|تحديد خط الساحل بـArcGIS Pro
+BCKkxdvkWWo|python|بايثون لتسريع العمل في Pro
+Pw0J26PCR2c|drone|SURE مع ArcGIS Pro
+eFqTNg45K5Q|pro-tips|أدوات موثوقة لمختص GIS
+aFUwbrLhM9k|hub|نشر البيانات المفتوحة بـArcGIS Online
+wTx-DOORzfQ|edit|واجهة ArcGIS Web Editor
+pWQJU_eRcwc|publish|إنشاء حزمة Vector Tiles ومشاركتها
+WT2Zqs8QjOQ|pro-tips|نصائح وحيل
+ThWxq3aHYaU|strategy|زيادة إيرادات البلدية بمنصة ArcGIS
+OV7QOXJifvU|pro-start|تعلّم استخدام منصة ArcGIS
+r4Q4ogEtK8k|urban|ArcGIS في التخطيط المكاني
+_70OK3st0lk|imagery|الوصول إلى صور Planet من Pro
+ey6b5ymM220|story|StoryMap في المدارس
+wC-6P_8QjT0|strategy|أدوات ArcGIS لتنمية المجتمعات
+ONGF9bVyRKE|pro-tips|ترتيب واجهة ArcGIS Pro
+mQBD-xCL5uY|ai|كيف تساعدك مساعدات الذكاء الاصطناعي
+AXSVI4RUoRU|integrate|قدرات ArcGIS for Microsoft
+u1PmrQ-K-Eg|deep|عرض GeoAI
+oFKJAlaTVao|urban|تطوير الميناء بـUrban وCityEngine
+Uct-XtteX_w|edit|عرض ArcGIS Web Editor
+fGWg-OJxQgc|flood|محاكاة شبكة تصريف الأمطار
+bjIQBgd5Cfs|bim|استخدام بيانات CAD في ArcGIS Pro
+QXP0H4MSTAI|pro-tips|إضافة خط مخصص إلى ArcGIS Pro
+AwLv0ADg1uQ|enterprise|التحقق من تثبيت ArcGIS Server
+my4pTbe7KeY|model|نصائح وحيل ModelBuilder
+vk77sJdGyjY|realtime|تحليل البيانات اللحظية بـGeoEvent
+q1QEYT2DmgQ|scene|ArcGIS Pro ومشاهد الويب
+VvwfxVEaHuE|lidar|نموذج أرض وصورة مصححة من LiDAR
+HbFwetUt7f4|story|إنشاء قصة في StoryMaps
+RLy55IPPTkc|deep|جديد التعلّم العميق في Pro 3.2
+CxHCMiUMUFU|deep|استخراج المعالم الجيولوجية
+xsjYPuv-viQ|deep|العمل الجماعي في Deep Learning Studio
+KGzHAADova0|lidar|حساب كميات الأكوام
+oRMWoWHlTpY|deep|التعلّم العميق: التثبيت والخطوات الأولى
+uTFKqWskZAM|hub|بوابات جغرافية تعليمية
+fRSzXsaZpj0|migrate|ورشة الانتقال من ArcMap إلى Pro
+UIF9XVRE1Ok|migrate|الانتقال من ArcMap إلى Pro ببيانات حقيقية
+r_6S_AeOnBQ|network|تحليل المواقع والمسارات
+F9YmZ7dzoYc|webmap|Living Atlas مع ArcGIS Pro
+apyO0SzDICs|business|مساعد الذكاء الاصطناعي في Business Analyst
+2gIRcWYb0z0|drone|الدرون وLiDAR في فحص خطوط الكهرباء
+sJ5JN31esRQ|urban|ArcGIS كنظام تخطيط
+6Pv25Zb1FXc|raster|من نبضات الرادار إلى معلومات SAR
+4HOSf1Upu28|imagery|من تحليل الصورة إلى خدمة مؤسسية
+mkLrva7DUNU|drone|ArcGIS Reality أساس التوأم الرقمي
+JytknyJeDHc|deep|تحليل الصور بـGeoAI
+ynMwFTH5JeA|business|Living Atlas وBusiness Analyst
+h7N3HIo4UEc|imagery|بيانات متعددة الأبعاد في Pro وENVI
+6zLzq-7eLME|python|استضافة البيانات وواجهات الخرائط للمطورين
+u8q9_o_yiog|deep|اكتشاف العناصر في الصور
+s0buFAEKxiQ|drone|فحص المنشآت بـDrone2Map
+vRk30afWMns|visibility|تحليل الرؤية Viewshed
+ub_W1i9JgoQ|overlay|إنشاء نطاق Buffer
+rXmCFR59KXY|hub|موقع Hub بلا برمجة
+ItkxDZUWEH4|dashboard|لوحة متابعة تفاعلية بلا برمجة
+pjmM2B2hkWo|ai|تقرير كارثة وتطبيق عبر MCP
+jkvcOnleOOg|ai|وكيل ذكي من التحليل إلى تطبيق الويب
+YjiAyjfG0UE|ai|وكيل ذكي من تجهيز البيانات إلى مشهد ثلاثي الأبعاد
+2Hy5KHQObIY|layout|تخطيط الخريطة في ArcGIS Pro
+i5AeaDTPeS8|overlay|أدوات المعالجة المكانية في Pro
+wTeypaDh8rg|model|إنشاء ملف مهام Tasks
+F8e6TZdgLLo|pro-start|تشغيل Pro وإضافة البيانات
+_LjzBJ9GkQw|symbology|ضبط الرموز في ArcGIS Pro
+RbqJ6ZusdCg|migrate|الانتقال إلى Pro لمديري الأنظمة
+N2pA-S02FgI|field|ArcGIS Online في مشاريع البناء
+ZEuKe2nJSV4|deep|ندوة GeoAI والتعلّم العميق
+Ciu0aTBgJ6Y|admin|بوابة My Esri ومهام المدير
+rI4-q8H2f7E|edit|العرض والتحرير في ArcGIS Pro
+0S0ev3dhaVI|pro-start|واجهة ArcGIS Pro
+NORP04j_lXU|raster|تحليل صور الأقمار بعرض حي
+A4UzI7ThoqY|story|سرد القصص ببيانات التعداد
+wGyCZglUA4I|gdb|إنشاء قاعدة بيانات وFeature Class
+N5NeFVoxFDA|webmap|رسم بياني وصورة في النافذة المنبثقة
+qRp6JakvmnM|overlay|طبقة جديدة من التحديد
+BcPCvdAlw-M|edit|إنشاء خط منتصف الطريق Centerline
+o_aWvOh42QU|join|تنسيق عرض الجدول
+fjWKPAIXv2c|gdb|تعريف القوائم المحددة Domain
+r6muJhcilBM|imagery|التعرف على ArcGIS Image Server
+n0FusDu2cDk|webapp|Experience Builder في Enterprise
+YsCUHGYEYpQ|layout|إنتاج الخرائط البحرية
+T1tRNb7L9g4|news|ست ميزات جديدة في Pro 3.8
+X0xuwLouIpY|pro-start|مقدمة إلى ArcGIS Pro
+Nbzrjs1xyBs|join|إضافة معالم من ملف
+Ywc_7F1a2dE|webmap|إنشاء خريطة في ArcGIS Online
+70v_j9vMmDY|webmap|إعداد النوافذ المنبثقة
+2Ph_2jruAw0|entgdb|ربط PostgreSQL بـArcGIS Pro
+LCr0zHmUOuU|deep|الرسم الآلي بالتعلّم العميق
+w6D7X7Y0KE8|model|أداة معالجة لاختيار مركز التوزيع
+zABMx5HugWs|scene|شبكة المياه بالأبعاد الثلاثة
+FXlvzfrqxQU|visibility|تحليل رؤية كاميرات المراقبة
+147-4Iti03w|field|تطبيق خرائط للجوال في دقائق
+-ze9jDWSeBY|webapp|تخصيص أدوات Experience Builder
+C0DownWXwiU|bigdata|تحليل البيانات الضخمة
+39fIL0MwKss|twin|ورشة التوأم الرقمي وGeoAI
+rupCaWUzd44|ai|ورشة الذكاء الاصطناعي مع GIS
+uJk44a-YkR4|knowledge|مقدمة إلى ArcGIS Knowledge
+645iR0157uc|deep|تحليل صور المزارع بـGeoAI
+aTP5ZfUN5NA|enterprise|ترخيص ArcGIS Server بملف
+klGgBl0e-7w|enterprise|ترخيص Portal for ArcGIS
+wgEVS0L_9Lk|deep|بناء مسارات GeoAI في Pro
+YJdizsAPsaw|enterprise|البداية مع ArcGIS Enterprise
+NwdIC5oW6-k|edit|التحرير بقوالب المعالم
+OKGKOVSFJqY|admin|إضافة أعضاء دون دعوة
+qwwi9XDcMjw|admin|إضافة أعضاء وإشعارهم بالبريد
+Eeas-h16oKY|admin|تخصيص ترخيص ArcGIS Pro لعضو
+oqQz_vHF93g|admin|إضافة تراخيص لعدة منتجات معًا
+0McVa1AvcSs|bim|ArcGIS في مشاريع الهندسة والبناء
+vDxVQJpIps0|drone|خرائط الواقع كمسار متكامل
+Ba8w55P0Nm4|webapp|تطبيقات ArcGIS وبناء تطبيق ويب
+o8KYYVRTaok|pro-start|أين تبدأ مع ArcGIS Pro
+ivzebjIAA1k|business|دليل سريع لـBusiness Analyst
+mMJSx16JHsw|webmap|رسوم بيانية في النوافذ المنبثقة
+ESdA4ihlsY8|arcade|عرض المرفقات بتعبير Arcade
+B4pAP67UUJw|webmap|إنشاء خريطة في ArcGIS Online
+ZTm2QOmYgsk|pro-start|برنامج تدريبي: Pro وOnline، اليوم الأول
+UD94S_o90l8|network|تحليل الشبكات وبيانات Raster
+7MGeccyJHQ4|python|واجهة بايثون لـArcGIS
+i1iuZBc-Hr8|admin|فتح طلب دعم فني من My Esri
+_fIHyZe1sMA|lidar|معالجة LiDAR في ArcGIS Pro
+RF99gDhZdHQ|strategy|ArcGIS للتعدين: عرض المسار كاملًا
+ZRIR7UouKik|ai|مقدمة إلى الذكاء الاصطناعي
+QQQ_GX0qn2w|ai|حين يلتقي الذكاء الاصطناعي بالموقع
+ZvnOsddB7kM|utility|بناء قاعدة بيانات Utility Network
+YXBat9MNh9E|raster|حرارة سطح الأرض من Landsat 9
+GzgLNFKiipc|pro-start|ندوة البداية مع ArcGIS Pro
+MfSgzIJwhoc|overlay|نظرة شاملة على التحليل في Pro
+V6QItSxIvfE|lidar|إنشاء LAS Dataset
+AAmRh4s5dVQ|imagery|صور Planet عالية الدقة في Pro
+mFT1WSWfCS0|field|استخدام Collector
+lw5dOvRwG2U|field|الجداول المرتبطة في Collector
+DN4CvR7pPug|field|Collector دون اتصال
+G2nDZN-kEZc|scene|منصة كاملة للعمل ثلاثي الأبعاد
+KHRlzs9iGUI|symbology|تخصيص النمط والرمز
+9WXNgXZSL0Q|webapp|جديد Web AppBuilder
+3PiEQeYvjBo|layout|خريطة منطقة الدراسة في Pro
+ZV_hDDcy-m8|dashboard|لوحة GIS تفاعلية خطوة بخطوة
+XinGFsUPLxg|labels|التسميات وAnnotation خطوة بخطوة
+bGihrqJOboc|raster|NDVI وNDRE للمبتدئين
+X_aOlooQU4c|edit|تحرير المعالم والبيانات
+LW-y3aiMTog|survey|مقدمة إلى Survey123 Connect
+hxs4Z7xK8Ik|georef|الإرجاع الجغرافي في Pro
+75fsHUs3O2g|field|نقل بيانات ArcPad إلى ArcGIS
+VNLSVjF-JT4|join|تحويل الصور المرقمة جغرافيًا إلى نقاط
+Q7H9hEB6yvg|classify|تصنيف موجّه لصور الدرون
+Qoe-ALDsAgA|flood|محاكاة الفيضان بـ3D Analyst
+efA9cto_f7w|webmap|اكتشف أنغولا مع ArcGIS Online
+KkXeiHwJar0|pro-start|مختبر Pro: الجلسة الأولى
+WdsJiXxlSXk|layout|تصدير خريطة من ArcGIS Pro
+9cQnEXs3XnY|georef|مختبر Pro: الإرجاع الجغرافي
+ZO7BKYvmRzA|deep|التعلّم العميق مع الصور
+hCfGza8LMw0|georef|إسقاط طبقة في ArcGIS Pro
+K9LWrMI6wvQ|bim|إدارة مشاريع بوغوتا بـBIM وArcGIS
+5NFs7nXCa9A|business|الجديد في Business Analyst
+fqEiF1Os_ng|python|استخدام واجهة ArcGIS Pro البرمجية
+H13dL5zG6t4|stats|تعلّم الآلة في ArcGIS
+QFjaBrdaXwU|field|التحول الرقمي للعمل الميداني
+mord1NIWu1I|integrate|دمج بيانات التنقيب بـDiscover
+8998GfEmSmc|news|الجديد في ArcGIS Pro
+RIe_AF2mq4s|imagery|Image Analyst وكيف تستخدمه
+oEVEPTvI-rc|ops|ArcGIS Monitor لما بعد الأساسيات
+FgpVHyXKB64|ai|المساعد في ArcGIS Solutions
+nMSeOIkRdQg|field|Field Maps مع Enterprise 12.1
+_2A4k4c9Rag|admin|إعداد تراخيص Pro للمستخدمين
+4Q6nrzMH0hs|survey|مساعد Survey123
+sOCWcbG9-T4|news|أهم عشرة تحسينات في ArcGIS
+t1kjKgnqfKE|deep|GeoAI للموارد الطبيعية
+LOLebRvoYE8|webapp|ورشة Experience Builder
+rXtpk9slSK8|dashboard|ورشة ArcGIS Dashboards
+oGeo73GxYdU|webapp|ArcGIS Online: من البيانات إلى التطبيق
+aEiKCFwjwOQ|pro-start|منطق العمل في ArcGIS Pro
+WVqYj-_G4HU|symbology|ورشة الخرائط التطبيقية
+P60DjV0HWew|rules|أتمتة الحقول بقواعد الحساب
+gzNXoDwSo4w|imagery|إدارة الأراضي بصور Planet
+K84pv6ZjZyI|urban|التخطيط الحضري ثلاثي الأبعاد
+XmQR6lBDmUk|pro-start|دورة مقدمة في GIS
+HNMVmV560o8|pro-start|كيف تنشئ مشروعًا في Pro
+6zBFhfxNGo8|cadastre|تحرير الأراضي للمشاريع الكبرى
+t4wcERcfz4M|webapp|من بوابة GIS إلى منصة جيولوجية ثلاثية الأبعاد
+zUwlrUNc_4w|drone|تحليل الصور وخرائط الواقع
+mrbjPN7Mjr0|symbology|تحريك الأشكال في خرائط الويب
+E2720Y8Yrhs|stats|تعلّم الآلة: التجميع والغابة العشوائية
+gc086xfajnU|admin|أنواع المستخدمين في ArcGIS
+koebbacZpFw|ai|منصة الذكاء الاصطناعي المكاني
+JSraWnFzEIo|webapp|التعرف على Experience Builder
+McHgZZ8I90I|drone|معالجة صور الدرون والأقمار في Pro
+QUl8dq5cuWU|field|ربط فرق الميدان بالخرائط لحظيًا
+p8nM-wt5_ts|network|أتمتة التصميم الأولي لشبكة الألياف
+Xps-euWJJDQ|field|تدقيق شبكات الاتصالات ميدانيًا
+Oz0KF9MCxRY|news|الجديد في ArcGIS Pro
+m9FPg_bjgOU|dashboard|توحيد التشغيل والمخاطر في النفط والغاز
+CItSAmYczAA|utility|حلول شركات توزيع الكهرباء
+JW03oLXRRPg|dashboard|أساسيات Online: اللوحات وInstant Apps
+svYV9EcQg9g|survey|ورشة Survey123 واللوحات، الجلسة الثانية
+_aiq-r-spSE|survey|ورشة Survey123 واللوحات، الجلسة الأولى
+GZ2qU82wZCQ|webmap|أساسيات ArcGIS Online
+O2Mwyhq8wE0|join|إنشاء Shapefile من ملف إحداثيات
+bQmPgpxwXt4|stats|مقدمة إلى ArcGIS Insights
+JRYNuXD-nSA|story|إنشاء Story Map Tour
+mI5pg0xnVBo|cadastre|GIS البلدي والسجل العقاري
+HzrbcvvcQ5o|cadastre|إدارة الأراضي بـArcGIS
+19GadRnVbdg|cadastre|بناء عارض عقاري للبلديات
+vSYGirtGVrk|field|تحسين العمليات المتنقلة لشركة خدمات
+Py1rYBRL8rs|drone|الدرون في تقييم العقارات
+7FNLg1EP7fA|drone|Drone2Map لفحص المنشآت ومواقع البناء
+zG3yAgj_vMo|survey|إنشاء نموذج بـSurvey123
+1Zack6u9NQQ|drone|مقدمة إلى Drone2Map
+GV1MPhZ2Fpg|migrate|من ArcMap إلى Pro مع الذكاء الاصطناعي
+j9se2tmOt4A|cadastre|الاستعلام عن قطع الأراضي الريفية
+0jAzT4wPpfQ|news|أفضل عشرة تحديثات في ArcGIS
+m6ZzUQTfs0I|webapp|حلول ويب متكاملة بـExperience Builder
+y8QjvGgRu2c|webapp|إنشاء تطبيقات بـWeb AppBuilder
+BDEwklQ6ahw|webmap|ورشة Map Viewer
+fRqT8nYwzqg|news|عشر ميزات في ArcGIS Pro 3.0
+IuA84QWdR80|bim|التعرف على ArcGIS GeoBIM
+Xx8wSfmbzhI|integrate|Survey123 مع Power Automate

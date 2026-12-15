@@ -12,6 +12,7 @@ import { Paths } from './pages/Paths'
 import { Roi } from './pages/Roi'
 import { SolutionPage, Solutions } from './pages/Solutions'
 import { Videos } from './pages/Videos'
+import { World } from './pages/World'
 import { site } from './site'
 
 const nav = [
@@ -20,6 +21,7 @@ const nav = [
   ['expert', 'ركن الخبير', 'Expert corner'],
   ['ai', 'الذكاء الاصطناعي', 'AI'],
   ['firms', 'الشركات', 'Firms'],
+  ['world', 'Esri حول العالم', 'Esri worldwide'],
   ['roi', 'حاسبة العائد', 'ROI calculator'],
   ['paths', 'مسارات التعلّم', 'Learning paths'],
   ['videos', 'الفيديوهات', 'Videos'],
@@ -63,6 +65,7 @@ export function App() {
           : page === 'expert' ? <Expert id={arg} />
           : page === 'ai' ? <Ai />
           : page === 'firms' ? <Firms key={arg} id={arg} />
+          : page === 'world' ? <World key={arg} id={arg} />
           : page === 'roi' ? <Roi key={arg} id={arg} />
           : page === 'paths' ? <Paths />
           : page === 'videos' ? <Videos />

@@ -1,0 +1,252 @@
+# Steps read from the video's own chapters, in its own order. Each line: second|Arabic|English.
+# Nothing is added beyond what the chapter names. Intro and closing chapters are left out.
+@YXBat9MNh9E
+125|نزّل بيانات Landsat 9 وجهّزها في المشروع.|Get the Landsat 9 data and set it up in the project.
+175|قص الصورة على منطقة الدراسة.|Clip the image to the study area.
+315|احسب الإشعاع الطيفي Spectral Radiance.|Calculate spectral radiance.
+497|حوّله إلى حرارة السطوع Brightness Temperature.|Convert it to brightness temperature.
+604|احسب مؤشر النبات NDVI.|Calculate NDVI.
+698|احسب نسبة الغطاء النباتي.|Calculate the proportion of vegetation.
+810|احسب الانبعاثية Emissivity.|Calculate emissivity.
+880|أنتج طبقة حرارة سطح الأرض LST.|Produce the land surface temperature layer.
+@3PiEQeYvjBo
+0|جهّز المشروع والبيانات.|Set up the project and data.
+104|استورد البيانات وعالجها.|Import and process the data.
+242|حدد مناطق الدراسة.|Select the study areas.
+440|استخرج حدود المجالس المحلية.|Extract the local council areas.
+582|جهّز الخريطة.|Prepare the map.
+705|صمم التخطيط Layout.|Design the layout.
+840|اختر الرموز والألوان.|Choose symbols and style.
+1141|أضف عناصر الخريطة ثم المفتاح والعناوين.|Add map elements, then legends and titles.
+1509|نسّق النصوص والإطارات.|Format text and frames.
+1668|اربط الخرائط ببعضها.|Connect the maps.
+1777|صدّر الخريطة النهائية.|Export the final map.
+@ZV_hDDcy-m8
+118|أنشئ اللوحة.|Create the dashboard.
+181|أضف الخريطة.|Add the map.
+366|اضبط رسوم البيانات الرئيسية.|Configure the main charts.
+566|أضف تحليل الاتجاه عبر الزمن.|Add trend analysis.
+685|اعرض بيانات الاستجابة.|Visualise the response data.
+861|اضبط المؤشرات الرئيسية.|Configure the key indicators.
+1160|صمم الترويسة والتخطيط.|Design the header and layout.
+1303|أضف المرشحات إلى اللوحة.|Add filters.
+1543|اربط مرشحات الشريط الجانبي بالعناصر.|Make the sidebar filters interactive.
+1833|راجع اللوحة واعتمدها.|Finalise the dashboard.
+@rni0vTLodZE
+67|أنشئ خريطة الويب واضبطها.|Create and set up the map.
+151|ابدأ لوحة جديدة.|Start a new dashboard.
+230|أضف رسمًا دائريًا.|Add a pie chart.
+482|اضبط المؤشرات.|Configure indicators.
+552|طبّق سمة الألوان.|Apply a theme.
+581|أضف رسمًا تسلسليًا.|Add a serial chart.
+715|أكمل التخطيط النهائي.|Finish the layout.
+@8if1f7JHuRM
+69|ابدأ المشروع.|Start the project.
+144|جهّز الخريطة وصممها.|Prepare and design the map.
+223|رمّز أنواع المخاطر.|Symbolise the hazard types.
+317|أظهر مستوى الخطورة.|Show the risk level.
+420|أنشئ اللوحة.|Create the dashboard.
+516|اضبط إعداداتها وأضف الخريطة.|Set it up and add the map.
+637|أضف الترويسة.|Add the header.
+717|أضف لوحة جانبية للشرح.|Add an informative side panel.
+810|أضف الرسوم البيانية.|Add charts.
+1045|نفّذ الرسم التسلسلي.|Build the serial chart.
+1251|فعّل التفاعل بين العناصر Actions.|Set interactivity and actions.
+1390|احفظ وشارك.|Save and share.
+@XinGFsUPLxg
+0|افهم فكرة التسمية Labelling.|Understand labelling.
+310|افهم الفرق مع Annotation.|See how annotation differs.
+585|حوّل التسميات إلى Annotation.|Convert labels to annotation.
+888|عدّل نص التسمية.|Edit the annotation text.
+1367|عدّل موضعها على الخريطة.|Adjust its placement.
+@uLgOIzWeKv8
+70|أضف Layout جديدًا.|Add a layout.
+122|فعّل إطار الخريطة Map Frame.|Activate the map frame.
+197|نسّق إطار الخريطة.|Format the map frame.
+235|أضف سهم الشمال.|Add a north arrow.
+296|أدخل مقياس الرسم.|Insert a scale bar.
+397|أضف المفتاح وعدّله.|Add and edit the legend.
+548|أضف خريطة موقع مصغرة.|Add an inset map.
+662|أضف نصوص الخريطة.|Add map text.
+@oprEyMCKyug
+30|تعرّف على بيئة التحرير.|Get to know the editing environment.
+118|اضبط خيارات التحرير.|Set the editing options.
+336|خصص الشريط العلوي.|Customise the ribbon.
+502|رتّب اللوحات للتحرير.|Arrange the panes for editing.
+542|أنشئ معالم جديدة.|Create new features.
+894|حرّر جدول البيانات.|Edit in the attribute table.
+1050|عدّل المعالم الموجودة.|Modify existing features.
+1220|أكمل المعالم الناقصة بـContinue Features.|Finish incomplete features with Continue Features.
+1348|ادمج عدة معالم في معلم واحد.|Merge several features into one.
+1444|أعد تشكيل المضلعات Reshape.|Reshape polygons.
+1544|احفظ التعديلات.|Save edits.
+@k0W1F-KWOY4
+112|أنشئ Feature Classes جديدة.|Create new feature classes.
+294|ارسم البيانات بكفاءة.|Capture data efficiently.
+471|حرّر مع الالتصاق Snapping.|Edit with snapping.
+573|حدّث الجداول.|Update attribute tables.
+675|ارسم المعالم بدقة.|Draw features with precision.
+@q_7XrbLZrMc
+36|نزّل البرنامج.|Download the software.
+156|ثبّت التطبيق.|Install the application.
+264|رخّصه من ArcGIS Online.|License it through ArcGIS Online.
+431|أدر إضافات المستخدمين.|Manage user extensions.
+501|تعرّف على ترخيص الجهاز الواحد.|Learn single use licensing.
+645|تعرّف على الترخيص المشترك.|Learn concurrent use licensing.
+725|سجّل الدخول.|Sign in.
+@0_kXMq1eZ4g
+26|ابدأ وسجّل الدخول.|Get started and sign in.
+65|افتح المشاريع واستكشفها.|Open and explore projects.
+113|تعرّف على مكونات الواجهة.|Learn the interface.
+155|اعمل مع العروض Views.|Work with views.
+215|تنقّل وكبّر.|Navigate and zoom.
+298|استخدم النوافذ المنبثقة والجداول.|Use pop-ups and attributes.
+352|حدد البيانات واستعلم عنها.|Select and query data.
+503|غيّر الرموز والخلفية.|Change symbols and basemaps.
+578|تنقّل في المشهد ثلاثي الأبعاد.|Navigate a 3D scene.
+642|افتح التخطيط والمفتاح.|Look at layouts and legends.
+@6xNpCDLUgGI
+37|افتح المشروع.|Open the project.
+82|استكشف جدول البيانات.|Explore the attribute data.
+144|نسّق الحقول.|Format fields.
+248|استعلم عن البيانات.|Query the data.
+311|استخدم Data Engineering للتحليل.|Use data engineering for analysis.
+492|أنشئ الرسوم البيانية.|Create charts.
+595|خصص النوافذ المنبثقة.|Customise pop-ups.
+@poqaJRppnZo
+29|أنشئ المشروع واضبطه.|Set up the project.
+87|أضف رسومات إلى الخريطة.|Add map graphics.
+155|اعمل مع الطبقات.|Work with feature layers.
+257|طبّق الرموز والأنماط.|Apply symbology and styles.
+318|نفّذ المعالجة والقص.|Run geoprocessing and clip.
+421|اعرض البيانات النهائية.|Visualise the data.
+@dagIHEx8wPs
+0|جهّز الجدول للربط.|Prepare the data.
+76|استورد ملف البيانات.|Import the spreadsheet.
+165|ابحث عن الطبقة المكانية المناسبة.|Find the spatial layer.
+264|نفّذ الربط Join Features.|Join the features.
+382|اعرض النتيجة ونسّقها.|Visualise and style the result.
+@kreTvvezrC4
+60|جهّز خريطة الويب.|Set up the web map.
+86|اضبط المهام Tasks.|Configure tasks.
+180|أضف المكلّفين بالتنفيذ.|Add assignees.
+252|أنشئ تطبيق موزّع المهام.|Create the dispatcher app.
+@oX570lcPce8
+78|أدخل خريطة الويب داخل إكسل.|Embed your web map.
+152|نسّق البيانات.|Style your data.
+230|حدد وصدّر بحسب الموقع.|Select and export by location.
+290|استخدم Function Builder.|Use the function builder.
+@UOIkN8-NpIw
+0|جهّز صفحة HTML بسيطة.|Set up a basic web page.
+60|أنشئ iframe الخريطة وضعه في الصفحة.|Create and embed the map iframe.
+197|عدّل كود iframe.|Adjust the iframe code.
+@IhEn8yRQ_-c
+48|جهّز القصة الجديدة.|Set up your StoryMap.
+151|أضف المحتوى.|Add content.
+189|أضف خريطة من ArcGIS Online.|Add a map from ArcGIS Online.
+236|استخدم Sidecar.|Use the sidecar.
+279|أنشئ جولة Map Tour.|Create a map tour.
+370|أنشئ Express Map وإجراءات الخريطة.|Make express maps and map actions.
+517|أضف وسائط أخرى.|Add other media.
+608|عاين ثم انشر.|Preview and publish.
+@Xh8ifSbKlkU
+0|جهّز المشروع والبيانات.|Set up the project and data.
+91|ارسم الطبقة وانشرها على الويب.|Digitise and host on the web.
+216|استورد بيانات GeoJSON.|Import GeoJSON.
+305|أنشئ نقاط الارتفاع.|Create elevation points.
+432|استخرج القيم من Raster.|Extract raster values.
+587|نسّق المشهد.|Style the scene.
+1007|انشر مشهد الويب.|Publish the web scene.
+@9ZzCXdqS-q0
+13|حدد منطقة المحاكاة.|Define the simulation area.
+48|أنشئ سيناريو المطر.|Create a rainfall scenario.
+84|شغّل المحاكاة لترى العمق والتدفق.|Run it to model depth and flow.
+105|أضف حاجزًا وأعد التشغيل.|Add a barrier and run again.
+138|قارن النتيجة مع الحاجز وبدونه.|Compare with and without the barrier.
+154|صدّر النتيجة صور TIF للتحليل.|Export as TIF for further analysis.
+@WZ8lZxDNXaY
+19|بدّل إلى الشريط المبسط.|Toggle the simplified ribbon.
+37|رتّب اللوحات المتراكبة.|Manage stacked panes.
+58|ابحث داخل الخيارات والخصائص.|Search inside options and properties.
+81|صغّر النوافذ العائمة.|Minimise floating views.
+101|صدّر اختصارات لوحة المفاتيح PDF.|Export the keyboard shortcuts to PDF.
+@IvmaeQhnJVA
+15|استكشف البيانات.|Explore the data.
+40|فعّل Radio Group Layers.|Enable radio group layers.
+61|أنشئ السلسلة الموضوعية.|Create the thematic map series.
+87|أضف نصًا ديناميكيًا.|Add dynamic text.
+@uGkxvCbccP0
+38|افتح لوحة الحالة.|Open the status dashboard.
+48|اقرأ تبويب الملخص.|Read the summary tab.
+78|حلل رصيد التخزين المستهلك.|Analyse storage credits.
+107|راجع رصيد العمليات.|Review transaction credits.
+144|افهم رصيد الجلسات.|Understand session credits.
+@U7Oj4oUzccM
+185|جهّز التحليل.|Set up the analysis.
+328|اقرأ رسائل النموذج.|Review the model messages.
+555|حلل خرائط النتائج.|Analyse the result maps.
+878|قارن GWR مع MGWR.|Compare GWR and MGWR.
+@juY7wkpeen4
+10|جهّز البيانات.|Prepare the data.
+31|أنشئ النطاقات Buffer.|Generate the buffers.
+55|تحقق من النتائج.|Check the results.
+74|احفظ وشارك.|Save and share.
+@_fIHyZe1sMA
+69|راجع نماذج الارتفاع الرقمية.|Review digital elevation models.
+180|تعرّف على بيانات LiDAR وتصنيفها.|Learn LiDAR data and its classes.
+302|جهّز المشروع والبيانات في Pro.|Set up Pro and the data.
+478|صنّف النقاط.|Classify the LiDAR data.
+583|أنتج نماذج الارتفاع DEM.|Generate DEM products.
+@zG3yAgj_vMo
+16|افتح Survey123.|Open Survey123.
+46|أنشئ النموذج وأول سؤال.|Create the form’s first question.
+191|أضف بقية الأسئلة.|Add more questions.
+472|انشر النموذج.|Publish the form.
+@p_nKN90SUSE
+0|استخدم البحث في الخريطة.|Use map search.
+22|قِس المسافات.|Measure distances.
+47|قِس المساحات.|Measure areas.
+66|تعرّف على أدوات الواجهة.|Learn the interface tools.
+77|التقط إحداثيات موقع.|Capture a location.
+@h7N3HIo4UEc
+0|افهم البيانات متعددة الأبعاد.|Understand multidimensional data.
+776|حللها في العرض العملي.|Analyse it in the demonstration.
+1557|اعرضها ثلاثية الأبعاد بـVoxels.|Show it in 3D with voxels.
+1882|أنشئ البيانات وسير العمل.|Create data and workflows.
+2210|شارك النتيجة.|Share the result.
+@s0V4cg5erOo
+97|افهم مفهوم التوأم الرقمي.|Understand the digital twin.
+360|راجع ركائزه الأساسية.|Review its key pillars.
+560|حدد مجال التطبيق.|Choose the application domain.
+778|شاهد عرض التخطيط الحضري.|Watch the urban planning demo.
+1434|تعرّف على تقنيات التقاط الواقع.|Learn the reality capture methods.
+2041|ادرس أمثلة التنفيذ.|Study the implementation examples.
+@h6UFRNg97NE
+21|حدد تحديات العمل الميداني.|Identify field workflow problems.
+133|افهم نموذج: كلّف، افحص، قرر.|Learn the assign, inspect, decide model.
+167|خطط المهام ووزعها.|Plan and assign tasks.
+334|نفّذ الفحص الميداني.|Carry out the field inspection.
+530|راقب سير العمل.|Monitor operations.
+@Xxgz-pf_kUA
+128|تعرّف على Survey123.|Get to know Survey123.
+273|اختر طريقة إنشاء النموذج.|Choose how to create the form.
+477|حدد مسار جمع البيانات.|Set the data collection workflow.
+616|اضبط العمل بالشبكة وبدونها.|Set up online and offline work.
+796|أعد التقارير وWebhooks.|Prepare reports and webhooks.
+1137|شاهد العرض والأتمتة.|Follow the demo and automation.
+2311|اضبط دقة الموقع مع GNSS.|Set location accuracy with GNSS.
+@RLy55IPPTkc
+12|استخدم مجموعة الصور الديناميكية لرسم عينات التدريب.|Use a dynamic image collection to label training samples.
+214|درّب النموذج بالمعالج المساعد.|Train the network with the wizard.
+810|راجع نتيجة التدريب داخل Pro.|Review the training result in Pro.
+@wgEVS0L_9Lk
+642|افهم GeoAI.|Understand GeoAI.
+754|راجع دورة العمل كاملة.|Review the end-to-end lifecycle.
+1020|جهّز البيانات.|Prepare the data.
+1168|علّم العناصر Label Objects.|Label the objects.
+1524|جهّز عينات التدريب.|Prepare the sample data.
+1673|راجع النتائج.|Review the results.
+@70v_j9vMmDY
+35|تعرّف على النوافذ المنبثقة.|Get to know pop-ups.
+57|اضبط محتوى النافذة.|Configure the pop-up.
+83|أضف الصور.|Add images.

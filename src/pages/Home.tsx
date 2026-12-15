@@ -7,6 +7,7 @@ import { paths } from '../content/paths'
 import { solutions } from '../content/solutions'
 import { store, useApp } from '../lib/app'
 import { videos } from '../lib/data'
+import { countries, esriVideos, flagUrl } from '../lib/world'
 
 const featured = ['data-errors', 'paper-forms', 'multi-editor', 'road-chainage', 'map-book', 'manager-report']
 
@@ -64,6 +65,15 @@ export function Home() {
           <a href="#ai">{t('الأوامر والمتخصصون', 'Prompts and specialists')}</a>
         </div>
         <p className="sub">{t('أوامر جاهزة على مقاس بياناتك، ومشاريع GitHub لربط Claude بـ ArcGIS Pro وQGIS، وفحص سريع قبل مشاركة أي بيانات.', 'Prompts fitted to your data, GitHub projects that link Claude to ArcGIS Pro and QGIS, and a quick check before sharing any data.')}</p>
+      </section>
+
+      <section>
+        <div className="bar">
+          <h2>{t('Esri حول العالم', 'Esri around the world')}</h2>
+          <a href="#world">{t('كل الدول والمهام', 'All countries and tasks')}</a>
+        </div>
+        <p className="sub">{t(`${esriVideos.length} فيديو من قنوات Esri وموزعيها، ومع كل فيديو مسار عمل تنفذه وتحفظ تقدمك فيه.`, `${esriVideos.length} videos from Esri and its distributors, each with a workflow you carry out and track.`)}</p>
+        <div className="strip">{countries.filter((c) => esriVideos.some((v) => v.cc === c.cc)).map((c) => <a key={c.cc} href={`#world--${c.cc}`} title={t(c)} aria-label={t(c)}><img className="flag" src={flagUrl(c.cc)} alt="" width="34" height="34" /></a>)}</div>
       </section>
 
       <section>

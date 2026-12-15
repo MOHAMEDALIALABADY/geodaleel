@@ -1,0 +1,7046 @@
+[
+{
+"id": "p_nKN90SUSE",
+"cc": "GB",
+"channel": "esriukeducation",
+"title": "2D Maps in ArcGIS Online - Using map tools",
+"seconds": 193,
+"date": "2022-08-24",
+"chapters": [
+[
+"0:00",
+"Using map search"
+],
+[
+"0:22",
+"Measuring distances"
+],
+[
+"0:47",
+"Measuring areas"
+],
+[
+"1:06",
+"Interface tools"
+],
+[
+"1:17",
+"Location capture"
+]
+]
+},
+{
+"id": "dagIHEx8wPs",
+"cc": "GB",
+"channel": "esriukeducation",
+"title": "Tool Tuesday - Using The Join Tool in ArcGIS Online",
+"seconds": 475,
+"date": "2023-02-28",
+"chapters": [
+[
+"0:00",
+"Preparing data for mapping"
+],
+[
+"1:16",
+"Importing spreadsheets"
+],
+[
+"2:45",
+"Finding spatial layers"
+],
+[
+"4:24",
+"Joining features"
+],
+[
+"6:22",
+"Visualizing and styling"
+]
+]
+},
+{
+"id": "3voyyopbhrc",
+"cc": "GB",
+"channel": "esriukeducation",
+"title": "ArcGIS Single Sign On Surgery webinar",
+"seconds": 3469,
+"date": "2024-02-02",
+"chapters": [
+[
+"0:00",
+"Intro"
+],
+[
+"3:57",
+"Reminder on upcoming licensing changes"
+],
+[
+"5:00",
+"Why SSO"
+],
+[
+"6:15",
+"What SSO won't do"
+],
+[
+"7:17",
+"SSO Adoption"
+],
+[
+"11:38",
+"Support material"
+],
+[
+"15:26",
+"Esri UK Technical Support"
+],
+[
+"17:35",
+"Going with the grain"
+],
+[
+"18:19",
+"Microsoft Entra"
+],
+[
+"19:41",
+"SAML security"
+],
+[
+"20:59",
+"Other tutorials from Esri"
+],
+[
+"23:15",
+"JISC: Academic Applications Forum"
+],
+[
+"25:51",
+"More support material"
+],
+[
+"27:42",
+"Q) best practice for implementing SSO"
+],
+[
+"29:20",
+"Q) syncing identities"
+],
+[
+"30:27",
+"Q) how much time it takes to implement SSO and migrate conte"
+]
+]
+},
+{
+"id": "Zx7d_fuP3A0",
+"cc": "US",
+"channel": "esri_arcgis",
+"title": "Building Mission Critical Systems on ArcGIS What’s New in 2026",
+"seconds": 1167,
+"date": "2026-09-10",
+"chapters": [
+[
+"0:00",
+"Managing critical systems"
+],
+[
+"1:43",
+"Architectural strategies"
+],
+[
+"3:56",
+"ArcGIS for ServiceNow"
+],
+[
+"5:36",
+"Land management updates"
+],
+[
+"9:38",
+"Knowledge graph analysis"
+],
+[
+"12:54",
+"Field operations innovations"
+],
+[
+"16:52",
+"Hardware integration"
+]
+]
+},
+{
+"id": "A6i63FntbM4",
+"cc": "US",
+"channel": "esri_arcgis",
+"title": "ArcGIS Tools for Spatial Analysis What's New in 2026",
+"seconds": 757,
+"date": "2026-09-03",
+"chapters": []
+},
+{
+"id": "0_kXMq1eZ4g",
+"cc": "US",
+"channel": "esri_arcgis",
+"title": "Introducing ArcGIS Pro",
+"seconds": 800,
+"date": "2024-11-12",
+"chapters": [
+[
+"0:00",
+"Introduction to ArcGIS Pro"
+],
+[
+"0:26",
+"Getting started and signing in"
+],
+[
+"1:05",
+"Opening and exploring projects"
+],
+[
+"1:53",
+"Interface components"
+],
+[
+"2:35",
+"Working with views"
+],
+[
+"3:35",
+"Navigating and zooming"
+],
+[
+"4:58",
+"Using pop-ups and attributes"
+],
+[
+"5:52",
+"Selecting and querying data"
+],
+[
+"8:23",
+"Changing symbols and basemaps"
+],
+[
+"9:38",
+"Navigating 3D scenes"
+],
+[
+"10:42",
+"Layouts and legends"
+]
+]
+},
+{
+"id": "6xNpCDLUgGI",
+"cc": "US",
+"channel": "esri_arcgis",
+"title": "Explore Data in ArcGIS Pro Tutorial",
+"seconds": 695,
+"date": "2025-12-16",
+"chapters": [
+[
+"0:00",
+"Introduction to tutorial"
+],
+[
+"0:37",
+"Opening the project"
+],
+[
+"1:22",
+"Exploring attribute data"
+],
+[
+"2:24",
+"Formatting field data"
+],
+[
+"4:08",
+"Querying data"
+],
+[
+"5:11",
+"Data engineering and analysis"
+],
+[
+"8:12",
+"Creating charts"
+],
+[
+"9:55",
+"Customizing popups"
+]
+]
+},
+{
+"id": "z2QdmKNRGG8",
+"cc": "US",
+"channel": "esri_arcgis",
+"title": "Do PDF Maps Work in Field Maps? ArcGIS Field Maps Tips 2026",
+"seconds": 212,
+"date": "2026-10-15",
+"chapters": []
+},
+{
+"id": "poqaJRppnZo",
+"cc": "US",
+"channel": "esri_arcgis",
+"title": "Create a Project in ArcGIS Pro",
+"seconds": 519,
+"date": "2026-07-31",
+"chapters": [
+[
+"0:00",
+"Project introduction"
+],
+[
+"0:29",
+"Setting up the project"
+],
+[
+"1:27",
+"Adding map graphics"
+],
+[
+"2:35",
+"Working with feature layers"
+],
+[
+"4:17",
+"Symbology and styles"
+],
+[
+"5:18",
+"Geoprocessing and clipping"
+],
+[
+"7:01",
+"Visualizing species data"
+]
+]
+},
+{
+"id": "xmKhCD_Uyj8",
+"cc": "GB",
+"channel": "ESRIUK1",
+"title": "Arcade essentials: creating custom content in ArcGIS",
+"seconds": 2903,
+"date": "2026-08-26",
+"chapters": []
+},
+{
+"id": "peZh-Fidi5Q",
+"cc": "GB",
+"channel": "ESRIUK1",
+"title": "Boost your ArcGIS efficiency with expert tips from Esri UK - Esri UK - AC26",
+"seconds": 2525,
+"date": "2026-06-17",
+"chapters": []
+},
+{
+"id": "k0W1F-KWOY4",
+"cc": "GB",
+"channel": "ESRIUK1",
+"title": "Creating and Editing Data in ArcGIS Pro",
+"seconds": 931,
+"date": "2022-10-18",
+"chapters": [
+[
+"0:00",
+"Introduction and case study"
+],
+[
+"1:52",
+"Creating new feature classes"
+],
+[
+"4:54",
+"Efficient data capture"
+],
+[
+"7:51",
+"Editing and snapping data"
+],
+[
+"9:33",
+"Updating attribute tables"
+],
+[
+"11:15",
+"Drawing features with precision"
+],
+[
+"14:13",
+"Summary and resources"
+]
+]
+},
+{
+"id": "QZ-MTmdygM0",
+"cc": "GB",
+"channel": "ESRIUK1",
+"title": "How to configure an ArcGIS Instant Apps Sidebar template",
+"seconds": 244,
+"date": "2026-11-26",
+"chapters": []
+},
+{
+"id": "rfF6R6-OzRU",
+"cc": "GB",
+"channel": "ESRIUK1",
+"title": "Building stronger foundations in ArcGIS Pro",
+"seconds": 3478,
+"date": "2024-01-26",
+"chapters": []
+},
+{
+"id": "kreTvvezrC4",
+"cc": "GB",
+"channel": "ESRIUK1",
+"title": "How to create a mobile worker dispatcher app with Tasks in ArcGIS",
+"seconds": 348,
+"date": "2026-11-26",
+"chapters": [
+[
+"1:00",
+"Setting up your web map"
+],
+[
+"1:26",
+"Configuring Tasks"
+],
+[
+"3:00",
+"Adding assignees"
+],
+[
+"4:12",
+"Creating the dispatcher app"
+]
+]
+},
+{
+"id": "PaMNnWwPDT0",
+"cc": "AU",
+"channel": "EsriAustralia",
+"title": "AI vs reality: Avoiding pitfalls in imagery analysis",
+"seconds": 2805,
+"date": "2025-11-09",
+"chapters": []
+},
+{
+"id": "rni0vTLodZE",
+"cc": "AU",
+"channel": "EsriAustralia",
+"title": "How to create an interactive ArcGIS Dashboard",
+"seconds": 787,
+"date": "2025-11-05",
+"chapters": [
+[
+"0:00",
+"Introduction to dashboards"
+],
+[
+"1:07",
+"Map creation and setup"
+],
+[
+"2:31",
+"Initiating the dashboard"
+],
+[
+"3:50",
+"Adding a pie chart"
+],
+[
+"8:02",
+"Configuring indicators"
+],
+[
+"9:12",
+"Applying dashboard themes"
+],
+[
+"9:41",
+"Adding a serial chart"
+],
+[
+"11:55",
+"Finalizing the layout"
+]
+]
+},
+{
+"id": "8if1f7JHuRM",
+"cc": "AU",
+"channel": "EsriAustralia",
+"title": "Creating and designing a dashboard with ArcGIS",
+"seconds": 1480,
+"date": "2021-06-23",
+"chapters": [
+[
+"0:00",
+"Introduction to dashboards"
+],
+[
+"1:09",
+"Starting the project"
+],
+[
+"2:24",
+"Map preparation and design"
+],
+[
+"3:43",
+"Symbolizing hazard types"
+],
+[
+"5:17",
+"Risk level visualization"
+],
+[
+"7:00",
+"Creating the dashboard"
+],
+[
+"8:36",
+"Dashboard settings and map"
+],
+[
+"10:37",
+"Adding dashboard header"
+],
+[
+"11:57",
+"Adding informative side panel"
+],
+[
+"13:30",
+"Visualizing data with charts"
+],
+[
+"17:25",
+"Serial chart implementation"
+],
+[
+"20:51",
+"Interactivity and actions"
+],
+[
+"23:10",
+"Saving and sharing"
+]
+]
+},
+{
+"id": "980OEnnKQug",
+"cc": "AU",
+"channel": "EsriAustralia",
+"title": "Using ArcGIS MapViewer for Standard Deviation Analysis",
+"seconds": 565,
+"date": "2026-10-28",
+"chapters": []
+},
+{
+"id": "5NC9LoSdEGk",
+"cc": "AU",
+"channel": "EsriAustralia",
+"title": "GIS Education Academy - Module 3 and 4: Improve your use of ArcGIS Online",
+"seconds": 255,
+"date": "2026-05-14",
+"chapters": []
+},
+{
+"id": "lA-Vlghh9AY",
+"cc": "AU",
+"channel": "EsriAustralia",
+"title": "GIS Education Academy - Module 2: How to upload and style data, using ArcGIS Online",
+"seconds": 333,
+"date": "2026-05-14",
+"chapters": []
+},
+{
+"id": "h6UFRNg97NE",
+"cc": "IE",
+"channel": "EsriIreland",
+"title": "EIC 2026 Tech Talk: Infrastructure Field Operations using ArcGIS by Darragh Duffy and Kate Hynes",
+"seconds": 620,
+"date": "2026-06-22",
+"chapters": [
+[
+"0:00",
+"Introduction to GIS mobile"
+],
+[
+"0:21",
+"Challenges in field workflows"
+],
+[
+"1:27",
+"Benefits of mobile GIS"
+],
+[
+"2:13",
+"Assign, inspect, decide model"
+],
+[
+"2:47",
+"Task assignment and planning"
+],
+[
+"5:34",
+"Field inspection execution"
+],
+[
+"8:50",
+"Operational monitoring"
+],
+[
+"10:04",
+"Conclusion"
+]
+]
+},
+{
+"id": "hQ29P-xwBLQ",
+"cc": "IE",
+"channel": "EsriIreland",
+"title": "Getting Started with ArcGIS Pro",
+"seconds": 2750,
+"date": "2016-04-06",
+"chapters": [
+[
+"0:00",
+"Introduction and setup"
+],
+[
+"2:07",
+"Interface and projects"
+],
+[
+"3:33",
+"Using the ribbon"
+],
+[
+"6:56",
+"Web maps and sync"
+],
+[
+"11:20",
+"Creating custom basemaps"
+],
+[
+"14:40",
+"Data editing and sharing"
+],
+[
+"21:50",
+"Data visualization"
+],
+[
+"23:50",
+"3D scene creation"
+],
+[
+"27:45",
+"Charts and analysis"
+],
+[
+"31:14",
+"Map layout and export"
+],
+[
+"36:37",
+"Automation with tasks"
+],
+[
+"39:51",
+"Q&A and conclusion"
+]
+]
+},
+{
+"id": "g71qL-Ughd4",
+"cc": "IE",
+"channel": "EsriIreland",
+"title": "ArcGIS Business Analyst",
+"seconds": 2484,
+"date": "2025-11-20",
+"chapters": [
+[
+"0:00",
+"Introduction to Business Analyst"
+],
+[
+"3:21",
+"Platform and mapping overview"
+],
+[
+"14:06",
+"Basic business analytics"
+],
+[
+"17:37",
+"Void and gap analysis"
+],
+[
+"23:33",
+"Site suitability analysis"
+],
+[
+"29:12",
+"Point of interest analysis"
+],
+[
+"31:21",
+"Q&A and closing"
+]
+]
+},
+{
+"id": "IhEn8yRQ_-c",
+"cc": "IE",
+"channel": "EsriIreland",
+"title": "How to create an ArcGIS StoryMap",
+"seconds": 731,
+"date": "2023-12-06",
+"chapters": [
+[
+"00:00",
+"Intro"
+],
+[
+"00:16",
+"Table of Contents"
+],
+[
+"00:48",
+"1. Setting up your StoryMap"
+],
+[
+"02:31",
+"2. Adding Content"
+],
+[
+"03:09",
+"2.a. Adding a map from ArcGIS Online"
+],
+[
+"03:56",
+"2.b Using the sidecar"
+],
+[
+"04:39",
+"3.a. Map Tours"
+],
+[
+"06:10",
+"3.b. Express maps and map actions"
+],
+[
+"08:37",
+"4. Adding other forms of media"
+],
+[
+"10:08",
+"5. Preview and publish"
+]
+]
+},
+{
+"id": "Xh8ifSbKlkU",
+"cc": "IE",
+"channel": "EsriIreland",
+"title": "Creating a WebScene from ArcGIS Pro",
+"seconds": 1517,
+"date": "2015-12-04",
+"chapters": [
+[
+"0:00",
+"Project and Data Setup"
+],
+[
+"1:31",
+"Digitizing and Web Hosting"
+],
+[
+"3:36",
+"Importing GeoJSON Data"
+],
+[
+"5:05",
+"Creating Elevation Points"
+],
+[
+"7:12",
+"Extracting Raster Values"
+],
+[
+"9:47",
+"Scene Visualization"
+],
+[
+"16:47",
+"Publishing the Web Scene"
+]
+]
+},
+{
+"id": "Fo9tP9qkm8k",
+"cc": "IE",
+"channel": "EsriIreland",
+"title": "Designing Related Records in ArcGIS Pro for use in ArcGIS Online",
+"seconds": 785,
+"date": "2016-11-18",
+"chapters": []
+},
+{
+"id": "g1LVo1aYw-U",
+"cc": "IE",
+"channel": "EsriIreland",
+"title": "The use of ArcGIS for Image Analytics",
+"seconds": 751,
+"date": "2021-05-21",
+"chapters": [
+[
+"0:00",
+"Introduction to ArcGIS imaging"
+],
+[
+"1:02",
+"Oriented imagery and AI"
+],
+[
+"2:16",
+"Project 1: Infrastructure risk"
+],
+[
+"5:59",
+"Project 2: Building extraction"
+]
+]
+},
+{
+"id": "oprEyMCKyug",
+"cc": "CA",
+"channel": "ESRICanadaTV",
+"title": "Getting Started with ArcGIS Pro: Editing your Data",
+"seconds": 1600,
+"date": "2020-10-27",
+"chapters": [
+[
+"0:30",
+"1. The editing environment"
+],
+[
+"1:58",
+"2. Editing options"
+],
+[
+"5:36",
+"3. Customize the ribbon"
+],
+[
+"8:22",
+"4. Configure panes for editing"
+],
+[
+"9:02",
+"5. Create new features and related settings"
+],
+[
+"14:54",
+"6. Editing in the Attibute Table"
+],
+[
+"17:30",
+"7. Modifying existing features and useful tools"
+],
+[
+"19:14",
+"7a. Delete features"
+],
+[
+"20:20",
+"7b. Finish incomplete features with the Continue Features to"
+],
+[
+"22:28",
+"8. Merge multiple features into a single feature"
+],
+[
+"24:04",
+"9. Reshape polygons"
+],
+[
+"25:44",
+"10. Save edits"
+]
+]
+},
+{
+"id": "uLgOIzWeKv8",
+"cc": "CA",
+"channel": "ESRICanadaTV",
+"title": "Getting Started with ArcGIS Pro: Building a Layout",
+"seconds": 805,
+"date": "2020-11-12",
+"chapters": [
+[
+"0:00",
+"Introduction to layouts"
+],
+[
+"1:10",
+"Adding a layout"
+],
+[
+"2:02",
+"Activating the map frame"
+],
+[
+"3:17",
+"Formatting map frames"
+],
+[
+"3:55",
+"Adding a north arrow"
+],
+[
+"4:56",
+"Inserting a scale bar"
+],
+[
+"6:37",
+"Adding and editing a legend"
+],
+[
+"9:08",
+"Adding an inset map"
+],
+[
+"11:02",
+"Adding map text"
+]
+]
+},
+{
+"id": "q_7XrbLZrMc",
+"cc": "CA",
+"channel": "ESRICanadaTV",
+"title": "Getting Started with ArcGIS Pro: Installation and Licensing",
+"seconds": 783,
+"date": "2020-08-19",
+"chapters": [
+[
+"0:00",
+"Introduction to ArcGIS Pro"
+],
+[
+"0:36",
+"Downloading the software"
+],
+[
+"2:36",
+"Installing the application"
+],
+[
+"4:24",
+"Licensing via ArcGIS Online"
+],
+[
+"7:11",
+"Managing user extensions"
+],
+[
+"8:21",
+"Single use licensing"
+],
+[
+"10:45",
+"Concurrent use licensing"
+],
+[
+"12:05",
+"Signing in and wrap up"
+]
+]
+},
+{
+"id": "BXbpl-rsHXk",
+"cc": "CA",
+"channel": "ESRICanadaTV",
+"title": "Add multiple basemap layers to a map in ArcGIS Pro",
+"seconds": 96,
+"date": "2026-12-08",
+"chapters": [
+[
+"00:00",
+"Intro"
+],
+[
+"00:33",
+"Switch between basemaps"
+],
+[
+"0:47",
+"Add another basemap layer"
+],
+[
+"1:15",
+"Outro"
+]
+]
+},
+{
+"id": "1fBuNs8FHJw",
+"cc": "CA",
+"channel": "ESRICanadaTV",
+"title": "Customize toolbars in ArcGIS Pro",
+"seconds": 146,
+"date": "2026-12-01",
+"chapters": [
+[
+"00:00",
+"Intro"
+],
+[
+"00:20",
+"View toolbars"
+],
+[
+"1:09",
+"Global toolbars"
+],
+[
+"1:22",
+"Outro"
+]
+]
+},
+{
+"id": "U7Oj4oUzccM",
+"cc": "CA",
+"channel": "ESRICanadaTV",
+"title": "Dive Into ArcGIS Pro 3.0 - Introduction to Multiscale Geographically Weighted Regression Analysis",
+"seconds": 1133,
+"date": "2022-09-15",
+"chapters": [
+[
+"0:00",
+"Introduction to MGWR"
+],
+[
+"3:05",
+"Setting up the analysis"
+],
+[
+"5:28",
+"Reviewing model messages"
+],
+[
+"9:15",
+"Analyzing map results"
+],
+[
+"14:38",
+"GWR vs MGWR comparison"
+],
+[
+"17:19",
+"Conclusion and resources"
+]
+]
+},
+{
+"id": "i6WjKCkYGFk",
+"cc": "NZ",
+"channel": "eagletechnologynz",
+"title": "Introduction to AI Assistants in ArcGIS",
+"seconds": 2480,
+"date": "2026-11-21",
+"chapters": []
+},
+{
+"id": "MYxQOAgMixw",
+"cc": "NZ",
+"channel": "eagletechnologynz",
+"title": "Introduction to ArcGIS Utility Network",
+"seconds": 1294,
+"date": "2020-07-22",
+"chapters": [
+[
+"0:00",
+"Introduction"
+],
+[
+"0:45",
+"System of systems"
+],
+[
+"2:23",
+"Modern web GIS pattern"
+],
+[
+"4:22",
+"Platform accessibility"
+],
+[
+"5:40",
+"Data modeling demo"
+],
+[
+"7:24",
+"Containment and associations"
+],
+[
+"9:43",
+"Topology and editing"
+],
+[
+"11:20",
+"Network tracing"
+],
+[
+"12:45",
+"Network diagrams"
+],
+[
+"13:40",
+"Web GIS visualization"
+],
+[
+"14:45",
+"3D modeling"
+],
+[
+"15:29",
+"Architecture and deployment"
+],
+[
+"18:07",
+"FAQ and conclusion"
+]
+]
+},
+{
+"id": "956vNypziz0",
+"cc": "NZ",
+"channel": "eagletechnologynz",
+"title": "Publishing to the Web Using ArcGIS",
+"seconds": 3372,
+"date": "2023-10-18",
+"chapters": []
+},
+{
+"id": "LXkcGSU4nDw",
+"cc": "NZ",
+"channel": "eagletechnologynz",
+"title": "Spatial Analysis with ArcGIS Pro",
+"seconds": 482,
+"date": "2019-09-15",
+"chapters": [
+[
+"1:08",
+"Closest Facility Tool"
+],
+[
+"2:00",
+"Results of this Analysis"
+],
+[
+"2:55",
+"Primary School Zones"
+],
+[
+"7:10",
+"Results"
+]
+]
+},
+{
+"id": "99cH1LEwntA",
+"cc": "NZ",
+"channel": "eagletechnologynz",
+"title": "Ready to Use ArcGIS Content",
+"seconds": 442,
+"date": "2021-04-20",
+"chapters": [
+[
+"0:00",
+"Introduction"
+],
+[
+"0:29",
+"ArtJustLiving Atlas"
+],
+[
+"1:40",
+"Latest Additions"
+],
+[
+"2:36",
+"Raster Maps"
+],
+[
+"2:49",
+"NZ Community Based Map"
+],
+[
+"3:23",
+"NZ Imagery"
+],
+[
+"4:22",
+"Vector Base Maps"
+],
+[
+"5:27",
+"Premium Imagery"
+],
+[
+"6:17",
+"Elevation Data"
+],
+[
+"6:54",
+"Closing"
+]
+]
+},
+{
+"id": "RIPUAvt0Y98",
+"cc": "NZ",
+"channel": "eagletechnologynz",
+"title": "Imagery Management and Analysis with ArcGIS",
+"seconds": 281,
+"date": "2019-09-12",
+"chapters": [
+[
+"0:09",
+"Publish Imagery"
+],
+[
+"2:41",
+"Sentinel Imagery"
+],
+[
+"3:14",
+"Burn Index Difference"
+],
+[
+"4:15",
+"Create a Feature Layer"
+]
+]
+},
+{
+"id": "c6FiHN61YpY",
+"cc": "NZ",
+"channel": "eagletechnologynz",
+"title": "Deep Learning",
+"seconds": 228,
+"date": "2021-04-20",
+"chapters": [
+[
+"0:22",
+"Deep Learning Models"
+],
+[
+"0:39",
+"Deep Learning Tool"
+],
+[
+"1:18",
+"What's new Model types"
+],
+[
+"2:47",
+"What's new Ready-to-use Deep Leaming Packages"
+]
+]
+},
+{
+"id": "CvW_y6sKciU",
+"cc": "AT",
+"channel": "synergisinformationssysteme",
+"title": "Digitale Transformation in der Kartographie ArcGIS & AI",
+"seconds": 1099,
+"date": "2026-10-15",
+"chapters": []
+},
+{
+"id": "HIIrdu42eBc",
+"cc": "AT",
+"channel": "synergisinformationssysteme",
+"title": "After-Business-Workshop: ArcGIS Online & Enterprise Release Updates",
+"seconds": 2135,
+"date": "2026-02-26",
+"chapters": []
+},
+{
+"id": "uuFGKDBAe6M",
+"cc": "AT",
+"channel": "synergisinformationssysteme",
+"title": "After-Business-Workshop: Kartographie in ArcGIS",
+"seconds": 3381,
+"date": "2024-02-05",
+"chapters": []
+},
+{
+"id": "UvyfxX9mKrs",
+"cc": "AT",
+"channel": "synergisinformationssysteme",
+"title": "Governance in ArcGIS Martin Rachbauer",
+"seconds": 984,
+"date": "2026-10-15",
+"chapters": []
+},
+{
+"id": "hl3Dpb55Uvg",
+"cc": "AT",
+"channel": "synergisinformationssysteme",
+"title": "Netzabschaltungen digital planen: Vom Utility Network zur individuellen Webanwendung",
+"seconds": 1075,
+"date": "2026-10-15",
+"chapters": []
+},
+{
+"id": "p8VqPOSy6_4",
+"cc": "AT",
+"channel": "synergisinformationssysteme",
+"title": "BIM2GIS – Automatisierte Aufbereitung von BIM-Daten für ArcGIS Enterprise",
+"seconds": 885,
+"date": "2026-10-15",
+"chapters": []
+},
+{
+"id": "IOq7htGv3wc",
+"cc": "DE",
+"channel": "EsriDeutschlandTV",
+"title": "ArcGIS Pro: Tipps und Tricks",
+"seconds": 1606,
+"date": "2021-12-09",
+"chapters": []
+},
+{
+"id": "UUPoQ_lajQM",
+"cc": "DE",
+"channel": "EsriDeutschlandTV",
+"title": "ArcGIS Pro – fortgeschrittene Analysen",
+"seconds": 2025,
+"date": "2020-10-20",
+"chapters": [
+[
+"1:03",
+"ArcMap vs. ArcGIS Pro"
+],
+[
+"2:31",
+"ArcGIS Pro-fortgeschrittene Analysen"
+],
+[
+"3:33",
+"Analyse Frameworks"
+],
+[
+"5:14",
+"Real-Time Analysen mit ArcGIS"
+],
+[
+"28:46",
+"Space Time Pattern Mining Tools"
+],
+[
+"29:13",
+"Spatial Statistic Tools"
+],
+[
+"29:59",
+"Ressourcen"
+],
+[
+"30:41",
+"Noch Fragen?"
+],
+[
+"33:07",
+"ArcGIS Pro Webinarreihe - bleiben Sie dabei!"
+]
+]
+},
+{
+"id": "EhFIdSVeJVw",
+"cc": "DE",
+"channel": "EsriDeutschlandTV",
+"title": "The Accidental Lessons Maps Teach Us: Kartografie mit ArcGIS Pro - John Nelson, Esri Inc.",
+"seconds": 2924,
+"date": "2020-03-16",
+"chapters": [
+[
+"0:00",
+"Introduction and perspective"
+],
+[
+"2:27",
+"Lessons in mentorship"
+],
+[
+"6:21",
+"Data visualization demo"
+],
+[
+"14:16",
+"Pattern recognition"
+],
+[
+"17:44",
+"Visualizing complex trends"
+],
+[
+"25:50",
+"Change detection through light"
+],
+[
+"29:08",
+"Artistic cartography"
+],
+[
+"44:21",
+"Investing in beauty"
+]
+]
+},
+{
+"id": "OHT_fUvhCuA",
+"cc": "DE",
+"channel": "EsriDeutschlandTV",
+"title": "What's new: ArcGIS Pro 3.6 - Ein Re-Design für den Model Builder!",
+"seconds": 94,
+"date": "2026-03-06",
+"chapters": []
+},
+{
+"id": "CVQVJ6sbCSg",
+"cc": "DE",
+"channel": "EsriDeutschlandTV",
+"title": "ArcGIS Pro: Einführung und wichtige Merkmale",
+"seconds": 169,
+"date": "2024-08-06",
+"chapters": []
+},
+{
+"id": "b8h7YYhO2ZA",
+"cc": "DE",
+"channel": "EsriDeutschlandTV",
+"title": "Esri Spotlight: Smart Data Analyser - Data Engineering in ArcGIS Pro",
+"seconds": 528,
+"date": "2024-08-19",
+"chapters": []
+},
+{
+"id": "7GthK3WeT4Y",
+"cc": "FR",
+"channel": "esrifrance",
+"title": "Tout savoir sur ArcGIS Experience Builder",
+"seconds": 2632,
+"date": "2026-06-01",
+"chapters": []
+},
+{
+"id": "lCajE80kzP0",
+"cc": "FR",
+"channel": "esrifrance",
+"title": "[Démo] ArcGIS Pro : Comment configurer les tâches ?",
+"seconds": 646,
+"date": "2019-01-24",
+"chapters": []
+},
+{
+"id": "vC8PC9T0fUE",
+"cc": "FR",
+"channel": "esrifrance",
+"title": "Intelligence artificielle : la vision Esri s’accélère (démonstration)",
+"seconds": 970,
+"date": "2026-05-19",
+"chapters": []
+},
+{
+"id": "fTbwfu5wn-o",
+"cc": "FR",
+"channel": "esrifrance",
+"title": "Les géodatas pour s’intégrer naturellement dans vos usages (démonstration)",
+"seconds": 396,
+"date": "2026-04-22",
+"chapters": []
+},
+{
+"id": "Sa73WVp2BAg",
+"cc": "FR",
+"channel": "esrifrance",
+"title": "Gestion forestière & données 3D : quand le SIG change d’échelle avec le Lidar HD",
+"seconds": 748,
+"date": "2026-04-14",
+"chapters": []
+},
+{
+"id": "hqhyGu2o48w",
+"cc": "FR",
+"channel": "esrifrance",
+"title": "Prenez en main votre jumeau numérique (Reality mapping) - démonstration",
+"seconds": 352,
+"date": "2026-03-19",
+"chapters": []
+},
+{
+"id": "MGY70B5nl74",
+"cc": "BE",
+"channel": "EsriBeLux",
+"title": "Apprenez à connaître ArcGIS Web Editor",
+"seconds": 2005,
+"date": "2025-10-20",
+"chapters": []
+},
+{
+"id": "FvmOx6Lfus4",
+"cc": "BE",
+"channel": "EsriBeLux",
+"title": "Maak kennis met ArcGIS Web Editor",
+"seconds": 2383,
+"date": "2025-10-20",
+"chapters": []
+},
+{
+"id": "LzvOwyJ-NBM",
+"cc": "BE",
+"channel": "EsriBeLux",
+"title": "Webinar ArcGIS Pro Tips & Tricks NL",
+"seconds": 2326,
+"date": "2024-10-02",
+"chapters": []
+},
+{
+"id": "uXJYb-Pz6z4",
+"cc": "BE",
+"channel": "EsriBeLux",
+"title": "Trucs et astuces dans ArcGIS Pro et nouveautés dans ArcGIS Pro 2 6 FR",
+"seconds": 2040,
+"date": "2020-09-25",
+"chapters": [
+[
+"1:18",
+"Programme"
+],
+[
+"31:41",
+"Ressources Supplémentaires"
+],
+[
+"33:40",
+"Questions"
+]
+]
+},
+{
+"id": "NdQwzODexD8",
+"cc": "BE",
+"channel": "EsriBeLux",
+"title": "ArcGIS Pro automatisatie Task, ModelBuilder en Python",
+"seconds": 2995,
+"date": "2023-02-26",
+"chapters": [
+[
+"1:29",
+"I. Automatisatie ArcGIS Pro"
+],
+[
+"27:10",
+"ModelBuilder DEMO"
+],
+[
+"29:06",
+"Creëer een stap in de task"
+],
+[
+"40:27",
+"IV. Tasks : DEMO"
+]
+]
+},
+{
+"id": "hUiohVHoSgM",
+"cc": "BE",
+"channel": "EsriBeLux",
+"title": "Een aangepaste basemap maken in ArcGIS Pro & ArcGIS Online",
+"seconds": 1696,
+"date": "2025-06-23",
+"chapters": []
+},
+{
+"id": "gLI9tqxBkEE",
+"cc": "NL",
+"channel": "esrinederland",
+"title": "Webinar: Slimmer aan de slag in het veld met ArcGIS Field Maps",
+"seconds": 1924,
+"date": "2026-07-16",
+"chapters": []
+},
+{
+"id": "tSQjOhayOtQ",
+"cc": "NL",
+"channel": "esrinederland",
+"title": "Esri Connect 2026 - demo ArcGIS & Microsoft Fabric",
+"seconds": 658,
+"date": "2026-04-21",
+"chapters": []
+},
+{
+"id": "YAf0zFx9E2c",
+"cc": "NL",
+"channel": "esrinederland",
+"title": "Webinar 'Kaarten maken in ArcGIS Pro'",
+"seconds": 2858,
+"date": "2018-07-16",
+"chapters": [
+[
+"0:00",
+"Introductie"
+],
+[
+"1:18",
+"Agenda"
+],
+[
+"1:57",
+"ArcGIS Pro"
+],
+[
+"4:24",
+"Mapping & Visualisatie"
+],
+[
+"5:38",
+"Styles en symbologie"
+],
+[
+"17:25",
+"3D-visualisatiemogelijkheden"
+],
+[
+"18:33",
+"Atmosferische effecten"
+],
+[
+"19:27",
+"Storytelling met animaties"
+],
+[
+"31:12",
+"Layout"
+],
+[
+"32:43",
+"Map Automation"
+],
+[
+"34:01",
+"Interactieve elementen"
+],
+[
+"45:02",
+"Samenvatting"
+]
+]
+},
+{
+"id": "Y2YnF_XklM0",
+"cc": "NL",
+"channel": "esrinederland",
+"title": "Webinar 'Aan de slag met ArcGIS Pro'",
+"seconds": 3256,
+"date": "2017-12-14",
+"chapters": [
+[
+"1:55",
+"ArcGIS Pro 2017/2018"
+],
+[
+"3:40",
+"ArcGIS Pro activaties in Nederland"
+],
+[
+"4:44",
+"ArcGIS Pro release-tijdlijn"
+],
+[
+"7:16",
+"De user interface is nieuw"
+],
+[
+"8:00",
+"Samensmelting van applicaties"
+],
+[
+"11:02",
+"Analyse in ArcGIS Pro"
+],
+[
+"14:34",
+"Verbeteringen bij het exporteren van kaarten"
+],
+[
+"16:10",
+"Arcade"
+],
+[
+"17:16",
+"Diagrammen en grafieken"
+],
+[
+"18:01",
+"Layout"
+],
+[
+"52:32",
+"ArcGIS Pro Resources"
+]
+]
+},
+{
+"id": "ZCsRVvBoIqs",
+"cc": "NL",
+"channel": "esrinederland",
+"title": "Webinar 'Aan de slag met Operations Dashboard for ArcGIS'",
+"seconds": 2933,
+"date": "2019-04-25",
+"chapters": []
+},
+{
+"id": "pBgXgoyXs5g",
+"cc": "NL",
+"channel": "esrinederland",
+"title": "Esri Connect 2026 - demo GeoAI",
+"seconds": 535,
+"date": "2026-04-21",
+"chapters": []
+},
+{
+"id": "T8ls23MfU9c",
+"cc": "ES",
+"channel": "esriSpainTV",
+"title": "#CEsri26 3 - Deep Learning y Embeddings",
+"seconds": 929,
+"date": "2026-10-16",
+"chapters": []
+},
+{
+"id": "XjISGYdCmus",
+"cc": "ES",
+"channel": "esriSpainTV",
+"title": "Diferencias en la publicación en ArcGIS Online y ArcGIS Enterprise",
+"seconds": 868,
+"date": "2019-04-12",
+"chapters": []
+},
+{
+"id": "kGmpnREjonY",
+"cc": "ES",
+"channel": "esriSpainTV",
+"title": "#CEsri26 08 - Skills de desarrollo en ArcGIS Experience Builder",
+"seconds": 408,
+"date": "2026-10-16",
+"chapters": []
+},
+{
+"id": "C8zwpdoGSz0",
+"cc": "ES",
+"channel": "esriSpainTV",
+"title": "#CEsri26 4 - AI Text & Image Analysis",
+"seconds": 574,
+"date": "2026-10-16",
+"chapters": []
+},
+{
+"id": "XRD0GBLM0jw",
+"cc": "ES",
+"channel": "esriSpainTV",
+"title": "ArcGIS Image for ArcGIS Online. ¿Qué es y cómo utilizarlo?",
+"seconds": 590,
+"date": "2021-10-20",
+"chapters": []
+},
+{
+"id": "vv1B91QoLys",
+"cc": "ES",
+"channel": "esriSpainTV",
+"title": "#CEsri26 07 - Desarrollo de agentes geoespaciales personalizados",
+"seconds": 725,
+"date": "2026-10-16",
+"chapters": []
+},
+{
+"id": "_QGwyfsz39Y",
+"cc": "PT",
+"channel": "EsriPortugalOficial",
+"title": "EUE 2020 - Demonstrações Técnicas - ArcGIS Pro",
+"seconds": 898,
+"date": "2021-02-05",
+"chapters": []
+},
+{
+"id": "GGemrIG_Ne0",
+"cc": "PT",
+"channel": "EsriPortugalOficial",
+"title": "EUE 2020 - ArcGIS Indoors e o regresso ao “novo normal”. Casos Práticos Esri Portugal e IGOT",
+"seconds": 938,
+"date": "2021-02-05",
+"chapters": [
+[
+"0:23",
+"ArcGIS Indoors"
+],
+[
+"1:39",
+"Modelo de Informação"
+],
+[
+"2:41",
+"Configuração de mapas"
+],
+[
+"3:03",
+"Aplicações"
+],
+[
+"8:11",
+"Solução em resposta à Covid-19"
+],
+[
+"10:56",
+"Motivação"
+],
+[
+"11:39",
+"Dados utilizados"
+],
+[
+"12:07",
+"Metodologia"
+],
+[
+"14:13",
+"Resultados"
+],
+[
+"15:04",
+"Notas Finais"
+]
+]
+},
+{
+"id": "rWJBx5JhN_o",
+"cc": "PT",
+"channel": "EsriPortugalOficial",
+"title": "Introdução aos SIG com o ArcGIS",
+"seconds": 69,
+"date": "2021-05-21",
+"chapters": []
+},
+{
+"id": "4vo59ab9EaI",
+"cc": "PT",
+"channel": "EsriPortugalOficial",
+"title": "2. AI across ArcGIS EUE 2026",
+"seconds": 1530,
+"date": "2026-10-25",
+"chapters": []
+},
+{
+"id": "gu-wNfd-mIM",
+"cc": "IT",
+"channel": "esriitalia2025",
+"title": "Webinar \"Lavorare con ArcGIS Field Maps per gestire i Task",
+"seconds": 4969,
+"date": "2026-12-01",
+"chapters": []
+},
+{
+"id": "uy-W801i5ok",
+"cc": "IT",
+"channel": "esriitalia2025",
+"title": "Webinar Dal flusso di dati in tempo reale alla decisione ArcGIS Velocity per ArcGIS Enterprise",
+"seconds": 3518,
+"date": "2026-11-11",
+"chapters": []
+},
+{
+"id": "HJua_6qa1Wg",
+"cc": "IT",
+"channel": "esriitalia2025",
+"title": "Verso il Digital Twin attraverso la piattaforma ArcGIS integrazione no code di dati e applicazioni",
+"seconds": 2917,
+"date": "2026-06-12",
+"chapters": []
+},
+{
+"id": "LDTKj8POkf0",
+"cc": "IT",
+"channel": "esriitalia2025",
+"title": "ArcGIS PRO: migrando da ArcMap, nuove funzionalità e Tips & Tricks",
+"seconds": 2339,
+"date": "2024-05-27",
+"chapters": []
+},
+{
+"id": "A9bF--rdWN8",
+"cc": "IT",
+"channel": "esriitalia2025",
+"title": "ArcGIS Spatial Data Science: modellazione, workflow e analisi predittive",
+"seconds": 3076,
+"date": "2024-05-27",
+"chapters": []
+},
+{
+"id": "sTpg11TsFkE",
+"cc": "IT",
+"channel": "esriitalia2025",
+"title": "Il GIS nelle esperienze immersive create con ArcGIS CityEngine, Maps SDKs & Game Engines",
+"seconds": 2131,
+"date": "2024-05-27",
+"chapters": []
+},
+{
+"id": "JHoUfhK0bKw",
+"cc": "IT",
+"channel": "esriitalia2025",
+"title": "Approfondimento \"Vehicle Routing Problem VRP in ArcGIS Network Analysis Tool\"",
+"seconds": 1154,
+"date": "2025-02-27",
+"chapters": []
+},
+{
+"id": "8O578ASIq1o",
+"cc": "BG",
+"channel": "EsriBulgaria-gis",
+"title": "Създаване на интерактивни 3D сцени с ArcGIS Scene Viewer",
+"seconds": 178,
+"date": "2026-10-12",
+"chapters": []
+},
+{
+"id": "RsAyBJBEK8M",
+"cc": "BG",
+"channel": "EsriBulgaria-gis",
+"title": "Създаване на интерактивни уеб приложения с ArcGIS Experience Builder",
+"seconds": 210,
+"date": "2026-09-10",
+"chapters": []
+},
+{
+"id": "Sy2Vkef6U5A",
+"cc": "BG",
+"channel": "EsriBulgaria-gis",
+"title": "Как да създаваме 3D визуализации с ArcGIS Scene Viewer",
+"seconds": 157,
+"date": "2026-04-30",
+"chapters": []
+},
+{
+"id": "NzkwTV8MTwM",
+"cc": "BG",
+"channel": "EsriBulgaria-gis",
+"title": "Как да събираме теренни данни с ArcGIS Survey123",
+"seconds": 161,
+"date": "2026-04-03",
+"chapters": []
+},
+{
+"id": "2bQ6kf2nkGc",
+"cc": "BG",
+"channel": "EsriBulgaria-gis",
+"title": "Как да управляваме потребителите в ArcGIS Online организация",
+"seconds": 186,
+"date": "2026-03-06",
+"chapters": []
+},
+{
+"id": "EzLdobwxTd4",
+"cc": "BG",
+"channel": "EsriBulgaria-gis",
+"title": "Как да създадете визуално въздействаща история с ArcGIS StoryMaps",
+"seconds": 189,
+"date": "2026-01-08",
+"chapters": []
+},
+{
+"id": "0XVce1jiT4s",
+"cc": "BG",
+"channel": "EsriBulgaria-gis",
+"title": "Как да подобрим визията на уеб картата си в ArcGIS Online",
+"seconds": 133,
+"date": "2025-10-23",
+"chapters": []
+},
+{
+"id": "juY7wkpeen4",
+"cc": "PL",
+"channel": "EsriPolska",
+"title": "Jak wygenerować bufory w ArcGIS Online?",
+"seconds": 102,
+"date": "2025-05-08",
+"chapters": [
+[
+"0:00",
+"Intro"
+],
+[
+"0:10",
+"Przygotowanie danych"
+],
+[
+"0:31",
+"Generowanie buforów"
+],
+[
+"0:55",
+"Sprawdzenie wyników"
+],
+[
+"1:14",
+"Zapis i udostępnianie"
+],
+[
+"1:36",
+"Outro"
+]
+]
+},
+{
+"id": "3c_zeOBb3iY",
+"cc": "PL",
+"channel": "EsriPolska",
+"title": "ArcGIS Online i Business Analyst - Optymalna lokalizacja dla stacji ładowania EV",
+"seconds": 111,
+"date": "2024-09-06",
+"chapters": []
+},
+{
+"id": "FqwjWo4kDR8",
+"cc": "PL",
+"channel": "EsriPolska",
+"title": "ArcGIS Online - Tworzenie prostej aplikacji mapowej w Web App Builder",
+"seconds": 813,
+"date": "2020-04-22",
+"chapters": []
+},
+{
+"id": "TEIeDOBBBVc",
+"cc": "PL",
+"channel": "EsriPolska",
+"title": "ArcGIS Online - Analizy demograficzne w aplikacji Business Analyst",
+"seconds": 238,
+"date": "2020-03-16",
+"chapters": []
+},
+{
+"id": "b7GjEgPJ7YA",
+"cc": "PL",
+"channel": "EsriPolska",
+"title": "ArcGIS Online - Aplikacja WebApp Builder - widżet \"Filtruj\"",
+"seconds": 337,
+"date": "2020-03-13",
+"chapters": []
+},
+{
+"id": "w4B1FoeKWd0",
+"cc": "PL",
+"channel": "EsriPolska",
+"title": "Od drewnianych rur do wirtualnej sieci – jak GIS zmienia świdnickie wodociągi",
+"seconds": 2488,
+"date": "2025-12-11",
+"chapters": []
+},
+{
+"id": "LyBFJCNIy5I",
+"cc": "PL",
+"channel": "EsriPolska",
+"title": "Jak technologia GIS wspiera ocenę skutków powodzi na Dolnym Śląsku?",
+"seconds": 1903,
+"date": "2025-06-25",
+"chapters": []
+},
+{
+"id": "ddI0NSNLNEs",
+"cc": "RO",
+"channel": "esrirotv",
+"title": "Webinar: Prelucrarea Imaginilor II - Deep Learning",
+"seconds": 3688,
+"date": "2019-12-02",
+"chapters": []
+},
+{
+"id": "tes8oAjMVe8",
+"cc": "RO",
+"channel": "esrirotv",
+"title": "ArcGIS Urban Introducere",
+"seconds": 2343,
+"date": "2019-10-14",
+"chapters": []
+},
+{
+"id": "wKfY03kyJi4",
+"cc": "RO",
+"channel": "esrirotv",
+"title": "Editare si Topologie in ArcGIS Pro",
+"seconds": 838,
+"date": "2017-02-14",
+"chapters": []
+},
+{
+"id": "cOgrTDuRUiw",
+"cc": "RO",
+"channel": "esrirotv",
+"title": "Webinar Particularizarea Widget-urilor Web AppBuilder out-of-the-box",
+"seconds": 2736,
+"date": "2018-03-07",
+"chapters": []
+},
+{
+"id": "_sWZB0YxbdU",
+"cc": "RO",
+"channel": "esrirotv",
+"title": "Webinar: ArcGIS Pro",
+"seconds": 3920,
+"date": "2019-12-19",
+"chapters": []
+},
+{
+"id": "KtrxtjR6gR4",
+"cc": "RO",
+"channel": "esrirotv",
+"title": "ArcGIS for Developers",
+"seconds": 2998,
+"date": "2019-11-25",
+"chapters": []
+},
+{
+"id": "3ltWVlUrPm8",
+"cc": "SE",
+"channel": "EsriSverigeTV",
+"title": "Webbinar: Kraften i analys i ArcGIS",
+"seconds": 3202,
+"date": "2025-12-11",
+"chapters": []
+},
+{
+"id": "2yRO8NTq2mY",
+"cc": "SE",
+"channel": "EsriSverigeTV",
+"title": "ArcGIS Pro – visualisera, presentera och dela information",
+"seconds": 1908,
+"date": "2015-02-25",
+"chapters": []
+},
+{
+"id": "jvzLf1zsEWw",
+"cc": "SE",
+"channel": "EsriSverigeTV",
+"title": "ArcGIS Pro – importera, redigera och analysera data",
+"seconds": 3319,
+"date": "2015-02-22",
+"chapters": []
+},
+{
+"id": "GDDqXJ841EE",
+"cc": "SE",
+"channel": "EsriSverigeTV",
+"title": "Skapa interaktiva dashboards i ArcGIS",
+"seconds": 337,
+"date": "2026-11-24",
+"chapters": []
+},
+{
+"id": "OZaH2flrlv4",
+"cc": "SE",
+"channel": "EsriSverigeTV",
+"title": "Publicera kartor med tillhörande datalager från ArcGIS Pro",
+"seconds": 1243,
+"date": "2017-11-23",
+"chapters": []
+},
+{
+"id": "tyMCvSoYlcc",
+"cc": "SE",
+"channel": "EsriSverigeTV",
+"title": "Konfigurera vyer av hosted feature layers i ArcGIS Online - en videointroduktion",
+"seconds": 211,
+"date": "2026-09-16",
+"chapters": []
+},
+{
+"id": "HGYJSRv16WM",
+"cc": "SE",
+"channel": "EsriSverigeTV",
+"title": "En introduktion till Map Viewer",
+"seconds": 380,
+"date": "2026-07-07",
+"chapters": []
+},
+{
+"id": "K7j-5tTG5qM",
+"cc": "CZ",
+"channel": "ArcdataPrahaTV",
+"title": "Digital Twins build with ArcGIS",
+"seconds": 1437,
+"date": "2026-11-30",
+"chapters": []
+},
+{
+"id": "Ij4G9YNKgJs",
+"cc": "CZ",
+"channel": "ArcdataPrahaTV",
+"title": "Základy Smart Mappingu v ArcGIS Pro a ArcGIS Online",
+"seconds": 831,
+"date": "2017-10-10",
+"chapters": []
+},
+{
+"id": "blk-Sgt9aZs",
+"cc": "CZ",
+"channel": "ArcdataPrahaTV",
+"title": "Miniseminář: Tvorba video prezentací v ArcGIS Pro",
+"seconds": 1212,
+"date": "2023-03-07",
+"chapters": []
+},
+{
+"id": "gIGhcXVy89U",
+"cc": "CZ",
+"channel": "ArcdataPrahaTV",
+"title": "Využití modulu deep learning v ArcGIS Pro pro detekci vojenské techniky",
+"seconds": 1061,
+"date": "2024-03-03",
+"chapters": []
+},
+{
+"id": "tH-ONUnyxqs",
+"cc": "CZ",
+"channel": "ArcdataPrahaTV",
+"title": "Použití nástroje ModelBuilder v ArcGIS Pro",
+"seconds": 999,
+"date": "2018-10-11",
+"chapters": []
+},
+{
+"id": "1mkHJpccrog",
+"cc": "CZ",
+"channel": "ArcdataPrahaTV",
+"title": "Tvorba vektorových dlaždic v aplikaci ArcGIS Pro",
+"seconds": 1251,
+"date": "2016-09-13",
+"chapters": []
+},
+{
+"id": "vjReZbdwxGg",
+"cc": "NO",
+"channel": "GeodataAS",
+"title": "WEBINAR//VertiGIS, episode 1: Når bruker du VertiGIS Studio Web og når bruker du Experience Builder?",
+"seconds": 1756,
+"date": "2026-09-24",
+"chapters": []
+},
+{
+"id": "aWtuDU5WvIY",
+"cc": "NO",
+"channel": "GeodataAS",
+"title": "WEBINAR // Maskinlæring og Image Analyst for ArcGIS Pro",
+"seconds": 2648,
+"date": "2022-12-15",
+"chapters": []
+},
+{
+"id": "Ya8cQ5YylLQ",
+"cc": "NO",
+"channel": "GeodataAS",
+"title": "Analyser i ArcGIS.",
+"seconds": 3547,
+"date": "2017-03-13",
+"chapters": []
+},
+{
+"id": "gezUSkfXECU",
+"cc": "NO",
+"channel": "GeodataAS",
+"title": "Hvordan laste opp rasterfil til ArcGIS Online",
+"seconds": 484,
+"date": "2026-02-17",
+"chapters": []
+},
+{
+"id": "9eEbbtVNatM",
+"cc": "NO",
+"channel": "GeodataAS",
+"title": "Deep Learning + ArcGIS = Sant!",
+"seconds": 1783,
+"date": "2019-08-27",
+"chapters": []
+},
+{
+"id": "W8qOjoqtEuc",
+"cc": "NO",
+"channel": "GeodataAS",
+"title": "ArcGIS Online - Hvordan lage kart i ArcGIS Online",
+"seconds": 153,
+"date": "2012-12-03",
+"chapters": []
+},
+{
+"id": "YRVlmE8k_ek",
+"cc": "DK",
+"channel": "geoinfoas1487",
+"title": "Kender du dine ArcGIS apps ArcGIS Experience Builder",
+"seconds": 2701,
+"date": "2021-11-12",
+"chapters": [
+[
+"2:28",
+"Hvad er ArcGIS Experience Builder?"
+],
+[
+"36:58",
+"Tips og Tricks"
+],
+[
+"37:33",
+"Hvordan kommer jeg igang? Licensiering"
+],
+[
+"38:31",
+"FAQ"
+]
+]
+},
+{
+"id": "tdO9AByEH7Y",
+"cc": "DK",
+"channel": "geoinfoas1487",
+"title": "Drone2Map demo",
+"seconds": 193,
+"date": "2017-05-11",
+"chapters": []
+},
+{
+"id": "iPYAusG0BWk",
+"cc": "DK",
+"channel": "geoinfoas1487",
+"title": "Sådan træner du din GeoAI",
+"seconds": 2799,
+"date": "2025-12-08",
+"chapters": []
+},
+{
+"id": "9ZWgrtZNW10",
+"cc": "DK",
+"channel": "geoinfoas1487",
+"title": "Få mere ud af ArcGIS Survey123 med generativ AI",
+"seconds": 2782,
+"date": "2025-10-20",
+"chapters": []
+},
+{
+"id": "4-H9OglQ4Bw",
+"cc": "DK",
+"channel": "geoinfoas1487",
+"title": "Hvor findes der nitrat i vores vandboringer - Overlags-analyse",
+"seconds": 277,
+"date": "2025-03-14",
+"chapters": []
+},
+{
+"id": "mo8LgXzXVUY",
+"cc": "DK",
+"channel": "geoinfoas1487",
+"title": "GeoAI-webinar_Geoinfo",
+"seconds": 2997,
+"date": "2024-11-21",
+"chapters": []
+},
+{
+"id": "cCZF0I-orow",
+"cc": "EE",
+"channel": "alphagis_ee",
+"title": "ESRI PÄEVAD 2024 Veebirakenduste loomine Experience Builder-iga - Ivo Omer, AlphaGIS",
+"seconds": 924,
+"date": "2024-09-16",
+"chapters": []
+},
+{
+"id": "Zr_dD8tkSqw",
+"cc": "EE",
+"channel": "alphagis_ee",
+"title": "GIS kooli I Kuidas luua koolile ArcGIS Online-i organisatsiooni konto samm-sammult",
+"seconds": 112,
+"date": "2026-09-14",
+"chapters": []
+},
+{
+"id": "iMtVSt_yjaU",
+"cc": "EE",
+"channel": "alphagis_ee",
+"title": "GIS+BIM WORKSHOP ESRI PÄEVAD 2026 Part 2 Daniel Chantlos, Esri",
+"seconds": 6523,
+"date": "2026-05-12",
+"chapters": []
+},
+{
+"id": "PHg1ZRiTnKg",
+"cc": "EE",
+"channel": "alphagis_ee",
+"title": "INFRA GIS KONVERENTS 2025 Veebirakenduste loomine Web Editor näitel",
+"seconds": 1264,
+"date": "2025-11-17",
+"chapters": []
+},
+{
+"id": "z-JrT5mpKMk",
+"cc": "EE",
+"channel": "alphagis_ee",
+"title": "ESRI PÄEVAD 2026 Ranniku kaldajoone määramine ArcGIS Pro abil Tarmo Kall, Eesti Maaülikool",
+"seconds": 1409,
+"date": "2026-06-25",
+"chapters": []
+},
+{
+"id": "BCKkxdvkWWo",
+"cc": "EE",
+"channel": "alphagis_ee",
+"title": "ESRI PÄEVAD 2025 Python - ArcGIS Pro töövoogude kiirendaja",
+"seconds": 1151,
+"date": "2025-06-26",
+"chapters": []
+},
+{
+"id": "Pw0J26PCR2c",
+"cc": "FI",
+"channel": "esrifinland",
+"title": "The use of SURE for ArcGIS and ArcGIS Pro for the ATMU/AI project (6.4.2022 Esri Finland LiveStream)",
+"seconds": 668,
+"date": "2022-08-07",
+"chapters": [
+[
+"1:23",
+"Introduction to the ATMU project"
+],
+[
+"2:43",
+"Introduction to the project"
+],
+[
+"5:35",
+"True orthophotos vs Orthophotos"
+],
+[
+"8:30",
+"ArcGIS Pro 3D analyst extension"
+]
+]
+},
+{
+"id": "eFqTNg45K5Q",
+"cc": "FI",
+"channel": "esrifinland",
+"title": "Paikkatietoammattilaisen toimivat ja luotettavat ArcGIS-työkalut (24.3.2021 Live Stream)",
+"seconds": 1779,
+"date": "2021-04-21",
+"chapters": []
+},
+{
+"id": "aFUwbrLhM9k",
+"cc": "FI",
+"channel": "esrifinland",
+"title": "Webinaari: Avoimen datan jakelu ArcGIS Online paikkatieto-ohjelmistolla 30.1.2020",
+"seconds": 1521,
+"date": "2020-01-30",
+"chapters": []
+},
+{
+"id": "wTx-DOORzfQ",
+"cc": "FI",
+"channel": "esrifinland",
+"title": "ArcGIS WebEditor käyttöliittymä",
+"seconds": 545,
+"date": "2024-09-17",
+"chapters": []
+},
+{
+"id": "pWQJU_eRcwc",
+"cc": "FI",
+"channel": "esrifinland",
+"title": "Vektoritiilipaketin luominen ja jakaminen ArcGIS alustalle",
+"seconds": 146,
+"date": "2016-03-18",
+"chapters": []
+},
+{
+"id": "WT2Zqs8QjOQ",
+"cc": "FI",
+"channel": "esrifinland",
+"title": "Tips & Tricks (6.4.2022 Esri Finland Live Stream)",
+"seconds": 2176,
+"date": "2022-04-29",
+"chapters": []
+},
+{
+"id": "ThWxq3aHYaU",
+"cc": "UA",
+"channel": "ESRIUkraine",
+"title": "Вебінар \"Застосування платформи ArcGIS від ESRI для збільшення надходжень до бюджету громади\".",
+"seconds": 3584,
+"date": "2025-03-18",
+"chapters": []
+},
+{
+"id": "OV7QOXJifvU",
+"cc": "UA",
+"channel": "ESRIUkraine",
+"title": "Вебінар \"Навчання використанню платформи ArcGIS\"",
+"seconds": 5047,
+"date": "2024-12-10",
+"chapters": []
+},
+{
+"id": "r4Q4ogEtK8k",
+"cc": "UA",
+"channel": "ESRIUkraine",
+"title": "ПЗ ArcGIS в просторовому плануванні",
+"seconds": 616,
+"date": "2021-11-22",
+"chapters": []
+},
+{
+"id": "_70OK3st0lk",
+"cc": "UA",
+"channel": "ESRIUkraine",
+"title": "Доступ до сервісів Planet через ArcGIS Pro",
+"seconds": 419,
+"date": "2021-11-15",
+"chapters": []
+},
+{
+"id": "ey6b5ymM220",
+"cc": "UA",
+"channel": "ESRIUkraine",
+"title": "ГІС у школах — StoryMap",
+"seconds": 380,
+"date": "2020-12-09",
+"chapters": []
+},
+{
+"id": "wC-6P_8QjT0",
+"cc": "UA",
+"channel": "ESRIUkraine",
+"title": "Практичне застосування інструментів ArcGIS для сталого розвитку громад",
+"seconds": 6290,
+"date": "2022-02-18",
+"chapters": []
+},
+{
+"id": "ONGF9bVyRKE",
+"cc": "LT",
+"channel": "HnitBaltic-GIS",
+"title": "ArcGIS Pro patarimai UI išdėstymui 2026 11 05",
+"seconds": 2974,
+"date": "2026-11-06",
+"chapters": []
+},
+{
+"id": "mQBD-xCL5uY",
+"cc": "LT",
+"channel": "HnitBaltic-GIS",
+"title": "Demonstracija Kaip dirbtiniu intelektu paremti asistentai gali pagelbėti kuriant su ArcGIS",
+"seconds": 430,
+"date": "2026-05-21",
+"chapters": []
+},
+{
+"id": "AXSVI4RUoRU",
+"cc": "LT",
+"channel": "HnitBaltic-GIS",
+"title": "Demonstracija „ArcGIS for Microsoft“ įrankio galimybės",
+"seconds": 435,
+"date": "2026-05-13",
+"chapters": []
+},
+{
+"id": "u1PmrQ-K-Eg",
+"cc": "LT",
+"channel": "HnitBaltic-GIS",
+"title": "Demonstracija GeoAI",
+"seconds": 290,
+"date": "2026-05-13",
+"chapters": []
+},
+{
+"id": "oFKJAlaTVao",
+"cc": "LT",
+"channel": "HnitBaltic-GIS",
+"title": "Demonstracija Klaipėdos Žiemos uosto vystymas naudojant ArcGIS Urban ir CityEngine",
+"seconds": 393,
+"date": "2026-05-13",
+"chapters": []
+},
+{
+"id": "Uct-XtteX_w",
+"cc": "LT",
+"channel": "HnitBaltic-GIS",
+"title": "Demonstracija ArcGIS Web Editor",
+"seconds": 379,
+"date": "2026-05-13",
+"chapters": []
+},
+{
+"id": "fGWg-OJxQgc",
+"cc": "LT",
+"channel": "HnitBaltic-GIS",
+"title": "Demonstracija „ArcGIS Pro“ galimybės atliekant lietaus nuotakyno tinklo simuliaciją",
+"seconds": 212,
+"date": "2026-05-13",
+"chapters": []
+},
+{
+"id": "bjIQBgd5Cfs",
+"cc": "TR",
+"channel": "esri-turkiye",
+"title": "Esri Türkiye Tekno-CBS Oturumları- ArcGIS Pro: Introduction to Using CAD Data",
+"seconds": 2430,
+"date": "2021-09-07",
+"chapters": []
+},
+{
+"id": "QXP0H4MSTAI",
+"cc": "TR",
+"channel": "esri-turkiye",
+"title": "ArcGIS Pro’ya Özel Yazı Tipi Nasıl Eklenir?",
+"seconds": 96,
+"date": "2026-10-09",
+"chapters": []
+},
+{
+"id": "AwLv0ADg1uQ",
+"cc": "TR",
+"channel": "esri-turkiye",
+"title": "Nasıl Yapılır: ArcGIS Enterprise Validasyon Serisi - ArcGIS Server'ı Doğrulama Esri Türkiye",
+"seconds": 109,
+"date": "2026-05-04",
+"chapters": []
+},
+{
+"id": "my4pTbe7KeY",
+"cc": "TR",
+"channel": "esri-turkiye",
+"title": "Esri Türkiye Tekno-CBS Oturumları- ModelBuilder: Tips and Tricks",
+"seconds": 3073,
+"date": "2021-09-08",
+"chapters": []
+},
+{
+"id": "vk77sJdGyjY",
+"cc": "TR",
+"channel": "esri-turkiye",
+"title": "Esri Türkiye Tekno-CBS Oturumları- ArcGIS GeoEvent Server: Leveraging and Analyzing Real-Time Data",
+"seconds": 3140,
+"date": "2021-09-17",
+"chapters": []
+},
+{
+"id": "q1QEYT2DmgQ",
+"cc": "TR",
+"channel": "esriturkiyeegitim152",
+"title": "ArcGIS Pro ve Web Scene",
+"seconds": 241,
+"date": "2015-02-20",
+"chapters": []
+},
+{
+"id": "VvwfxVEaHuE",
+"cc": "TR",
+"channel": "esriturkiyeegitim152",
+"title": "Lidar ile Sayısal Arazi Modeli ve Ortofoto Üretimi",
+"seconds": 381,
+"date": "2014-12-29",
+"chapters": []
+},
+{
+"id": "uArB3YOAUCE",
+"cc": "IL",
+"channel": "systematicsgisesri6861",
+"title": "ArcGIS Enterprise: איך מקימים מערכת GIS ארגונית מאובטחת וגמישה וובינר בעברית",
+"seconds": 2623,
+"date": "2026-07-13",
+"chapters": []
+},
+{
+"id": "1EF4M0aXPbc",
+"cc": "IL",
+"channel": "systematicsgisesri6861",
+"title": "GIS WEBINAR: ArcGIS Experience Builder",
+"seconds": 3153,
+"date": "2020-10-29",
+"chapters": []
+},
+{
+"id": "lTt2joKTD-g",
+"cc": "IL",
+"channel": "systematicsgisesri6861",
+"title": "Experience Builder היכרות עם הממשק",
+"seconds": 415,
+"date": "2022-09-28",
+"chapters": []
+},
+{
+"id": "twShvAvVgZc",
+"cc": "IL",
+"channel": "systematicsgisesri6861",
+"title": "ArcGIS Field Maps: Tips n Tricks",
+"seconds": 152,
+"date": "2022-09-14",
+"chapters": []
+},
+{
+"id": "zjQhPOi35mM",
+"cc": "IL",
+"channel": "systematicsgisesri6861",
+"title": "Big Data ו-GIS: ניתוח מידע מתקדם עם GeoAnalytics Engine ArcGIS",
+"seconds": 3622,
+"date": "2026-08-10",
+"chapters": []
+},
+{
+"id": "HbFwetUt7f4",
+"cc": "KZ",
+"channel": "esricis",
+"title": "Создание истории в ArcGIS StoryMaps",
+"seconds": 1092,
+"date": "2026-03-26",
+"chapters": []
+},
+{
+"id": "RLy55IPPTkc",
+"cc": "KZ",
+"channel": "esricis",
+"title": "ArcGIS Pro 3.2: Что нового в Deep Learning",
+"seconds": 965,
+"date": "2024-02-19",
+"chapters": [
+[
+"00:00",
+"Обзор"
+],
+[
+"00:12",
+"Динамическая коллекция изображений для разметки обучающей вы"
+],
+[
+"03:34",
+"Мастер обучения нейросети"
+],
+[
+"13:30",
+"Просмотр результата обучения модели в интерфейсе ArcGIS Pro"
+],
+[
+"14:41",
+"Другие улучшения"
+]
+]
+},
+{
+"id": "CxHCMiUMUFU",
+"cc": "KZ",
+"channel": "esricis",
+"title": "Выделение геологических объектов посредством Deep Learning в ArcGIS Pro. Kepler Group",
+"seconds": 563,
+"date": "2026-11-17",
+"chapters": []
+},
+{
+"id": "xsjYPuv-viQ",
+"cc": "KZ",
+"channel": "esricis",
+"title": "Применение GeoAI в производственных задачах. Командная работа в ArcGIS Deep Learning Studio",
+"seconds": 358,
+"date": "2026-08-28",
+"chapters": []
+},
+{
+"id": "KGzHAADova0",
+"cc": "KZ",
+"channel": "esricis",
+"title": "Расчет объемов отвалов с помощью ArcGIS Pro. А. Максимов, Esri CIS",
+"seconds": 1710,
+"date": "2019-11-10",
+"chapters": []
+},
+{
+"id": "oRMWoWHlTpY",
+"cc": "KZ",
+"channel": "esricis",
+"title": "Deep learning в ArcGIS Pro: установка и первые шаги.",
+"seconds": 4538,
+"date": "2021-03-04",
+"chapters": []
+},
+{
+"id": "uTFKqWskZAM",
+"cc": "KZ",
+"channel": "esricis",
+"title": "Технологии Esri для создания образовательных геопорталов. Константин Нагорнюк, Data+Int.",
+"seconds": 653,
+"date": "2026-04-14",
+"chapters": []
+},
+{
+"id": "6Pv25Zb1FXc",
+"cc": "IN",
+"channel": "esriindia",
+"title": "Esri India Imagery Webinars 2026 Microwave Pulses to Insights - Redeeming Pulses into Information",
+"seconds": 3409,
+"date": "2026-08-09",
+"chapters": []
+},
+{
+"id": "4HOSf1Upu28",
+"cc": "IN",
+"channel": "esriindia",
+"title": "Esri India Imagery Webinars 2026 Pixels, Pulses, Frames: Image Analysis to Enterprise Intelligence",
+"seconds": 4348,
+"date": "2026-08-09",
+"chapters": []
+},
+{
+"id": "mkLrva7DUNU",
+"cc": "IN",
+"channel": "esriindia",
+"title": "Esri India Imagery Webinars 2026 ArcGIS Reality - Creating a foundation for Digital Twins",
+"seconds": 3330,
+"date": "2026-08-09",
+"chapters": []
+},
+{
+"id": "JytknyJeDHc",
+"cc": "IN",
+"channel": "esriindia",
+"title": "Esri India Imagery Webinars 2026 Session 1: Transforming Imagery Analysis with GeoAI in ArcGIS",
+"seconds": 4411,
+"date": "2026-08-07",
+"chapters": []
+},
+{
+"id": "ynMwFTH5JeA",
+"cc": "IN",
+"channel": "esriindia",
+"title": "Esri India Data Products ArcGIS Living Atlas, Business Analyst & More Esri India UC 2025",
+"seconds": 743,
+"date": "2026-03-20",
+"chapters": []
+},
+{
+"id": "h7N3HIo4UEc",
+"cc": "IN",
+"channel": "esriindia",
+"title": "Analyze Multidimensional Data in ArcGIS Pro and ENVI",
+"seconds": 2839,
+"date": "2020-10-12",
+"chapters": [
+[
+"0:00",
+"Introduction to multi-dim data"
+],
+[
+"12:56",
+"Analysis and demonstration"
+],
+[
+"25:57",
+"3D visualization with voxels"
+],
+[
+"28:51",
+"Integration with NV"
+],
+[
+"31:22",
+"Data creation and workflows"
+],
+[
+"36:50",
+"Sharing and collaboration"
+],
+[
+"45:20",
+"Resources and conclusion"
+]
+]
+},
+{
+"id": "6zLzq-7eLME",
+"cc": "IN",
+"channel": "esriindia",
+"title": "ArcGIS Platform Webinar Series - 03: Introduction to Data Hosting and Mapping APIs Esri India",
+"seconds": 3360,
+"date": "2022-07-26",
+"chapters": []
+},
+{
+"id": "u8q9_o_yiog",
+"cc": "KR",
+"channel": "esrikorea8834",
+"title": "ArcGIS with Deep Learning: Image Detection",
+"seconds": 141,
+"date": "2020-07-09",
+"chapters": []
+},
+{
+"id": "s0buFAEKxiQ",
+"cc": "KR",
+"channel": "esrikorea8834",
+"title": "Drone2Map for Inspection: 드론을 활용한 시설 안전 점검",
+"seconds": 226,
+"date": "2020-07-08",
+"chapters": []
+},
+{
+"id": "vRk30afWMns",
+"cc": "KR",
+"channel": "esrikorea8834",
+"title": "[ArcGIS Pro] Viewshed Analysis",
+"seconds": 141,
+"date": "2018-07-05",
+"chapters": []
+},
+{
+"id": "ub_W1i9JgoQ",
+"cc": "KR",
+"channel": "esrikorea8834",
+"title": "[ArcGIS Pro] Create Buffer",
+"seconds": 118,
+"date": "2018-04-03",
+"chapters": []
+},
+{
+"id": "rXmCFR59KXY",
+"cc": "KR",
+"channel": "esrikorea8834",
+"title": "코로나19 시리즈: 코딩 없이 허브 사이트 구축하기",
+"seconds": 1282,
+"date": "2020-04-21",
+"chapters": []
+},
+{
+"id": "ItkxDZUWEH4",
+"cc": "KR",
+"channel": "esrikorea8834",
+"title": "코로나19 시리즈: 코딩 없이 인터랙티브 상황판/대시보드 만들기",
+"seconds": 2191,
+"date": "2020-04-10",
+"chapters": []
+},
+{
+"id": "pjmM2B2hkWo",
+"cc": "JP",
+"channel": "esrijapan",
+"title": "AI × MCP for ArcGIS Enterprise で実現する災害レポート,アプリ作成",
+"seconds": 98,
+"date": "2026-11-30",
+"chapters": []
+},
+{
+"id": "2Hy5KHQObIY",
+"cc": "JP",
+"channel": "esrijapan",
+"title": "ArcGIS Pro 操作説明ムービー 【レイアウト】",
+"seconds": 214,
+"date": "2015-06-29",
+"chapters": []
+},
+{
+"id": "i5AeaDTPeS8",
+"cc": "JP",
+"channel": "esrijapan",
+"title": "ArcGIS Pro 操作説明ムービー 【ジオプロセシング ツール】",
+"seconds": 351,
+"date": "2015-06-29",
+"chapters": []
+},
+{
+"id": "wTeypaDh8rg",
+"cc": "JP",
+"channel": "esrijapan",
+"title": "ArcGIS Pro 操作説明ムービー 【タスク ファイルの作成】",
+"seconds": 329,
+"date": "2015-06-29",
+"chapters": []
+},
+{
+"id": "F8e6TZdgLLo",
+"cc": "JP",
+"channel": "esrijapan",
+"title": "ArcGIS Pro 操作説明ムービー 【ArcGIS Pro の起動とデータの追加】",
+"seconds": 130,
+"date": "2015-05-20",
+"chapters": []
+},
+{
+"id": "_LjzBJ9GkQw",
+"cc": "JP",
+"channel": "esrijapan",
+"title": "ArcGIS Pro 操作説明ムービー 【シンボルの設定】",
+"seconds": 185,
+"date": "2015-05-20",
+"chapters": []
+},
+{
+"id": "A4UzI7ThoqY",
+"cc": "HK",
+"channel": "esrichinahk",
+"title": "ArcGIS Storymaps Application Competition 2023-24 Telling Stories Using Census Data Briefing Session",
+"seconds": 5052,
+"date": "2024-03-06",
+"chapters": [
+[
+"0:00",
+"Agenda of Briefing Session"
+],
+[
+"2:55",
+"Introduction of GIS Academy"
+],
+[
+"5:49",
+"Introduction of the Competition"
+],
+[
+"11:24",
+"Competition Timeline"
+],
+[
+"14:28",
+"ArcGIS StoryMap Example sharing"
+],
+[
+"19:47",
+"Judging criteria & submission"
+],
+[
+"21:25",
+"Prize and Benefits"
+],
+[
+"25:15",
+"Sharing by Mr Alex YIU, Statistician, Census and Statistics"
+],
+[
+"1:09:06",
+"Sharing by Mr Jacky Man, Marketing Executive, Geospatial Lab"
+],
+[
+"1:16:40",
+"Q & A"
+]
+]
+},
+{
+"id": "ZEuKe2nJSV4",
+"cc": "HK",
+"channel": "esrichinahk",
+"title": "Esri China (Hong Kong) - GeoAI & Deep Learning Webinar",
+"seconds": 4374,
+"date": "2020-06-02",
+"chapters": [
+[
+"0:00",
+"Intro"
+],
+[
+"0:50",
+"What is AI?"
+],
+[
+"2:05",
+"Application to smart city: Damage Detection"
+],
+[
+"2:20",
+"Parking Lot Vehicle Detection"
+],
+[
+"2:43",
+"Different between AI, ML and DL"
+],
+[
+"3:32",
+"Deep Learning vs traditional Machine Learning"
+],
+[
+"4:44",
+"Image recognition performance"
+],
+[
+"6:27",
+"Notebook Server"
+],
+[
+"7:35",
+"Deep Learning in ArcGIS: Workflow"
+],
+[
+"10:03",
+"Export Training Data for Deep Learning"
+],
+[
+"11:47",
+"Example: Tile Size and Stride"
+],
+[
+"13:45",
+"Use Deep Learning to Assess Palm Tree Health"
+],
+[
+"22:50",
+"Hyperparameters related to Training Algorithm"
+],
+[
+"25:27",
+"Training set, Validation set, Test set"
+],
+[
+"30:47",
+"ArcGIS API for Python"
+],
+[
+"32:05",
+"Data Science with ArcGIS - Visualization"
+]
+]
+},
+{
+"id": "Ciu0aTBgJ6Y",
+"cc": "HK",
+"channel": "esrichinahk",
+"title": "Esri China (Hong Kong) - What’s New – ArcGIS Online and My Esri Portal Workshop (Part 1)",
+"seconds": 2805,
+"date": "2020-01-29",
+"chapters": []
+},
+{
+"id": "rI4-q8H2f7E",
+"cc": "HK",
+"channel": "esrichinahk",
+"title": "ArcGIS Pro Starter Pack 1 Visualizing & Editing",
+"seconds": 404,
+"date": "2024-03-12",
+"chapters": []
+},
+{
+"id": "0S0ev3dhaVI",
+"cc": "HK",
+"channel": "esrichinahk",
+"title": "Introduction to ArcGIS Pro Part 2 Interface",
+"seconds": 165,
+"date": "2024-03-12",
+"chapters": []
+},
+{
+"id": "NORP04j_lXU",
+"cc": "HK",
+"channel": "esrichinahk",
+"title": "Geospatial Analysis of Satellite Imagery with Live Demo (webinar)",
+"seconds": 4069,
+"date": "2022-05-13",
+"chapters": [
+[
+"1:29",
+"Agenda"
+],
+[
+"9:36",
+"Planet Monitoring"
+],
+[
+"11:01",
+"Samples of Planet Scope Imagery"
+],
+[
+"13:39",
+"Planet Scope Spectral Response"
+],
+[
+"15:37",
+"Skyset Monitoring"
+],
+[
+"19:46",
+"Planet Delivery"
+],
+[
+"21:15",
+"Planet Explorer"
+],
+[
+"21:44",
+"Planet Integration"
+],
+[
+"22:54",
+"How It Works"
+],
+[
+"23:35",
+"Gis Integration"
+],
+[
+"28:09",
+"Imagery and Remote Sensing"
+],
+[
+"32:04",
+"Map Production"
+],
+[
+"39:46",
+"Roster Functions"
+],
+[
+"43:09",
+"Difference Process"
+],
+[
+"46:34",
+"Final Result"
+],
+[
+"46:49",
+"Workflow"
+]
+]
+},
+{
+"id": "r6muJhcilBM",
+"cc": "TH",
+"channel": "esri_Thailand",
+"title": "ArcGIS Image Server เครื่องมือเพิ่มความสามารถในการทำงานกับภาพถ่าย",
+"seconds": 200,
+"date": "2020-10-02",
+"chapters": []
+},
+{
+"id": "n0FusDu2cDk",
+"cc": "TW",
+"channel": "IDT-EsriTW",
+"title": "【What's New】ArcGIS Enterprise - Experience Builder",
+"seconds": 810,
+"date": "2021-11-24",
+"chapters": []
+},
+{
+"id": "YsCUHGYEYpQ",
+"cc": "TW",
+"channel": "IDT-EsriTW",
+"title": "ArcGIS For Maritime: Charting 和 10.3.1 新功能介紹",
+"seconds": 2908,
+"date": "2015-10-12",
+"chapters": [
+[
+"4:23",
+"Product Library"
+],
+[
+"8:53",
+"New Product Creation"
+],
+[
+"9:19",
+"Export Process"
+],
+[
+"12:59",
+"Summary Page"
+],
+[
+"13:44",
+"Export Wizard"
+],
+[
+"13:59",
+"Expert Wizard"
+],
+[
+"19:22",
+"Check Out Nautical Replica Tool"
+],
+[
+"20:07",
+"Update the Product"
+],
+[
+"20:38",
+"Checkout Nautical Replica Tool"
+],
+[
+"21:21",
+"Checkout Nautical Replica"
+],
+[
+"22:52",
+"Edit My Check Out Replica Database"
+],
+[
+"25:56",
+"Absolute Xy"
+],
+[
+"27:21",
+"Synchronize Changes Wizard"
+],
+[
+"30:58",
+"Update File"
+],
+[
+"34:33",
+"Create Paper Nautical Charts"
+],
+[
+"35:50",
+"Chart Automation Tool"
+]
+]
+},
+{
+"id": "T1tRNb7L9g4",
+"cc": "TW",
+"channel": "IDT-EsriTW",
+"title": "ArcGIS Pro 3.8 新功能總整理｜6 個功能一次看完",
+"seconds": 383,
+"date": "2026-12-11",
+"chapters": [
+[
+"0:00",
+"本片總覽"
+],
+[
+"0:10",
+"Arcade 編輯器：用自然語言產生運算式"
+],
+[
+"1:19",
+"動態空間查詢"
+],
+[
+"2:19",
+"煙流模擬（污染物擴散）Plume Simulation"
+],
+[
+"3:26",
+"全域工具列 Global Toolbars"
+],
+[
+"4:31",
+"記憶體資料集：隨專案儲存"
+],
+[
+"5:16",
+"無障礙配置匯出 PDF"
+]
+]
+},
+{
+"id": "X0xuwLouIpY",
+"cc": "TW",
+"channel": "IDT-EsriTW",
+"title": "DeskQ-12-2.Introduction to ArcGIS Pro",
+"seconds": 520,
+"date": "2016-06-12",
+"chapters": []
+},
+{
+"id": "Nbzrjs1xyBs",
+"cc": "TW",
+"channel": "IDT-EsriTW",
+"title": "【ArcGIS Online 建立地圖與應用程式】06.Add features from a file - 從檔案加入圖徵",
+"seconds": 99,
+"date": "2014-12-24",
+"chapters": []
+},
+{
+"id": "Ywc_7F1a2dE",
+"cc": "TW",
+"channel": "IDT-EsriTW",
+"title": "【ArcGIS Online 建立地圖與應用程式】01.Create a map - 建立地圖",
+"seconds": 156,
+"date": "2014-12-24",
+"chapters": []
+},
+{
+"id": "70v_j9vMmDY",
+"cc": "TW",
+"channel": "IDT-EsriTW",
+"title": "【ArcGIS Online 建立地圖與應用程式】04.Configure pop ups - 設定彈出視窗",
+"seconds": 121,
+"date": "2014-12-24",
+"chapters": [
+[
+"0:00",
+"Intro"
+],
+[
+"0:35",
+"Pop ups"
+],
+[
+"0:57",
+"Configure pop up"
+],
+[
+"1:23",
+"Add images"
+]
+]
+},
+{
+"id": "wGyCZglUA4I",
+"cc": "TH",
+"channel": "esrithsupport",
+"title": "Create Geodatabase & Feature Class",
+"seconds": 237,
+"date": "2013-05-28",
+"chapters": []
+},
+{
+"id": "N5NeFVoxFDA",
+"cc": "TH",
+"channel": "esrithsupport",
+"title": "Add graph & Image @ArcGIS Online",
+"seconds": 211,
+"date": "2013-01-17",
+"chapters": []
+},
+{
+"id": "qRp6JakvmnM",
+"cc": "TH",
+"channel": "esrithsupport",
+"title": "Create Layer From Selection",
+"seconds": 323,
+"date": "2012-09-16",
+"chapters": []
+},
+{
+"id": "BcPCvdAlw-M",
+"cc": "TH",
+"channel": "esrithsupport",
+"title": "การสร้างข้อมูลเส้นแบบ Centerline",
+"seconds": 103,
+"date": "2012-11-12",
+"chapters": []
+},
+{
+"id": "o_aWvOh42QU",
+"cc": "TH",
+"channel": "esrithsupport",
+"title": "Table Appearance",
+"seconds": 257,
+"date": "2013-05-28",
+"chapters": []
+},
+{
+"id": "fjWKPAIXv2c",
+"cc": "TH",
+"channel": "esrithsupport",
+"title": "วิธีการกำหนด Domain ให้ข้อมูล",
+"seconds": 285,
+"date": "2012-10-22",
+"chapters": []
+},
+{
+"id": "2Ph_2jruAw0",
+"cc": "ID",
+"channel": "esriindonesiaeducationcomm172",
+"title": "Tutorial Koneksi PostgreSQL dari ArcGIS Pro",
+"seconds": 977,
+"date": "2020-06-29",
+"chapters": []
+},
+{
+"id": "LCr0zHmUOuU",
+"cc": "ID",
+"channel": "esriindonesiaeducationcomm172",
+"title": "Digitasi objek menggunakan metode Deep Learning dengan software ArcGIS Pro",
+"seconds": 3705,
+"date": "2020-06-13",
+"chapters": []
+},
+{
+"id": "w6D7X7Y0KE8",
+"cc": "ID",
+"channel": "esriindonesiaeducationcomm172",
+"title": "Membuat geoprosesing tools untuk analisis pusat distribusi hub",
+"seconds": 4216,
+"date": "2020-05-15",
+"chapters": []
+},
+{
+"id": "zABMx5HugWs",
+"cc": "ID",
+"channel": "esriindonesiaeducationcomm172",
+"title": "Tutorial: Visualisasi 3D Sistem Air Bersih Menggunakan ArcGIS Pro",
+"seconds": 1808,
+"date": "2019-03-04",
+"chapters": []
+},
+{
+"id": "FXlvzfrqxQU",
+"cc": "ID",
+"channel": "esriindonesiaeducationcomm172",
+"title": "Security Camera Visibility Analysis in ArcGIS Pro",
+"seconds": 171,
+"date": "2018-01-30",
+"chapters": []
+},
+{
+"id": "147-4Iti03w",
+"cc": "ID",
+"channel": "esriindonesiaeducationcomm172",
+"title": "How to build your own mobile mapping apps in 5 mins",
+"seconds": 3369,
+"date": "2017-06-12",
+"chapters": []
+},
+{
+"id": "-ze9jDWSeBY",
+"cc": "ID",
+"channel": "EsriIndonesia",
+"title": "Personalisasi aplikasi lewat kustomisasi widget di ArcGIS Experience Builder",
+"seconds": 2649,
+"date": "2025-10-20",
+"chapters": []
+},
+{
+"id": "C0DownWXwiU",
+"cc": "ID",
+"channel": "EsriIndonesia",
+"title": "Big data analysis in ArcGIS",
+"seconds": 2880,
+"date": "2025-09-25",
+"chapters": []
+},
+{
+"id": "39fIL0MwKss",
+"cc": "ID",
+"channel": "EsriIndonesia",
+"title": "Workshop Digital Twin dan GeoAI: bring the smart world to life",
+"seconds": 6123,
+"date": "2025-12-14",
+"chapters": []
+},
+{
+"id": "rupCaWUzd44",
+"cc": "ID",
+"channel": "EsriIndonesia",
+"title": "Workshop AI dan GIS: Membentuk alur kerja geospasial yang cerdas",
+"seconds": 4666,
+"date": "2025-12-14",
+"chapters": []
+},
+{
+"id": "uJk44a-YkR4",
+"cc": "SG",
+"channel": "Esri-Singapore",
+"title": "Introduction to ArcGIS Knowledge",
+"seconds": 1949,
+"date": "2026-01-28",
+"chapters": []
+},
+{
+"id": "645iR0157uc",
+"cc": "SG",
+"channel": "Esri-Singapore",
+"title": "Gain insights with GeoAI powered imagery analysis in ArcGIS",
+"seconds": 1527,
+"date": "2025-10-29",
+"chapters": []
+},
+{
+"id": "aTP5ZfUN5NA",
+"cc": "SG",
+"channel": "Esri-Singapore",
+"title": "ArcGIS Enterprise: How to authorise ArcGIS GIS Server using a license file (online)",
+"seconds": 92,
+"date": "2025-10-23",
+"chapters": []
+},
+{
+"id": "klGgBl0e-7w",
+"cc": "SG",
+"channel": "Esri-Singapore",
+"title": "ArcGIS Enterprise: How to authorise Portal for ArcGIS",
+"seconds": 73,
+"date": "2025-10-23",
+"chapters": []
+},
+{
+"id": "wgEVS0L_9Lk",
+"cc": "SG",
+"channel": "EsriSouthAsia",
+"title": "Building GeoAI workflows with ArcGIS Pro",
+"seconds": 2423,
+"date": "2021-06-17",
+"chapters": [
+[
+"0:00",
+"Introduction"
+],
+[
+"0:40",
+"What is Artificial Intelligence"
+],
+[
+"2:45",
+"Why GeoAI"
+],
+[
+"3:24",
+"How they achieved this"
+],
+[
+"8:19",
+"Traffic surveys"
+],
+[
+"9:55",
+"Other applications"
+],
+[
+"10:42",
+"What is GeoAI"
+],
+[
+"12:34",
+"Endtoend GeoAI lifecycle"
+],
+[
+"17:00",
+"Data preparation"
+],
+[
+"18:54",
+"Demonstration"
+],
+[
+"19:28",
+"Label objects"
+],
+[
+"25:24",
+"Preparing the sample data"
+],
+[
+"27:53",
+"Results"
+],
+[
+"29:54",
+"Key takeaways"
+],
+[
+"30:57",
+"Questions"
+],
+[
+"39:37",
+"Conclusion"
+]
+]
+},
+{
+"id": "YJdizsAPsaw",
+"cc": "SG",
+"channel": "EsriSouthAsia",
+"title": "Getting started with ArcGIS Enterprise",
+"seconds": 1060,
+"date": "2017-10-16",
+"chapters": [
+[
+"0:00",
+"Intro"
+],
+[
+"0:32",
+"What is ArcGIS Enterprise"
+],
+[
+"0:49",
+"Components of ArcGIS Enterprise"
+],
+[
+"1:55",
+"ArcGIS Enterprise Rules"
+],
+[
+"4:01",
+"Base Deployment"
+],
+[
+"5:50",
+"Alternative Approaches"
+],
+[
+"6:49",
+"Running in User License Model"
+],
+[
+"7:10",
+"Level 2 User"
+],
+[
+"7:27",
+"Level 1 User"
+],
+[
+"8:47",
+"At Least Datastore"
+],
+[
+"12:27",
+"Demo"
+],
+[
+"16:15",
+"Widgets"
+],
+[
+"16:40",
+"Conclusion"
+],
+[
+"17:20",
+"Documentation Resources"
+]
+]
+},
+{
+"id": "NwdIC5oW6-k",
+"cc": "SG",
+"channel": "EsriSouthAsia",
+"title": "ArcGIS Pro - Edit with feature templates",
+"seconds": 127,
+"date": "2016-03-08",
+"chapters": []
+},
+{
+"id": "oqQz_vHF93g",
+"cc": "MY",
+"channel": "EsriMalaysia",
+"title": "ArcGIS Pro: How to configure add on licenses for multiple products simultaneously",
+"seconds": 111,
+"date": "2025-10-21",
+"chapters": []
+},
+{
+"id": "Eeas-h16oKY",
+"cc": "MY",
+"channel": "EsriMalaysia",
+"title": "ArcGIS Pro: How to assign a ArcGIS Pro Named User License",
+"seconds": 90,
+"date": "2025-10-20",
+"chapters": []
+},
+{
+"id": "OKGKOVSFJqY",
+"cc": "MY",
+"channel": "EsriMalaysia",
+"title": "ArcGIS Online: How to add members without sending an invitation",
+"seconds": 79,
+"date": "2025-10-21",
+"chapters": []
+},
+{
+"id": "qwwi9XDcMjw",
+"cc": "MY",
+"channel": "EsriMalaysia",
+"title": "ArcGIS Online: How to add members and notify them by email",
+"seconds": 76,
+"date": "2025-10-21",
+"chapters": []
+},
+{
+"id": "Ba8w55P0Nm4",
+"cc": "VN",
+"channel": "esrivietnam",
+"title": "EsriVN ArcGIS Online web seminar series Session 2: Giới thiệu ArcGIS Apps và demo dựng web app",
+"seconds": 2792,
+"date": "2022-04-26",
+"chapters": []
+},
+{
+"id": "o8KYYVRTaok",
+"cc": "VN",
+"channel": "esrivietnam",
+"title": "EsriVN ArcGIS Pro Tutorial Hướng dẫn bắt đầu với ArcGIS Pro",
+"seconds": 157,
+"date": "2026-10-07",
+"chapters": []
+},
+{
+"id": "ivzebjIAA1k",
+"cc": "VN",
+"channel": "esrivietnam",
+"title": "EsriVN ArcGIS Business Analyst Quickguide",
+"seconds": 495,
+"date": "2025-06-25",
+"chapters": []
+},
+{
+"id": "mMJSx16JHsw",
+"cc": "VN",
+"channel": "esrivietnam",
+"title": "EsriVN Hướng dẫn thêm biểu đổ trong pop-ups với ArcGIS Online",
+"seconds": 441,
+"date": "2021-12-22",
+"chapters": []
+},
+{
+"id": "ESdA4ihlsY8",
+"cc": "VN",
+"channel": "esrivietnam",
+"title": "EsriVN Hướng dẫn hiển thị tệp đính kèm trong Pop - ups với Arcade Expressions",
+"seconds": 534,
+"date": "2021-12-17",
+"chapters": []
+},
+{
+"id": "B4pAP67UUJw",
+"cc": "VN",
+"channel": "esrivietnam",
+"title": "EsriVN Hướng dẫn tạo bản đồ với ArcGIS Online",
+"seconds": 545,
+"date": "2021-11-24",
+"chapters": []
+},
+{
+"id": "ZTm2QOmYgsk",
+"cc": "LK",
+"channel": "GISSolutions-sl",
+"title": "Modern GIS Workflows with ArcGIS Pro & ArcGIS Online Free Training Program - Day 01",
+"seconds": 8965,
+"date": "2026-03-27",
+"chapters": []
+},
+{
+"id": "UD94S_o90l8",
+"cc": "LK",
+"channel": "GISSolutions-sl",
+"title": "Raster and Network Analysis",
+"seconds": 8335,
+"date": "2023-09-07",
+"chapters": []
+},
+{
+"id": "7MGeccyJHQ4",
+"cc": "LK",
+"channel": "GISSolutions-sl",
+"title": "ArcGIS API for Python1",
+"seconds": 2967,
+"date": "2024-05-31",
+"chapters": []
+},
+{
+"id": "i1iuZBc-Hr8",
+"cc": "PH",
+"channel": "geodatasystems204",
+"title": "How to Request a Technical Support Case through My Esri",
+"seconds": 182,
+"date": "2018-08-09",
+"chapters": []
+},
+{
+"id": "_fIHyZe1sMA",
+"cc": "ZA",
+"channel": "esrisouthafrica2773",
+"title": "Processing LiDAR data using ArcGIS Pro",
+"seconds": 778,
+"date": "2023-03-27",
+"chapters": [
+[
+"0:00",
+"Introduction to lidar"
+],
+[
+"1:09",
+"Digital elevation models"
+],
+[
+"3:00",
+"Lidar data and classification"
+],
+[
+"4:31",
+"Digital twins overview"
+],
+[
+"5:02",
+"ArcGIS pro setup and data"
+],
+[
+"7:58",
+"Classifying lidar data"
+],
+[
+"9:43",
+"Generating DEM products"
+],
+[
+"11:58",
+"Key takeaways"
+]
+]
+},
+{
+"id": "RF99gDhZdHQ",
+"cc": "ZA",
+"channel": "esrisouthafrica2773",
+"title": "ArcGIS for Mining - The Spatially Integrated Mining Information System",
+"seconds": 1090,
+"date": "2017-02-07",
+"chapters": []
+},
+{
+"id": "ZRIR7UouKik",
+"cc": "ZA",
+"channel": "esrisouthafrica2773",
+"title": "Introduction to AI",
+"seconds": 1419,
+"date": "2021-07-28",
+"chapters": [
+[
+"0:00",
+"Introduction to concepts"
+],
+[
+"1:12",
+"Key terminology definitions"
+],
+[
+"4:20",
+"Understanding artificial intelligence"
+],
+[
+"6:48",
+"Machine learning basics"
+],
+[
+"9:37",
+"Supervised vs. unsupervised"
+],
+[
+"12:49",
+"Deep learning and neural networks"
+],
+[
+"17:14",
+"Building machine learning models"
+],
+[
+"19:46",
+"Use cases and conclusion"
+]
+]
+},
+{
+"id": "QQQ_GX0qn2w",
+"cc": "ZA",
+"channel": "esrisouthafrica2773",
+"title": "Where AI Meets Location Intelligence",
+"seconds": 1162,
+"date": "2026-12-08",
+"chapters": []
+},
+{
+"id": "ZvnOsddB7kM",
+"cc": "KE",
+"channel": "EsriEA",
+"title": "Building the Utility Network Geodatabase",
+"seconds": 643,
+"date": "2026-08-13",
+"chapters": []
+},
+{
+"id": "YXBat9MNh9E",
+"cc": "KE",
+"channel": "EsriEA",
+"title": "How to Obtain Land Surface Temperature (LST) from Landsat 9 using ArcGIS Pro",
+"seconds": 1032,
+"date": "2022-07-27",
+"chapters": [
+[
+"0:00",
+"Project introduction"
+],
+[
+"2:05",
+"Data acquisition and setup"
+],
+[
+"2:55",
+"Image clipping"
+],
+[
+"5:15",
+"Calculating spectral radiance"
+],
+[
+"8:17",
+"Brightness temperature"
+],
+[
+"10:04",
+"Calculating NDVI"
+],
+[
+"11:38",
+"Proportion of vegetation"
+],
+[
+"13:30",
+"Calculating emissivity"
+],
+[
+"14:40",
+"Land surface temperature"
+]
+]
+},
+{
+"id": "GzgLNFKiipc",
+"cc": "KE",
+"channel": "EsriEA",
+"title": "Getting Started with ArcGIS Pro Webinar",
+"seconds": 4024,
+"date": "2018-02-14",
+"chapters": [
+[
+"0:00",
+"Introduction to the webinar"
+],
+[
+"1:30",
+"What is ArcGIS Pro?"
+],
+[
+"4:33",
+"Exploring the interface"
+],
+[
+"20:26",
+"2D and 3D visualization"
+],
+[
+"36:37",
+"Editing workflows"
+],
+[
+"44:51",
+"Geoprocessing and analysis"
+],
+[
+"58:27",
+"Sharing and publishing"
+],
+[
+"1:04:57",
+"Licensing and Q&A"
+]
+]
+},
+{
+"id": "MfSgzIJwhoc",
+"cc": "KE",
+"channel": "EsriEA",
+"title": "Webinar- ArcGIS Pro: Analysis Overview",
+"seconds": 4914,
+"date": "2020-10-28",
+"chapters": [
+[
+"0:00",
+"esri Eastern Africa"
+],
+[
+"0:13",
+"Agenda"
+],
+[
+"1:09",
+"ArcGIS Desktop"
+],
+[
+"2:10",
+"What is Analysis and Geoprocessing?"
+],
+[
+"3:35",
+"Proximity/Overlay"
+],
+[
+"5:08",
+"Raster"
+],
+[
+"21:43",
+"Network"
+],
+[
+"38:10",
+"Statistical (Geostatistics)"
+],
+[
+"40:00",
+"Statistical (Spatial Statistics)"
+],
+[
+"53:44",
+"3D Analysis"
+],
+[
+"55:46",
+"GeoAnalytics Desktop"
+],
+[
+"57:31",
+"Imagery Analysis"
+],
+[
+"58:47",
+"Charts"
+]
+]
+},
+{
+"id": "V6QItSxIvfE",
+"cc": "KE",
+"channel": "EsriEA",
+"title": "Create LAS Dataset in ArcGIS Pro",
+"seconds": 218,
+"date": "2025-09-04",
+"chapters": []
+},
+{
+"id": "AAmRh4s5dVQ",
+"cc": "KE",
+"channel": "EsriEA",
+"title": "Work with High-Resolution Planet Imagery in ArcGIS Pro Quick Tutorial",
+"seconds": 220,
+"date": "2025-07-31",
+"chapters": []
+},
+{
+"id": "9WXNgXZSL0Q",
+"cc": "SN",
+"channel": "esrisenegal4851",
+"title": "Les nouveautés de Web AppBuilder for ArcGIS",
+"seconds": 2059,
+"date": "2017-11-22",
+"chapters": []
+},
+{
+"id": "mFT1WSWfCS0",
+"cc": "SN",
+"channel": "esrisenegal4851",
+"title": "Tutoriel Collector for ArcGIS Comment l'utiliser",
+"seconds": 773,
+"date": "2017-11-22",
+"chapters": []
+},
+{
+"id": "lw5dOvRwG2U",
+"cc": "SN",
+"channel": "esrisenegal4851",
+"title": "Tutoriel Collector for ArcGIS Tables reliées",
+"seconds": 313,
+"date": "2017-12-04",
+"chapters": []
+},
+{
+"id": "DN4CvR7pPug",
+"cc": "SN",
+"channel": "esrisenegal4851",
+"title": "Tutoriel Collector for ArcGIS Mode hors connexion",
+"seconds": 425,
+"date": "2017-12-04",
+"chapters": []
+},
+{
+"id": "G2nDZN-kEZc",
+"cc": "SN",
+"channel": "esrisenegal4851",
+"title": "Web Séminaire ArcGIS, une plateforme complète pour travailler en 3D Decembre 2017",
+"seconds": 3891,
+"date": "2017-12-06",
+"chapters": []
+},
+{
+"id": "KHRlzs9iGUI",
+"cc": "SN",
+"channel": "esrisenegal4851",
+"title": "Personnalisation de Style et de symbole sur ArcGIS",
+"seconds": 277,
+"date": "2018-09-17",
+"chapters": []
+},
+{
+"id": "3PiEQeYvjBo",
+"cc": "GH",
+"channel": "Sambusgeospatial",
+"title": "How to Create a Study Area Map in ArcGIS Pro",
+"seconds": 2022,
+"date": "2026-10-21",
+"chapters": [
+[
+"0:00",
+"Project setup and data"
+],
+[
+"1:44",
+"Data import and processing"
+],
+[
+"4:02",
+"Selecting study areas"
+],
+[
+"7:20",
+"Extracting local council areas"
+],
+[
+"9:42",
+"Map preparation"
+],
+[
+"11:45",
+"Layout design"
+],
+[
+"14:00",
+"Symbology and styling"
+],
+[
+"16:24",
+"Map refinement"
+],
+[
+"19:01",
+"Adding map elements"
+],
+[
+"23:20",
+"Legends and titles"
+],
+[
+"25:09",
+"Formatting text and frames"
+],
+[
+"27:48",
+"Establishing map connections"
+],
+[
+"29:37",
+"Exporting the final map"
+]
+]
+},
+{
+"id": "ZV_hDDcy-m8",
+"cc": "GH",
+"channel": "Sambusgeospatial",
+"title": "Build Interactive GIS Dashboards with ArcGIS Step-by-Step Tutorial",
+"seconds": 2022,
+"date": "2026-07-13",
+"chapters": [
+[
+"0:00",
+"Getting started"
+],
+[
+"1:58",
+"Creating the dashboard"
+],
+[
+"3:01",
+"Adding the map"
+],
+[
+"6:06",
+"Configuring crime charts"
+],
+[
+"9:26",
+"Adding trend analysis"
+],
+[
+"11:25",
+"Visualizing response data"
+],
+[
+"14:21",
+"Configuring key indicators"
+],
+[
+"19:20",
+"Header and layout design"
+],
+[
+"21:43",
+"Adding dashboard filters"
+],
+[
+"25:43",
+"Sidebar filters and interactivity"
+],
+[
+"30:33",
+"Finalizing the dashboard"
+]
+]
+},
+{
+"id": "XinGFsUPLxg",
+"cc": "GH",
+"channel": "Sambusgeospatial",
+"title": "Labelling Annotations in ArcGIS Pro – Step by Step Tutorial",
+"seconds": 1693,
+"date": "2025-10-03",
+"chapters": [
+[
+"0:00",
+"Understanding GIS labeling"
+],
+[
+"2:44",
+"Benefits of labeling"
+],
+[
+"5:10",
+"Introduction to annotation"
+],
+[
+"7:46",
+"Benefits of annotation"
+],
+[
+"9:45",
+"Converting labels to annotation"
+],
+[
+"14:48",
+"Modifying annotation text"
+],
+[
+"22:47",
+"Modifying annotation placement"
+]
+]
+},
+{
+"id": "bGihrqJOboc",
+"cc": "GH",
+"channel": "Sambusgeospatial",
+"title": "Beginner's guide to NDVI & NDRE Analysis in ArcGIS Pro",
+"seconds": 1000,
+"date": "2026-05-23",
+"chapters": []
+},
+{
+"id": "X_aOlooQU4c",
+"cc": "GH",
+"channel": "Sambusgeospatial",
+"title": "Editing Features & Attributes in ArcGIS Pro",
+"seconds": 1375,
+"date": "2023-12-15",
+"chapters": []
+},
+{
+"id": "LW-y3aiMTog",
+"cc": "GH",
+"channel": "Sambusgeospatial",
+"title": "Introduction to ArcGIS Survey 123 Connect",
+"seconds": 4126,
+"date": "2026-07-23",
+"chapters": []
+},
+{
+"id": "hxs4Z7xK8Ik",
+"cc": "GH",
+"channel": "Sambusgeospatial",
+"title": "Geo Referencing using ArcGIS Pro",
+"seconds": 1006,
+"date": "2024-08-16",
+"chapters": []
+},
+{
+"id": "75fsHUs3O2g",
+"cc": "AO",
+"channel": "SINFICESRI",
+"title": "Como Enviar dados do ArcPAD para o ArcGIS",
+"seconds": 129,
+"date": "2013-05-22",
+"chapters": []
+},
+{
+"id": "Qoe-ALDsAgA",
+"cc": "AO",
+"channel": "SINFICESRI",
+"title": "ArcGIS 10 - 3D Analyst - Simulaçao Cheias em Angola",
+"seconds": 64,
+"date": "2011-09-16",
+"chapters": []
+},
+{
+"id": "VNLSVjF-JT4",
+"cc": "AO",
+"channel": "SINFICESRI",
+"title": "Adicionar Fotografias no ArcGIS - GeoTagged Photos to Points",
+"seconds": 256,
+"date": "2015-07-21",
+"chapters": []
+},
+{
+"id": "Q7H9hEB6yvg",
+"cc": "AO",
+"channel": "SINFICESRI",
+"title": "Update Classificação Supervisionada no ArcGIS 10.1 - VANT - UAV - Angola - Sinfic 2012",
+"seconds": 222,
+"date": "2012-08-20",
+"chapters": []
+},
+{
+"id": "efA9cto_f7w",
+"cc": "AO",
+"channel": "SINFICESRI",
+"title": "Descobrir Angola com ArcGIS Online",
+"seconds": 485,
+"date": "2011-09-25",
+"chapters": []
+},
+{
+"id": "VSz6x5H20hI",
+"cc": "SA",
+"channel": "EsriSaudiArabiaTraining",
+"title": "Create a Project Template in ArcGIS Pro",
+"seconds": 149,
+"date": "2020-02-19",
+"chapters": []
+},
+{
+"id": "_4njTwjlrQs",
+"cc": "SA",
+"channel": "EsriSaudiArabiaTraining",
+"title": "Introduction to ArcGIS Pro",
+"seconds": 437,
+"date": "2020-01-29",
+"chapters": []
+},
+{
+"id": "sxdtwLXw42Q",
+"cc": "SA",
+"channel": "EsriSaudiArabiaTraining",
+"title": "The New ArcGIS Map Viewer - متصفح \"آرك جي اي اس\" الجغرافي الجديد",
+"seconds": 660,
+"date": "2020-10-01",
+"chapters": []
+},
+{
+"id": "ysxBD0xDBw0",
+"cc": "SA",
+"channel": "EsriSaudiArabiaTraining",
+"title": "ArcGIS Indoors",
+"seconds": 403,
+"date": "2021-01-07",
+"chapters": []
+},
+{
+"id": "tzy-Iw_3b7M",
+"cc": "SA",
+"channel": "EsriSaudiArabiaTraining",
+"title": "Importing 3D Models from Sketch up to ArcGIS Urban",
+"seconds": 356,
+"date": "2020-10-14",
+"chapters": []
+},
+{
+"id": "kPQmT2pGhEI",
+"cc": "SA",
+"channel": "EsriSaudiArabiaTraining",
+"title": "Esri MENA UC 2026 - Workshops Stream: Room 5",
+"seconds": 14128,
+"date": "2026-01-29",
+"chapters": [
+[
+"00:00",
+"ArcGIS: Spatial Analysis in Your Web GIS"
+],
+[
+"58:06",
+"ArcGIS Enterprise Deployment and Licensing Option"
+],
+[
+"2:09:00",
+"Real-Time GIS: An Overview"
+],
+[
+"3:02:05",
+"ArcGIS Web Editor: An Overview"
+]
+]
+},
+{
+"id": "iINb7sTfx24",
+"cc": "SA",
+"channel": "EsriSaudiArabiaTraining",
+"title": "ArcGIS Technology Update",
+"seconds": 14427,
+"date": "2021-05-31",
+"chapters": [
+[
+"0:53",
+"Agenda"
+],
+[
+"6:49",
+"What Is Gis"
+],
+[
+"7:02",
+"What's Gis"
+],
+[
+"10:27",
+"How arcgis Works with Data"
+],
+[
+"11:24",
+"Big Data"
+],
+[
+"12:45",
+"Field Apps"
+],
+[
+"13:49",
+"Common Pattern of Use of the Gis"
+],
+[
+"14:35",
+"Field Mobility"
+],
+[
+"17:37",
+"Concept of the Arcgis Online"
+],
+[
+"19:34",
+"New in Arcgis Online"
+],
+[
+"19:56",
+"New Search Ability"
+],
+[
+"20:40",
+"Information Planner"
+],
+[
+"21:49",
+"Authoring a Map Using the Classic Map Viewer"
+],
+[
+"22:37",
+"User Experience"
+],
+[
+"24:13",
+"Wind Power"
+],
+[
+"25:54",
+"Visualizing Population Projection"
+]
+]
+},
+{
+"id": "OtE8AT9ihWw",
+"cc": "AE",
+"channel": "gistecommunity",
+"title": "Using Machine Learning and Deep Learning with ArcGIS Imagery gistec Webinar Series",
+"seconds": 2814,
+"date": "2020-06-30",
+"chapters": [
+[
+"0:00",
+"Introduction to the webinar"
+],
+[
+"4:37",
+"Evolution of image analysis"
+],
+[
+"9:46",
+"ArcGIS imagery capabilities"
+],
+[
+"13:58",
+"Data management and workflows"
+],
+[
+"18:54",
+"Machine and deep learning"
+],
+[
+"26:07",
+"Deep learning demo: palm trees"
+],
+[
+"36:59",
+"Analysis and Q&A session"
+],
+[
+"45:55",
+"Conclusion and closing"
+]
+]
+},
+{
+"id": "cQsgS9xAE4c",
+"cc": "AE",
+"channel": "gistecommunity",
+"title": "Tips & Tricks in Designing Your Operations Dashboard gistec Webinar Series",
+"seconds": 3797,
+"date": "2020-05-16",
+"chapters": [
+[
+"0:00",
+"Intro"
+],
+[
+"1:38",
+"Operations Dashboard for ArcGIS"
+],
+[
+"2:57",
+"ArcGIS Dashboards"
+],
+[
+"8:32",
+"Dashboards - Patterns of Use Examples"
+],
+[
+"12:26",
+"Configuring Dashboards Challenges"
+],
+[
+"17:34",
+"Start with Web Map"
+],
+[
+"23:04",
+"Flexibility-Usability Tradeoff Example"
+],
+[
+"29:48",
+"Dashboard Layout – Example"
+],
+[
+"33:02",
+"Dashboard Layout - Some Good Examples"
+],
+[
+"35:33",
+"Design Approach . Consider the end user's perspective"
+],
+[
+"36:06",
+"Dashboard Layout - Contain in a Story Map"
+],
+[
+"36:40",
+"Dashboard Layout - Stack Embedded Content Elements"
+],
+[
+"37:15",
+"Dashboard Elements"
+],
+[
+"38:06",
+"Tips for Visual Elements"
+],
+[
+"38:47",
+"Charts"
+],
+[
+"39:03",
+"Pie Chart element"
+]
+]
+},
+{
+"id": "opWCWJ43JzM",
+"cc": "AE",
+"channel": "gistecommunity",
+"title": "Keep SAP and GIS Perfectly in Sync and Create Highly Efficient Business Processes gistec Webinar",
+"seconds": 2892,
+"date": "2020-05-27",
+"chapters": [
+[
+"0:00",
+"Webinar introduction"
+],
+[
+"3:56",
+"Company and product overview"
+],
+[
+"8:56",
+"The problem and solution"
+],
+[
+"14:50",
+"Architecture and benefits"
+],
+[
+"21:33",
+"Demonstrations"
+],
+[
+"33:30",
+"Configuration and deployment"
+],
+[
+"41:34",
+"Case studies and Q&A"
+]
+]
+},
+{
+"id": "MfjZN85DeNI",
+"cc": "AE",
+"channel": "gistecommunity",
+"title": "Achieving Business Value Using GIS Technology gistec Webinar Series",
+"seconds": 2969,
+"date": "2020-05-11",
+"chapters": [
+[
+"0:00",
+"Intro"
+],
+[
+"2:58",
+"Managing a 21st Century City...."
+],
+[
+"5:17",
+"As 21st century business & GIS/IT leaders ..."
+],
+[
+"8:11",
+"GIS is becoming part of larger IT Ecosystem....."
+],
+[
+"10:06",
+"Organization Business Value...."
+],
+[
+"11:44",
+"Moving towards the DIKW Pyramid..."
+],
+[
+"15:01",
+"Understanding location strategy..."
+],
+[
+"17:32",
+"Overall Lifecyle of a successful Location Strategy.."
+],
+[
+"20:57",
+"Understanding Vision & Business Objectives for Location Stra"
+],
+[
+"23:08",
+"Typical GIS Initiative..."
+],
+[
+"25:59",
+"HIGH BUSINESS VALUE/IMPACT"
+],
+[
+"28:08",
+"Roadmap Elements - Connecting GIS & Business Objectives"
+],
+[
+"28:48",
+"GIS Patterns of use...."
+],
+[
+"33:37",
+"Mapping GIS Patterns to Business Needs"
+],
+[
+"35:10",
+"Solution Mapping with GIS tech stack..."
+],
+[
+"37:36",
+"Conditions for Success - # 1 People"
+]
+]
+},
+{
+"id": "jNWewP49PQg",
+"cc": "AE",
+"channel": "gistecommunity",
+"title": "Creating Next Generation User Experiences with Geocortex Web & Mobile gistec Webinar Series",
+"seconds": 3861,
+"date": "2020-05-10",
+"chapters": [
+[
+"0:00",
+"Introduction and company overview"
+],
+[
+"2:16",
+"Defining next-gen user experience"
+],
+[
+"4:56",
+"Evolution of GeoCortex technology"
+],
+[
+"7:51",
+"Integrating with ArcGIS"
+],
+[
+"10:00",
+"GeoCortex Web features"
+],
+[
+"13:37",
+"GeoCortex Web live demo"
+],
+[
+"28:58",
+"GeoCortex Mobile overview"
+],
+[
+"32:49",
+"GeoCortex Mobile live demo"
+],
+[
+"48:18",
+"Resources and Q&A"
+]
+]
+},
+{
+"id": "GYfLG_Q16ZI",
+"cc": "AE",
+"channel": "gistecommunity",
+"title": "Drone Imagery in the ArcGIS Platform gistec Webinar Series",
+"seconds": 2450,
+"date": "2020-05-11",
+"chapters": []
+},
+{
+"id": "s0V4cg5erOo",
+"cc": "AE",
+"channel": "gistecommunity",
+"title": "ArcGIS: How to Create a Digital Twin 2025 Esri UAE User Conference",
+"seconds": 2930,
+"date": "2025-04-03",
+"chapters": [
+[
+"0:00",
+"Introduction and overview"
+],
+[
+"1:37",
+"Digital twin concepts"
+],
+[
+"6:00",
+"Key pillars of digital twins"
+],
+[
+"9:20",
+"Application domains"
+],
+[
+"12:58",
+"Urban planning software demo"
+],
+[
+"23:54",
+"Reality capture technologies"
+],
+[
+"34:01",
+"Practical implementation examples"
+]
+]
+},
+{
+"id": "TAj8X71Z19M",
+"cc": "BH",
+"channel": "microcentergroup4888",
+"title": "3D GIS ArcGIS Indoor",
+"seconds": 378,
+"date": "2021-06-03",
+"chapters": []
+},
+{
+"id": "xq34OQnDPlE",
+"cc": "JO",
+"channel": "infographjordan3067",
+"title": "ArcGIS Dashboards - إصنع قرارات أفضل",
+"seconds": 98,
+"date": "2022-03-08",
+"chapters": []
+},
+{
+"id": "KkXeiHwJar0",
+"cc": "CO",
+"channel": "EsriColombia",
+"title": "Laboratorio de entrenamiento ArcGIS Pro Sesión 1: Explorando ArcGIS Pro",
+"seconds": 5200,
+"date": "2023-05-18",
+"chapters": []
+},
+{
+"id": "WdsJiXxlSXk",
+"cc": "CO",
+"channel": "EsriColombia",
+"title": "¿Cómo exportar un mapa en ArcGIS Pro? Más que MAPAS",
+"seconds": 654,
+"date": "2023-09-07",
+"chapters": []
+},
+{
+"id": "9cQnEXs3XnY",
+"cc": "CO",
+"channel": "EsriColombia",
+"title": "#EntrenamientoEsri Laboratorio de entrenamiento ArcGIS Pro-Sesión 2: Georreferenciación",
+"seconds": 4637,
+"date": "2023-06-07",
+"chapters": []
+},
+{
+"id": "ZO7BKYvmRzA",
+"cc": "CO",
+"channel": "EsriColombia",
+"title": "Deep Learning con Imágenes en ArcGIS PRO",
+"seconds": 937,
+"date": "2020-10-13",
+"chapters": [
+[
+"10:28",
+"Proceso de etiquetado y clasificación para las muestras"
+],
+[
+"13:31",
+"Modelo de cambios"
+],
+[
+"13:48",
+"Clasificación tiempo 1"
+],
+[
+"14:07",
+"Resultado de cambios (Detalle)"
+]
+]
+},
+{
+"id": "K9LWrMI6wvQ",
+"cc": "CO",
+"channel": "EsriColombia",
+"title": "#CasoDeUso IDU transforma la gestión de obras en Bogotá con BIM y ArcGIS",
+"seconds": 172,
+"date": "2026-10-13",
+"chapters": []
+},
+{
+"id": "hCfGza8LMw0",
+"cc": "CO",
+"channel": "EsriColombia",
+"title": "#MásQueSIG ¡Aprenda a proyectar una capa con ArcGIS Pro!",
+"seconds": 321,
+"date": "2024-10-25",
+"chapters": []
+},
+{
+"id": "5NFs7nXCa9A",
+"cc": "EC",
+"channel": "esriecuador2864",
+"title": "ArcGIS Business Analyst: Lo nuevo y próximas funcionalidades",
+"seconds": 1243,
+"date": "2020-10-13",
+"chapters": []
+},
+{
+"id": "fqEiF1Os_ng",
+"cc": "EC",
+"channel": "esriecuador2864",
+"title": "Uso e implementación del API de ArcGIS Pro",
+"seconds": 1054,
+"date": "2020-10-09",
+"chapters": []
+},
+{
+"id": "H13dL5zG6t4",
+"cc": "EC",
+"channel": "esriecuador2864",
+"title": "9 ArcGIS el mundo AI - Machine Learning CEU 2018 Mapas que inspiran el futuro",
+"seconds": 994,
+"date": "2018-11-24",
+"chapters": []
+},
+{
+"id": "QFjaBrdaXwU",
+"cc": "EC",
+"channel": "esriecuador2864",
+"title": "Webinar ¿Cómo transformar digitalmente la operación en campo en empresas de servicios públicos?",
+"seconds": 2251,
+"date": "2021-11-20",
+"chapters": [
+[
+"11:08",
+"Para los procesos de levantamiento de información en campo m"
+],
+[
+"13:16",
+"Para compartir información mi empresa principalmente está us"
+],
+[
+"15:52",
+"Creo que la digitalización de los flujos de la operación en"
+]
+]
+},
+{
+"id": "8998GfEmSmc",
+"cc": "PA",
+"channel": "esripanama7644",
+"title": "Novedades de ArcGIS Pro",
+"seconds": 1141,
+"date": "2020-10-13",
+"chapters": []
+},
+{
+"id": "mord1NIWu1I",
+"cc": "PA",
+"channel": "esripanama7644",
+"title": "Discover for ArcGIS Pro: Integre sus datos de exploración minera en la plataforma ArcGIS",
+"seconds": 990,
+"date": "2020-10-14",
+"chapters": []
+},
+{
+"id": "sOCWcbG9-T4",
+"cc": "MX",
+"channel": "esrimx",
+"title": "Demo: Mejoras en las capacidades de ArcGIS – Top Ten",
+"seconds": 949,
+"date": "2026-10-08",
+"chapters": []
+},
+{
+"id": "RIe_AF2mq4s",
+"cc": "MX",
+"channel": "esrimx",
+"title": "ArcGIS Image Analyst: Explore lo nuevo y aprenda a aplicarlo",
+"seconds": 1812,
+"date": "2022-03-01",
+"chapters": [
+[
+"0:19",
+"Extensión de ArcGIS Image Analyst"
+],
+[
+"2:01",
+"Producto: extensión Image Analyst"
+],
+[
+"5:58",
+"Novedades en las capacidades de Image Analyst"
+],
+[
+"9:39",
+"Novedades en ArcPy APIs ArcGIS Pro 2.5"
+]
+]
+},
+{
+"id": "oEVEPTvI-rc",
+"cc": "MX",
+"channel": "esrimx",
+"title": "Canal 1: ArcGIS Monitor, más allá de lo básico, configuración y extras",
+"seconds": 2509,
+"date": "2022-04-05",
+"chapters": [
+[
+"0:24",
+"Agenda"
+],
+[
+"1:17",
+"¿Qué es?"
+],
+[
+"2:38",
+"Administrador de ArcGIS Monitor"
+],
+[
+"3:27",
+"Aplicación Servidor ArcGIS Monitor"
+],
+[
+"3:54",
+"Requisitos"
+],
+[
+"12:11",
+"Detectando problemas"
+],
+[
+"14:33",
+"Extensiones"
+]
+]
+},
+{
+"id": "FgpVHyXKB64",
+"cc": "MX",
+"channel": "esrimx",
+"title": "Demo: ArcGIS Solutions, Asistente",
+"seconds": 277,
+"date": "2026-10-08",
+"chapters": []
+},
+{
+"id": "nMSeOIkRdQg",
+"cc": "MX",
+"channel": "esrimx",
+"title": "Demo: ArcGIS Field Maps con ArcGIS Enterprise 12.1",
+"seconds": 260,
+"date": "2026-10-08",
+"chapters": []
+},
+{
+"id": "_2A4k4c9Rag",
+"cc": "MX",
+"channel": "esrimx",
+"title": "Cómo configurar licencias de Usuario Nombrado para ArcGIS Pro",
+"seconds": 431,
+"date": "2017-11-08",
+"chapters": [
+[
+"2:23",
+"Add Members"
+],
+[
+"5:46",
+"Arcgis Sign-In Dialogue"
+],
+[
+"6:51",
+"Arcgis Pro Quick Start Guide"
+]
+]
+},
+{
+"id": "t1kjKgnqfKE",
+"cc": "CL",
+"channel": "esri-chile",
+"title": "Webinar \"GeoAI para Recursos Naturales:Del dato geoespacial a la toma de decisiones inteligentes \"",
+"seconds": 3272,
+"date": "2026-07-08",
+"chapters": []
+},
+{
+"id": "LOLebRvoYE8",
+"cc": "CL",
+"channel": "esri-chile",
+"title": "ArcGIS Experience Builder: La evolución de Web AppBuilder - Taller Técnico",
+"seconds": 4952,
+"date": "2026-05-28",
+"chapters": []
+},
+{
+"id": "rXtpk9slSK8",
+"cc": "CL",
+"channel": "esri-chile",
+"title": "Convierte tus datos en decisiones con ArcGIS Dashboard - Taller Técnico",
+"seconds": 5150,
+"date": "2026-04-24",
+"chapters": []
+},
+{
+"id": "oGeo73GxYdU",
+"cc": "CL",
+"channel": "esri-chile",
+"title": "ArcGIS Online: De los datos a las aplicaciones web - Taller Técnico",
+"seconds": 5182,
+"date": "2026-03-18",
+"chapters": []
+},
+{
+"id": "aEiKCFwjwOQ",
+"cc": "CL",
+"channel": "esri-chile",
+"title": "ArcGIS Pro: Navegar por su lógica de trabajo - Taller Técnico",
+"seconds": 3648,
+"date": "2026-02-19",
+"chapters": []
+},
+{
+"id": "WVqYj-_G4HU",
+"cc": "CL",
+"channel": "esri-chile",
+"title": "Cartografía aplicada en ArcGIS Pro - Taller Técnico",
+"seconds": 3811,
+"date": "2026-01-26",
+"chapters": []
+},
+{
+"id": "P60DjV0HWew",
+"cc": "CL",
+"channel": "esri-chile",
+"title": "Cómo automatizar atributos con reglas de cálculo en ArcGIS Pro",
+"seconds": 745,
+"date": "2025-12-12",
+"chapters": []
+},
+{
+"id": "gzNXoDwSo4w",
+"cc": "PE",
+"channel": "telematicagis",
+"title": "Land Management Using Planet Imagery in ArcGIS Pro",
+"seconds": 2124,
+"date": "2021-04-21",
+"chapters": [
+[
+"0:57",
+"The Arcgis Imagery System"
+],
+[
+"1:47",
+"Imagery Services"
+],
+[
+"10:23",
+"Save Searches"
+],
+[
+"11:39",
+"Planet-Based Maps"
+],
+[
+"11:57",
+"Base Map"
+],
+[
+"13:21",
+"High Resolution Base Maps"
+],
+[
+"14:53",
+"Planet Inspector"
+],
+[
+"16:10",
+"Analytic Feeds"
+],
+[
+"16:51",
+"Change Detection Feeds"
+],
+[
+"17:58",
+"Negative Easement"
+],
+[
+"18:50",
+"Global Monthly Mosaics"
+],
+[
+"19:27",
+"Planet-Based Maps Tools"
+],
+[
+"28:35",
+"Create a Cloud Store Connection"
+],
+[
+"28:47",
+"Cloud Storage Connection"
+]
+]
+},
+{
+"id": "K84pv6ZjZyI",
+"cc": "PE",
+"channel": "telematicagis",
+"title": "Luis Chávez - ArcGIS Urban, Planeamiento Urbano Inteligente, Haciendo Uso de Tecnología GIS en 3D",
+"seconds": 1095,
+"date": "2020-10-30",
+"chapters": []
+},
+{
+"id": "XmQR6lBDmUk",
+"cc": "PE",
+"channel": "telematicagis",
+"title": "Curso Introducción a los GIS usando ArcGIS Pro",
+"seconds": 141,
+"date": "2023-02-07",
+"chapters": []
+},
+{
+"id": "HNMVmV560o8",
+"cc": "PE",
+"channel": "telematicagis",
+"title": "¿Cómo crear un proyecto en ArcGIS Pro?",
+"seconds": 90,
+"date": "2023-03-31",
+"chapters": []
+},
+{
+"id": "JSraWnFzEIo",
+"cc": "AR",
+"channel": "Aeroterra_GIS",
+"title": "ArcGIS Experience Builder",
+"seconds": 108,
+"date": "2023-04-19",
+"chapters": []
+},
+{
+"id": "E2720Y8Yrhs",
+"cc": "AR",
+"channel": "Aeroterra_GIS",
+"title": "AI y Machine Learning en ArcGIS Pro",
+"seconds": 318,
+"date": "2018-07-31",
+"chapters": [
+[
+"0:41",
+"Density Based Clustering"
+],
+[
+"1:52",
+"Random Forests"
+],
+[
+"3:25",
+"Diagnostics"
+]
+]
+},
+{
+"id": "gc086xfajnU",
+"cc": "AR",
+"channel": "Aeroterra_GIS",
+"title": "Introducción a ArcGIS User Types",
+"seconds": 498,
+"date": "2018-12-04",
+"chapters": [
+[
+"1:41",
+"User Types"
+],
+[
+"2:47",
+"Editor"
+],
+[
+"6:19",
+"Assigning any Additional Licenses for Other Apps"
+],
+[
+"7:27",
+"Organizational Overview"
+]
+]
+},
+{
+"id": "koebbacZpFw",
+"cc": "AR",
+"channel": "Aeroterra_GIS",
+"title": "ArcGIS Plataforma IA Geoespacial CUA 2026",
+"seconds": 1148,
+"date": "2026-10-21",
+"chapters": []
+},
+{
+"id": "McHgZZ8I90I",
+"cc": "BR",
+"channel": "imagemesri",
+"title": "Como Processar Imagens de Drone e Satélite no ArcGIS Pro",
+"seconds": 5189,
+"date": "2026-11-29",
+"chapters": []
+},
+{
+"id": "m9FPg_bjgOU",
+"cc": "BR",
+"channel": "imagemesri",
+"title": "Como Unificar Operação, Risco e ESG em Óleo e Gás com ArcGIS",
+"seconds": 2732,
+"date": "2026-11-27",
+"chapters": []
+},
+{
+"id": "QUl8dq5cuWU",
+"cc": "BR",
+"channel": "imagemesri",
+"title": "Como Integrar Equipes de Campo e Mapas em Tempo Real com ArcGIS",
+"seconds": 3397,
+"date": "2026-11-12",
+"chapters": []
+},
+{
+"id": "p8nM-wt5_ts",
+"cc": "BR",
+"channel": "imagemesri",
+"title": "Telecom: Automação de Pré-Projetos de Rede e Fibra Óptica com ArcGIS Demonstração",
+"seconds": 1316,
+"date": "2026-11-11",
+"chapters": []
+},
+{
+"id": "Xps-euWJJDQ",
+"cc": "BR",
+"channel": "imagemesri",
+"title": "Telecom: Auditoria e Levantamento em Campo de Redes com ArcGIS Demonstração",
+"seconds": 856,
+"date": "2026-11-11",
+"chapters": []
+},
+{
+"id": "Oz0KF9MCxRY",
+"cc": "BR",
+"channel": "imagemesri",
+"title": "Demonstração ArcGIS - Novidades do ArcGIS Pro",
+"seconds": 631,
+"date": "2023-09-28",
+"chapters": []
+},
+{
+"id": "CItSAmYczAA",
+"cc": "BO",
+"channel": "inteligenciageoespacial",
+"title": "Evento Demostrativo - ArcGIS: Soluciones para Distribuidoras de Electricidad",
+"seconds": 5051,
+"date": "2026-11-05",
+"chapters": [
+[
+"0:00:00",
+"Bienvenida e introducción Igeo"
+],
+[
+"0:06:44",
+"Principales dsafíos de la distribución eléctrica"
+],
+[
+"0:15:17",
+"ArcGIS Online para el sector eléctrico"
+],
+[
+"0:33:26",
+"Aplicaciones para el trabajo en campo, GeoIA"
+],
+[
+"0:43:40",
+"Electric Distribution Data Management"
+],
+[
+"0:47:17",
+"Casos aplicados"
+],
+[
+"0:56:47",
+"Imagenes satelitales para el sector electrico"
+],
+[
+"1:03:23",
+"ArcGIS Utility Network"
+],
+[
+"1:06:02",
+"Resumen y conclusiones"
+],
+[
+"1:07:37",
+"Preguntas y respuestas ​"
+]
+]
+},
+{
+"id": "JW03oLXRRPg",
+"cc": "BO",
+"channel": "inteligenciageoespacial",
+"title": "Webinar El ABC de ArcGIS Online Parte 2: Configurando ArcGIS Dashboards e Instant Apps",
+"seconds": 3765,
+"date": "2026-09-23",
+"chapters": []
+},
+{
+"id": "svYV9EcQg9g",
+"cc": "BO",
+"channel": "inteligenciageoespacial",
+"title": "Taller Práctico de ArcGIS Online: Conoce Survey123 y Dashboards Sesión 2",
+"seconds": 6373,
+"date": "2024-09-11",
+"chapters": []
+},
+{
+"id": "_aiq-r-spSE",
+"cc": "BO",
+"channel": "inteligenciageoespacial",
+"title": "Taller Práctico de ArcGIS Online: Conoce Survey123 y Dashboards Sesión 1",
+"seconds": 6490,
+"date": "2024-09-10",
+"chapters": [
+[
+"0:00",
+"Bienvenida e introducción Igeo"
+],
+[
+"5:53",
+"Introducción ArcGIS"
+],
+[
+"9:00",
+"ArcGIS Online"
+],
+[
+"9:40",
+"Navegación en Geoportal​"
+],
+[
+"22:50",
+"Uso de Map Viewer​"
+],
+[
+"42:09",
+"Elaboración de Mapa Web"
+],
+[
+"44:06",
+"Survey123"
+],
+[
+"45:30",
+"Contenido Teórico​"
+],
+[
+"47:17",
+"Uso de la Aplicación Web​"
+],
+[
+"51:51",
+"Creación de Formulario​"
+],
+[
+"1:33:40",
+"Publicación de Formulario​"
+],
+[
+"1:44:46",
+"Preguntas ​"
+]
+]
+},
+{
+"id": "GZ2qU82wZCQ",
+"cc": "BO",
+"channel": "inteligenciageoespacial",
+"title": "Webinar: El ABC de ArcGIS Online",
+"seconds": 4066,
+"date": "2026-07-24",
+"chapters": [
+[
+"0:00:00",
+"Bienvenida e introducción Igeo"
+],
+[
+"00:03:16",
+"Introducción y estructura de ArcGIS Online"
+],
+[
+"00:09:32",
+"Tipos de Usuarios"
+],
+[
+"00:12:44",
+"Aplicaciones en ArcGIS Online"
+],
+[
+"00:33:26",
+"ArcGIS integrado con otros sistemas"
+],
+[
+"00:36:24",
+"1ra ronda de preguntas"
+],
+[
+"00:40:14",
+"Construyendo un mapa juntos (Demo de las aplicaciones de Arc"
+],
+[
+"01:02:55",
+"2da Ronda de preguntas"
+]
+]
+},
+{
+"id": "2gIRcWYb0z0",
+"cc": "VE",
+"channel": "EsriVenezuelaTV",
+"title": "Drones y Sistemas de Información Geográfica en la Evaluación de Líneas Eléctricas #CVU2025",
+"seconds": 737,
+"date": "2025-11-05",
+"chapters": []
+},
+{
+"id": "UIF9XVRE1Ok",
+"cc": "VE",
+"channel": "EsriVenezuelaTV",
+"title": "Taller Migrando de ArcMap a ArcGISPro",
+"seconds": 1820,
+"date": "2021-11-12",
+"chapters": []
+},
+{
+"id": "fRSzXsaZpj0",
+"cc": "VE",
+"channel": "EsriVenezuelaTV",
+"title": "Taller: Migración de ArcMap a ArcGIS Pro",
+"seconds": 774,
+"date": "2024-11-07",
+"chapters": []
+},
+{
+"id": "sJ5JN31esRQ",
+"cc": "VE",
+"channel": "EsriVenezuelaTV",
+"title": "ArcGIS como Sistema de Planificación #CVU2025",
+"seconds": 578,
+"date": "2025-11-05",
+"chapters": []
+},
+{
+"id": "r_6S_AeOnBQ",
+"cc": "VE",
+"channel": "EsriVenezuelaTV",
+"title": "05 Análisis de Localización y Ruteo, Location Intelligent y GeoMarketing con ArcGIS por Edgar Díaz.",
+"seconds": 754,
+"date": "2018-11-21",
+"chapters": []
+},
+{
+"id": "F9YmZ7dzoYc",
+"cc": "VE",
+"channel": "EsriVenezuelaTV",
+"title": "ArcGIS Living Atlas y ArcGIS Pro El poder del análisis geográfico #CVU2025",
+"seconds": 466,
+"date": "2025-11-05",
+"chapters": []
+},
+{
+"id": "apyO0SzDICs",
+"cc": "VE",
+"channel": "EsriVenezuelaTV",
+"title": "ArcGIS Business Analyst Asistente de Inteligencia Artificial #CVU2025",
+"seconds": 374,
+"date": "2025-11-05",
+"chapters": []
+},
+{
+"id": "Py1rYBRL8rs",
+"cc": "CR",
+"channel": "GeotecnologiasCR",
+"title": "Webinar gratuito: “Uso de aeronaves no tripuladas (Drones) para la valoración de bienes inmuebles”",
+"seconds": 3776,
+"date": "2026-05-20",
+"chapters": []
+},
+{
+"id": "O2Mwyhq8wE0",
+"cc": "CR",
+"channel": "GeotecnologiasCR",
+"title": "Crear Shp en ArcGIS Pro (desde archivo de coordenadas)",
+"seconds": 719,
+"date": "2020-09-15",
+"chapters": []
+},
+{
+"id": "bQmPgpxwXt4",
+"cc": "CR",
+"channel": "GeotecnologiasCR",
+"title": "Introducción a Insights for ArcGIS",
+"seconds": 2438,
+"date": "2018-03-19",
+"chapters": [
+[
+"2:57",
+"Utilizando las Apps de Esri y ArcGIS Online"
+],
+[
+"3:17",
+"Licencia de Insights for ArcGIS"
+],
+[
+"4:14",
+"Licenciar su Insights"
+],
+[
+"5:18",
+"Accediendo a Insights for ArcGIS"
+],
+[
+"6:26",
+"Agregar datos a Insights"
+],
+[
+"8:32",
+"Agregar datos de Conexiones a Bases de Datos"
+],
+[
+"8:52",
+"Estructura de un Libro de Trabajo en Insights"
+],
+[
+"9:27",
+"Generalidades de un Libro de Trabajo"
+],
+[
+"10:36",
+"Tipos de Tarjetas: Mapa, Gráfico, Tabla"
+]
+]
+},
+{
+"id": "JRYNuXD-nSA",
+"cc": "CR",
+"channel": "GeotecnologiasCR",
+"title": "Cómo crear un Story Map Tour",
+"seconds": 2913,
+"date": "2017-12-19",
+"chapters": []
+},
+{
+"id": "mI5pg0xnVBo",
+"cc": "CR",
+"channel": "GeotecnologiasCR",
+"title": "Webinar Qué es un SIG Municipal y cómo impulsa la recaudación, el catastro y los Gemelos Digitales",
+"seconds": 3469,
+"date": "2026-04-09",
+"chapters": []
+},
+{
+"id": "7FNLg1EP7fA",
+"cc": "DO",
+"channel": "geomaticaytecnologiagmt5679",
+"title": "Webinar: ArcGIS Drone2map para inspección de estructuras y obras de construcción.",
+"seconds": 1928,
+"date": "2021-03-29",
+"chapters": []
+},
+{
+"id": "zG3yAgj_vMo",
+"cc": "DO",
+"channel": "geomaticaytecnologiagmt5679",
+"title": "Survey123 for ArcGIS: Creacion de un Formulario",
+"seconds": 531,
+"date": "2020-06-04",
+"chapters": [
+[
+"0:00",
+"Intro"
+],
+[
+"0:16",
+"Inicio de Survey123"
+],
+[
+"0:46",
+"Crear Pregunta"
+],
+[
+"3:11",
+"Agregar Pregunta"
+],
+[
+"7:52",
+"Publicar Pregunta"
+]
+]
+},
+{
+"id": "1Zack6u9NQQ",
+"cc": "DO",
+"channel": "geomaticaytecnologiagmt5679",
+"title": "Webinar: Introducción a Drone2map 2.2 #Demo #GISDay2020",
+"seconds": 3080,
+"date": "2020-11-24",
+"chapters": []
+},
+{
+"id": "GV1MPhZ2Fpg",
+"cc": "PY",
+"channel": "EsriParaguay",
+"title": "Webinar \"Migrando de ArcMap a ArcGIS Pro: ¡Potenciá tu información geográfica con IA!\"",
+"seconds": 3673,
+"date": "2026-02-12",
+"chapters": []
+},
+{
+"id": "j9se2tmOt4A",
+"cc": "UY",
+"channel": "ICAUruguay",
+"title": "Consulta de Padrones Rurales con Web AppBuilder - Esri",
+"seconds": 618,
+"date": "2016-04-01",
+"chapters": []
+},
+{
+"id": "0jAzT4wPpfQ",
+"cc": "SV",
+"channel": "geosiss.a.9301",
+"title": "Top 10 Mejores Actualizaciones de ArcGIS Demostración Técnica CUES",
+"seconds": 1261,
+"date": "2026-10-30",
+"chapters": []
+},
+{
+"id": "m6ZzUQTfs0I",
+"cc": "SV",
+"channel": "geosiss.a.9301",
+"title": "ARCGIS EXPERIENCE BUILDER : CREACION DE SOLUCIONES WEB INTEGRADAS PARA SU ORGANIZACION",
+"seconds": 2149,
+"date": "2020-11-09",
+"chapters": []
+},
+{
+"id": "y8QjvGgRu2c",
+"cc": "SV",
+"channel": "geosiss.a.9301",
+"title": "Creando Aplicaciones con Web App Builder",
+"seconds": 1843,
+"date": "2020-11-09",
+"chapters": []
+},
+{
+"id": "BDEwklQ6ahw",
+"cc": "SV",
+"channel": "geosiss.a.9301",
+"title": "Map Viewer",
+"seconds": 1093,
+"date": "2023-02-02",
+"chapters": []
+},
+{
+"id": "fRqT8nYwzqg",
+"cc": "SV",
+"channel": "geosiss.a.9301",
+"title": "10 novedades de ArcGIS Pro",
+"seconds": 801,
+"date": "2023-02-02",
+"chapters": []
+},
+{
+"id": "IuA84QWdR80",
+"cc": "SV",
+"channel": "geosiss.a.9301",
+"title": "ArcGIS GeoBim - Vinicius Filier",
+"seconds": 971,
+"date": "2023-01-23",
+"chapters": []
+},
+{
+"id": "Xx8wSfmbzhI",
+"cc": "SV",
+"channel": "geosiss.a.9301",
+"title": "“Survey123 + Dashboard utilizando Power Automate de Microsoft para el Control de Procesos”",
+"seconds": 1391,
+"date": "2021-11-18",
+"chapters": []
+},
+{
+"id": "8bEgg3Vp-EY",
+"cc": "SA",
+"channel": "EsriSaudiArabiaTraining",
+"title": "Smart Field Task Management",
+"seconds": 352,
+"date": "2026-12-10",
+"chapters": []
+},
+{
+"id": "JuEeTa2aTu4",
+"cc": "SA",
+"channel": "EsriSaudiArabiaTraining",
+"title": "نظم المعلومات الجغرافية و الذكاء الاصطناعي - AI and GIS",
+"seconds": 203,
+"date": "2026-08-20",
+"chapters": []
+},
+{
+"id": "oBLgRjwBgyY",
+"cc": "SA",
+"channel": "EsriSaudiArabiaTraining",
+"title": "What is GIS?",
+"seconds": 522,
+"date": "2026-04-12",
+"chapters": []
+},
+{
+"id": "9lzB-GXD01E",
+"cc": "SA",
+"channel": "EsriSaudiArabiaTraining",
+"title": "Digital Twin in action",
+"seconds": 937,
+"date": "2024-08-18",
+"chapters": []
+},
+{
+"id": "ZTHkoFjx-Qk",
+"cc": "SA",
+"channel": "EsriSaudiArabiaTraining",
+"title": "Empowering the GIS Community with ArcGIS GeoAI Capabilities",
+"seconds": 3915,
+"date": "2024-04-30",
+"chapters": []
+},
+{
+"id": "ZQAlPGTxSW4",
+"cc": "AE",
+"channel": "gistecommunity",
+"title": "Build, Monitor, Operate, and Maintain a Mission-critical GIS 2025 Esri UAE User Conference",
+"seconds": 2442,
+"date": "2025-04-03",
+"chapters": []
+},
+{
+"id": "om0JahVChCc",
+"cc": "AE",
+"channel": "gistecommunity",
+"title": "ArcGIS: Crisis and Emergency Management Infrastructure 2025 Esri UAE User Conference",
+"seconds": 3332,
+"date": "2025-04-03",
+"chapters": []
+},
+{
+"id": "YeCv1RP862g",
+"cc": "AE",
+"channel": "gistecommunity",
+"title": "ArcGIS Enterprise: Security Best Practices 2025 Esri UAE User Conference",
+"seconds": 1240,
+"date": "2025-04-03",
+"chapters": []
+},
+{
+"id": "C1iMxjOeQZc",
+"cc": "AE",
+"channel": "gistecommunity",
+"title": "GeoAI and GenAI in ArcGIS 2025 Esri UAE User Conference",
+"seconds": 3064,
+"date": "2025-04-03",
+"chapters": [
+[
+"0:00",
+"Introduction to AI in GIS"
+],
+[
+"3:43",
+"The Hierarchy of AI"
+],
+[
+"6:31",
+"Understanding GeoAI"
+],
+[
+"9:48",
+"Capabilities of Machine Learning"
+],
+[
+"10:21",
+"AI Integration in ArcGIS"
+],
+[
+"11:15",
+"Real-world GeoAI Examples"
+],
+[
+"15:35",
+"OCR and Text Analysis"
+],
+[
+"17:08",
+"Machine Learning Lifecycle"
+],
+[
+"20:19",
+"AI Assisted Labeling Tools"
+],
+[
+"23:49",
+"Inferencing with Survey123"
+],
+[
+"25:10",
+"Data Sources for Machine Learning"
+],
+[
+"25:40",
+"What is a GeoAI Model?"
+],
+[
+"29:41",
+"Pre-trained vs Custom Models"
+],
+[
+"34:36",
+"GeoAI Tool Comparison"
+],
+[
+"36:38",
+"ArcGIS GeoAI Toolbox"
+],
+[
+"37:19",
+"Palm Tree Health Demo"
+]
+]
+},
+{
+"id": "jzTXN6shEdY",
+"cc": "AE",
+"channel": "gistecommunity",
+"title": "Designing and Implementing Well-Architected Systems 2025 Esri UAE User Conference",
+"seconds": 3977,
+"date": "2025-04-03",
+"chapters": []
+},
+{
+"id": "tt_tEkfOeDE",
+"cc": "AE",
+"channel": "gistecommunity",
+"title": "ArcGIS Pro: The Backbone of your GIS System 2025 Esri UAE User Conference",
+"seconds": 3015,
+"date": "2025-04-03",
+"chapters": []
+},
+{
+"id": "MRAX6oK8eX4",
+"cc": "AE",
+"channel": "gistecommunity",
+"title": "Reality Mapping from Drone, Aerial and Satellite Imagery 2025 Esri UAE User Conference",
+"seconds": 2193,
+"date": "2025-04-03",
+"chapters": []
+},
+{
+"id": "KP1HMa24LEM",
+"cc": "AE",
+"channel": "gistecommunity",
+"title": "Imagery Management and Analysis at a Scale 2025 Esri UAE User Conference",
+"seconds": 3145,
+"date": "2025-04-03",
+"chapters": []
+},
+{
+"id": "Xxgz-pf_kUA",
+"cc": "AE",
+"channel": "gistecommunity",
+"title": "Smart Surveys that Work Online and Offline on Any Device gistec Webinar Series",
+"seconds": 2995,
+"date": "2020-07-05",
+"chapters": [
+[
+"0:00",
+"Webinar introduction"
+],
+[
+"2:08",
+"Survey123 overview"
+],
+[
+"4:33",
+"Form creation methods"
+],
+[
+"7:57",
+"Data collection workflows"
+],
+[
+"10:16",
+"Online and offline operation"
+],
+[
+"13:16",
+"Reporting and webhooks"
+],
+[
+"18:57",
+"Demonstration and automation"
+],
+[
+"38:31",
+"GNSS and location accuracy"
+],
+[
+"42:48",
+"Q&A and closing"
+]
+]
+},
+{
+"id": "oRsPGBOBGbA",
+"cc": "AE",
+"channel": "gistecommunity",
+"title": "Engaging Your Community with Open Data gistec Webinar Series",
+"seconds": 2693,
+"date": "2020-06-30",
+"chapters": [
+[
+"0:00",
+"Intro"
+],
+[
+"2:18",
+"Two-way community engagement"
+],
+[
+"4:06",
+"Roles"
+],
+[
+"6:23",
+"ECOSYSTEM"
+],
+[
+"9:06",
+"Open Data Around the World"
+],
+[
+"10:53",
+"Example Hub Sites in ArcGIS Online National"
+],
+[
+"11:54",
+"Engagement Maturity Path"
+],
+[
+"12:18",
+"People Started Doing MORE with Sites & Pages"
+],
+[
+"14:23",
+"Using Hub to Build Communication Bridges"
+],
+[
+"18:10",
+"Two potential answers."
+],
+[
+"19:22",
+"Initiative thinking is..."
+],
+[
+"21:32",
+"Who Is Your Audience?"
+],
+[
+"23:29",
+"Going from Aspirations to Initiative Goals"
+],
+[
+"26:55",
+"Building Blocks of an initiative"
+],
+[
+"29:01",
+"Your Initiative's Front Door"
+],
+[
+"30:54",
+"Some Customer Examples"
+]
+]
+},
+{
+"id": "HGIP4hnoxKc",
+"cc": "AE",
+"channel": "gistecommunity",
+"title": "Ensuring High Availability and Disaster Recovery on Your GIS Infrastructure gistec Webinar Series",
+"seconds": 2512,
+"date": "2020-05-22",
+"chapters": []
+},
+{
+"id": "PcRirgdKlxg",
+"cc": "AE",
+"channel": "gistecommunity",
+"title": "GIS Technology Application for Telecommunications Network Coverage Mapping gistec Webinar Series",
+"seconds": 1655,
+"date": "2020-05-22",
+"chapters": [
+[
+"0:00",
+"Company overview"
+],
+[
+"2:17",
+"Evolution of mobile networks"
+],
+[
+"3:30",
+"5G use cases and potential"
+],
+[
+"9:01",
+"Key 5G technical enablers"
+],
+[
+"11:13",
+"ArcGIS for telecom"
+],
+[
+"15:38",
+"Live software demonstration"
+],
+[
+"26:51",
+"Closing remarks"
+]
+]
+},
+{
+"id": "2ZH9diSPx6g",
+"cc": "AE",
+"channel": "gistecommunity",
+"title": "Powerful Spatial Analytics Made Simple gistec Webinar Series",
+"seconds": 2497,
+"date": "2020-05-21",
+"chapters": [
+[
+"0:00",
+"Intro"
+],
+[
+"0:30",
+"Agenda"
+],
+[
+"1:42",
+"Self-service location analytics"
+],
+[
+"3:15",
+"Powerful Analysis Made Simple"
+],
+[
+"5:57",
+"ArcGIS Insights is analysis first, reporting second"
+],
+[
+"14:20",
+"Use Data Where It Lives"
+],
+[
+"15:15",
+"Working with your data"
+],
+[
+"16:01",
+"Enable Location"
+],
+[
+"16:40",
+"Create Relationships"
+],
+[
+"22:15",
+"Charts"
+],
+[
+"23:12",
+"Visualization Options"
+],
+[
+"23:39",
+"Tables (there are 2 types)"
+],
+[
+"28:49",
+"The Action Button"
+],
+[
+"29:51",
+"Spatial Analysis Techniques"
+],
+[
+"30:03",
+"Statistical Analysis Techniques"
+],
+[
+"30:16",
+"Link maps (aka graph analysis)"
+]
+]
+},
+{
+"id": "Hq1p6X1KLFE",
+"cc": "OM",
+"channel": "esrimuscat",
+"title": "Sentinel-2 Image Indices in AGOL",
+"seconds": 89,
+"date": "2021-11-25",
+"chapters": []
+},
+{
+"id": "sJvfUugrBjg",
+"cc": "US",
+"channel": "esri_arcgis",
+"title": "Apply Arcade Expressions in ArcGIS Pro",
+"seconds": 981,
+"date": "2026-12-10",
+"chapters": []
+},
+{
+"id": "jjcv6V0Qy_s",
+"cc": "US",
+"channel": "esri_arcgis",
+"title": "What’s New in ArcGIS Online November 2026 Release",
+"seconds": 645,
+"date": "2026-12-03",
+"chapters": [
+[
+"00:00",
+"Introduction to the November 2026 update"
+],
+[
+"00:21",
+"Status dashboard: member view and credit insights"
+],
+[
+"02:19",
+"Location sharing now in all user types"
+],
+[
+"03:30",
+"AI premium services"
+],
+[
+"04:20",
+"Item Details Assistant leaves beta"
+],
+[
+"05:06",
+"Automating data pipeline runs"
+],
+[
+"05:22",
+"Map Viewer: halos for point symbols"
+],
+[
+"06:10",
+"Map Viewer: animated line markers"
+],
+[
+"06:35",
+"Map Viewer: custom cluster styles"
+],
+[
+"07:17",
+"Scene Viewer: oriented imagery mode"
+],
+[
+"07:52",
+"Instant Apps: new Indicator template"
+],
+[
+"08:20",
+"Instant Apps: Reporter image and text extraction"
+],
+[
+"08:53",
+"Instant Apps: drag-and-drop tools, favicons, header links"
+],
+[
+"09:36",
+"ArcGIS StoryMaps: Quiz block"
+],
+[
+"10:20",
+"Wrap-up"
+]
+]
+},
+{
+"id": "SuS4m0_CyNY",
+"cc": "US",
+"channel": "esri_arcgis",
+"title": "What's New in ArcGIS Enterprise 12.2 November 2026 Release",
+"seconds": 323,
+"date": "2026-11-20",
+"chapters": [
+[
+"00:00",
+"Introduction and release highlights"
+],
+[
+"00:43",
+"Model Context Protocol for ArcGIS Enterprise"
+],
+[
+"01:22",
+"New Disaster Recovery APIs"
+],
+[
+"01:54",
+"Esri announcements in the portal"
+],
+[
+"02:35",
+"Cloud database services for the relational store"
+],
+[
+"04:04",
+"Map image layers from vector tiles"
+],
+[
+"04:43",
+"Observability enhancements (beta)"
+],
+[
+"05:13",
+"Wrap-up"
+]
+]
+},
+{
+"id": "rBH7TvJ-KcE",
+"cc": "US",
+"channel": "esri_arcgis",
+"title": "What's New in ArcGIS Pro 3.8 November 2026 Release",
+"seconds": 580,
+"date": "2026-11-19",
+"chapters": [
+[
+"00:00",
+"Introduction"
+],
+[
+"00:15",
+"Protected Access for OneDrive files"
+],
+[
+"01:08",
+"Arcade Editor and Arcade Assistant"
+],
+[
+"02:10",
+"Global Toolbars"
+],
+[
+"03:12",
+"Accessible PDF exports from layouts"
+],
+[
+"04:06",
+"Dynamic spatial clauses in definition queries"
+],
+[
+"05:03",
+"Plume Simulation"
+],
+[
+"06:04",
+"Saving memory workspace data"
+],
+[
+"06:45",
+"Productivity: Measurements window"
+],
+[
+"07:40",
+"Default transformations and coordinate systems"
+],
+[
+"08:28",
+"Import and share My Favorites"
+],
+[
+"09:23",
+"Wrap-up"
+]
+]
+},
+{
+"id": "ailBP64xOY4",
+"cc": "US",
+"channel": "esri_arcgis",
+"title": "ArcGIS: App Basics",
+"seconds": 131,
+"date": "2026-11-06",
+"chapters": [
+[
+"00:06",
+"Introduction and web app examples"
+],
+[
+"00:15",
+"Exploring Esri’s app galleries for inspiration"
+],
+[
+"00:32",
+"Creating an app from a map"
+],
+[
+"00:39",
+"Choosing an app builder"
+],
+[
+"01:10",
+"Browsing app templates in ArcGIS Instant Apps"
+],
+[
+"01:47",
+"Benefits and considerations"
+],
+[
+"01:59",
+"Learn more about ArcGIS apps"
+]
+]
+},
+{
+"id": "cagRrk8Pr3o",
+"cc": "US",
+"channel": "esri_arcgis",
+"title": "ArcGIS: Sharing Basics",
+"seconds": 130,
+"date": "2026-10-26",
+"chapters": [
+[
+"00:07",
+"Introduction"
+],
+[
+"00:25",
+"Sharing items from the My content tab and item pages"
+],
+[
+"00:35",
+"Using built-in sharing capabilities in Map Viewer and Scene"
+],
+[
+"00:49",
+"Completing the item details"
+],
+[
+"00:59",
+"Sharing levels and group sharing"
+],
+[
+"01:19",
+"Filtering by sharing level"
+],
+[
+"01:31",
+"Sharing with groups"
+],
+[
+"01:42",
+"Sharing with the public"
+],
+[
+"01:48",
+"Sharing feature layers"
+],
+[
+"01:55",
+"Learn more about sharing content"
+]
+]
+},
+{
+"id": "c9IHs2hidKw",
+"cc": "US",
+"channel": "esri_arcgis",
+"title": "Append vs. Merge in ArcGIS Pro: Which Tool Should You Use?",
+"seconds": 169,
+"date": "2026-10-01",
+"chapters": []
+},
+{
+"id": "j-cCXNSfdAc",
+"cc": "US",
+"channel": "esri_arcgis",
+"title": "Inside ArcGIS: AI Models, Agents, and Core Product Updates What’s New in 2026",
+"seconds": 2004,
+"date": "2026-09-24",
+"chapters": [
+[
+"0:00",
+"ArcGIS platform overview"
+],
+[
+"2:46",
+"Enterprise IT integration"
+],
+[
+"4:23",
+"ArcGIS innovation and vision"
+],
+[
+"7:20",
+"Artificial intelligence"
+],
+[
+"11:21",
+"Mapping and cartography"
+],
+[
+"12:11",
+"Living Atlas of the World"
+],
+[
+"12:50",
+"Spatial analysis"
+],
+[
+"14:38",
+"Graph analytics"
+],
+[
+"15:43",
+"Real-time data"
+],
+[
+"16:22",
+"Operations dashboards"
+],
+[
+"16:58",
+"Imagery and remote sensing"
+],
+[
+"18:06",
+"Reality mapping"
+],
+[
+"18:45",
+"Drone mapping"
+],
+[
+"19:34",
+"3D visualization"
+],
+[
+"20:20",
+"Spatial data management"
+],
+[
+"22:59",
+"Web editing"
+]
+]
+},
+{
+"id": "CwLe0BCVqlc",
+"cc": "US",
+"channel": "esri_arcgis",
+"title": "Geospatial AI in ArcGIS What's New in 2026",
+"seconds": 1264,
+"date": "2026-08-04",
+"chapters": [
+[
+"00:00",
+"Geospatial AI in ArcGIS"
+],
+[
+"00:00:47",
+"ArcGIS AI Assistants Demo"
+],
+[
+"00:09:43",
+"GoVLM Foundation Model for Geospatial Imagery"
+],
+[
+"00:12:37",
+"AI Agents and Conversational GIS"
+],
+[
+"00:16:16",
+"Why AI Needs GIS"
+],
+[
+"00:17:45",
+"Microsoft 365 Copilot Connected to ArcGIS"
+],
+[
+"00:20:44",
+"What's Next for GeoAI"
+]
+]
+},
+{
+"id": "oX570lcPce8",
+"cc": "GB",
+"channel": "ESRIUK1",
+"title": "How to get started with ArcGIS for Excel",
+"seconds": 450,
+"date": "2026-08-26",
+"chapters": [
+[
+"1:18",
+"Embedding your web map"
+],
+[
+"2:32",
+"Styling your data"
+],
+[
+"3:50",
+"Selecting and exporting data based on location"
+],
+[
+"4:50",
+"Using the Function Builder"
+]
+]
+},
+{
+"id": "UOIkN8-NpIw",
+"cc": "GB",
+"channel": "ESRIUK1",
+"title": "How to embed ArcGIS web maps into a webpage with iframes",
+"seconds": 299,
+"date": "2026-07-27",
+"chapters": [
+[
+"0:00",
+"Setting up basic html webpage"
+],
+[
+"1:00",
+"Creating and embedding the map iframe"
+],
+[
+"3:17",
+"Adjusting iframe code"
+]
+]
+},
+{
+"id": "vBSsNPX9WJQ",
+"cc": "GB",
+"channel": "ESRIUK1",
+"title": "How to configure a button in ArcGIS QuickCapture",
+"seconds": 408,
+"date": "2026-07-15",
+"chapters": []
+},
+{
+"id": "QRuiiv8Axs8",
+"cc": "GB",
+"channel": "ESRIUK1",
+"title": "How to geotag documents from a SharePoint document library with ArcGIS",
+"seconds": 284,
+"date": "2026-07-15",
+"chapters": []
+},
+{
+"id": "uGkxvCbccP0",
+"cc": "CA",
+"channel": "ESRICanadaTV",
+"title": "Exploring the ArcGIS Online Status dashboard",
+"seconds": 214,
+"date": "2026-11-24",
+"chapters": [
+[
+"0:00",
+"Intro"
+],
+[
+"0:38",
+"Accessing the status dashboard"
+],
+[
+"0:48",
+"Exploring the summary tab"
+],
+[
+"01:18",
+"Analyzing storage credit usage"
+],
+[
+"01:47",
+"Reviewing transaction credits"
+],
+[
+"02:24",
+"Understanding session credits"
+],
+[
+"02:57",
+"Summary"
+]
+]
+},
+{
+"id": "9ZzCXdqS-q0",
+"cc": "CA",
+"channel": "ESRICanadaTV",
+"title": "How to Create a Flood Simulation in ArcGIS Pro",
+"seconds": 193,
+"date": "2024-08-26",
+"chapters": [
+[
+"0:00",
+"Intro"
+],
+[
+"0:13",
+"Define the simulation area of interest"
+],
+[
+"0:48",
+"Create a rainfall scenario for the simulation"
+],
+[
+"1:24",
+"Run the simulation to model water depth and flow"
+],
+[
+"1:45",
+"Add a barrier to mitigate flooding and re-run the simulation"
+],
+[
+"2:18",
+"Compare the simulations without and with the barrier"
+],
+[
+"2:34",
+"Export the simulation as TIF images for further analysis"
+]
+]
+},
+{
+"id": "WZ8lZxDNXaY",
+"cc": "CA",
+"channel": "ESRICanadaTV",
+"title": "Five Quick Tips to Be More Productive Using ArcGIS Pro",
+"seconds": 144,
+"date": "2024-11-14",
+"chapters": [
+[
+"0:00",
+"Intro"
+],
+[
+"0:19",
+"Toggling the Simplified Ribbon"
+],
+[
+"0:37",
+"Managing stacked panes"
+],
+[
+"0:58",
+"Enhanced searching in Application Options, Map Properties an"
+],
+[
+"1:21",
+"Minimizing floating views"
+],
+[
+"1:41",
+"Exporting keyboard shortcuts to a PDF file"
+]
+]
+},
+{
+"id": "IvmaeQhnJVA",
+"cc": "CA",
+"channel": "ESRICanadaTV",
+"title": "How to Make a Thematic Map Series in ArcGIS Pro",
+"seconds": 132,
+"date": "2024-06-10",
+"chapters": [
+[
+"0:00",
+"Intro"
+],
+[
+"0:15",
+"Exploring the data"
+],
+[
+"0:40",
+"Enabling Radio Group Layers"
+],
+[
+"1:01",
+"Creating the Thematic Map Series"
+],
+[
+"1:27",
+"Adding Dynamic text"
+],
+[
+"1:42",
+"Outro"
+]
+]
+},
+{
+"id": "jkvcOnleOOg",
+"cc": "JP",
+"channel": "esrijapan",
+"title": "ArcGIS × Agentic AI 実演デモ｜データ探索・空間分析からWeb GISアプリの実装まで（詳細版）",
+"seconds": 623,
+"date": "2026-12-07",
+"chapters": []
+},
+{
+"id": "YjiAyjfG0UE",
+"cc": "JP",
+"channel": "esrijapan",
+"title": "ArcGIS × Agentic AI 実演デモ｜データ整備から3D Web GISアプリの実装まで",
+"seconds": 174,
+"date": "2026-12-07",
+"chapters": []
+},
+{
+"id": "RbqJ6ZusdCg",
+"cc": "JP",
+"channel": "esrijapan",
+"title": "管理者向けArcGIS Proへの移行～ArcMapユーザーが使い始めるには～",
+"seconds": 987,
+"date": "2025-01-17",
+"chapters": []
+},
+{
+"id": "N2pA-S02FgI",
+"cc": "JP",
+"channel": "esrijapan",
+"title": "建設 DX を推進する ArcGIS Online 活用術 (2024 年 4 月 23 日)",
+"seconds": 3472,
+"date": "2024-12-12",
+"chapters": []
+},
+{
+"id": "HzrbcvvcQ5o",
+"cc": "CR",
+"channel": "GeotecnologiasCR",
+"title": "Webinar Administración de la Tierra y Catastro con ArcGIS",
+"seconds": 3998,
+"date": "2026-12-10",
+"chapters": []
+},
+{
+"id": "19GadRnVbdg",
+"cc": "CR",
+"channel": "GeotecnologiasCR",
+"title": "Master Class con ArcGIS: Construyendo un Visor Catastral para Gobiernos Locales",
+"seconds": 5195,
+"date": "2026-09-30",
+"chapters": []
+},
+{
+"id": "vSYGirtGVrk",
+"cc": "CR",
+"channel": "GeotecnologiasCR",
+"title": "Webinar: ArcGIS en acción optimice las operaciones móviles de su empresa de servicios públicos",
+"seconds": 3823,
+"date": "2026-06-19",
+"chapters": []
+},
+{
+"id": "0McVa1AvcSs",
+"cc": "MY",
+"channel": "EsriMalaysia",
+"title": "Enhancing AEC projects with ArcGIS",
+"seconds": 2067,
+"date": "2025-10-20",
+"chapters": []
+},
+{
+"id": "vDxVQJpIps0",
+"cc": "MY",
+"channel": "EsriMalaysia",
+"title": "Reality mapping An integrated workflow",
+"seconds": 1449,
+"date": "2025-10-20",
+"chapters": []
+},
+{
+"id": "4Q6nrzMH0hs",
+"cc": "MX",
+"channel": "esrimx",
+"title": "ArcGIS Survey123 Assistant",
+"seconds": 185,
+"date": "2025-10-09",
+"chapters": []
+},
+{
+"id": "6zBFhfxNGo8",
+"cc": "PE",
+"channel": "telematicagis",
+"title": "ArcGIS para la liberación de áreas en megaproyectos de infraestructura",
+"seconds": 1276,
+"date": "2026-10-29",
+"chapters": []
+},
+{
+"id": "t4wcERcfz4M",
+"cc": "PE",
+"channel": "telematicagis",
+"title": "Evolución de un Portal GIS hacia una plataforma de análisis geológico 3D basada en ArcGIS Experience",
+"seconds": 1173,
+"date": "2026-10-29",
+"chapters": []
+},
+{
+"id": "zUwlrUNc_4w",
+"cc": "PE",
+"channel": "telematicagis",
+"title": "9. Análisis Imágenes y Teledetección - Mapeo de la Realidad - 3D",
+"seconds": 449,
+"date": "2026-10-19",
+"chapters": []
+},
+{
+"id": "mrbjPN7Mjr0",
+"cc": "PE",
+"channel": "telematicagis",
+"title": "7. Cartografía y Mapas Web Geometría animada: nueva dimensión para visualizar datos geográficos",
+"seconds": 488,
+"date": "2026-10-16",
+"chapters": []
+}
+]
