@@ -67,7 +67,7 @@ export function Analysis() {
         </section>
         <section>
           <h2>{t('الأدوات الأكثر ذكرًا', 'Most mentioned tools')}</h2>
-          <Bars rows={byTool.slice(0, 14).map((x) => [t(x), x.n, `#/map/${x.id}`])} />
+          <Bars rows={byTool.slice(0, 14).map((x) => [t(x), x.n, `#map--${x.id}`])} />
         </section>
       </div>
 

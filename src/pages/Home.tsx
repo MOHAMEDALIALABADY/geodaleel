@@ -14,7 +14,7 @@ export function Home() {
   const [view, setView] = useState<View>('time')
   const go = (text: string) => {
     store.set('query', text)
-    location.hash = '#/solutions'
+    location.hash = '#solutions'
   }
   const withChapters = videos.filter((v) => v.chapters.length)
 
@@ -49,7 +49,7 @@ export function Home() {
       <section>
         <div className="bar">
           <h2>{t('مشكلات يواجهها كل فريق GIS', 'Problems every GIS team meets')}</h2>
-          <a href="#/solutions">{t('كل الحلول', 'All solutions')}</a>
+          <a href="#solutions">{t('كل الحلول', 'All solutions')}</a>
         </div>
         <div className="cards">
           {featured.map((id) => <SolutionCard key={id} s={solutions.find((s) => s.id === id)!} />)}

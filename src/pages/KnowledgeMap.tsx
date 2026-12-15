@@ -42,7 +42,7 @@ export function KnowledgeMap({ id }: { id?: string }) {
       <p className="lead">{t('اختر أداة أو مفهومًا ليصبح مركز الخريطة. الرقم هو عدد الفيديوهات التي تجمعه بالمركز.', 'Pick a tool or concept to make it the centre. The number is how many videos link it to the centre.')}</p>
       <label className="field">
         <span>{t('مركز الخريطة', 'Centre')}</span>
-        <select value={center.id} onChange={(e) => (location.hash = `#/map/${e.target.value}`)}>
+        <select value={center.id} onChange={(e) => (location.hash = `#map--${e.target.value}`)}>
           {(['tool', 'concept'] as const).map((k) => (
             <optgroup key={k} label={k === 'tool' ? t('أدوات', 'Tools') : t('مفاهيم', 'Concepts')}>
               {entities.filter((e) => e.kind === k).map((e) => <option key={e.id} value={e.id}>{t(e)} ({count(e.id)})</option>)}
@@ -60,7 +60,7 @@ export function KnowledgeMap({ id }: { id?: string }) {
             </svg>
             <span className="node center" style={{ left: cx, top: cy }}><b>{t(center)}</b></span>
             {nodes.map((n) => (
-              <a key={n.e.id} href={`#/map/${n.e.id}`} className={`node ${n.e.kind}`} style={{ left: n.x, top: n.y }} onPointerEnter={() => setEdge(n.e.id)} onFocus={() => setEdge(n.e.id)}>
+              <a key={n.e.id} href={`#map--${n.e.id}`} className={`node ${n.e.kind}`} style={{ left: n.x, top: n.y }} onPointerEnter={() => setEdge(n.e.id)} onFocus={() => setEdge(n.e.id)}>
                 <bdi>{t(n.e)}</bdi> <i>{n.n}</i>
               </a>
             ))}

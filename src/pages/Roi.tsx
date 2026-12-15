@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { solutions } from '../content/solutions'
-import { useApp } from '../lib/app'
+import { sandboxed, useApp } from '../lib/app'
 import { pick } from '../lib/data'
 import { parseRoi, roi, type RoiInput } from '../lib/roi'
 import { site } from '../site'
@@ -12,6 +12,7 @@ export function Roi({ id }: { id?: string }) {
   const { t, num } = useApp()
   const [chosen, setChosen] = useState(solutions.some((s) => s.id === id) ? id! : solutions[0].id)
   const [cur, setCur] = useState(site.defaultCurrency)
+  const [plan, setPlan] = useState(false)
   const [raw, setRaw] = useState(empty)
   const s = solutions.find((x) => x.id === chosen)!
   const input = parseRoi(raw)
@@ -76,7 +77,7 @@ export function Roi({ id }: { id?: string }) {
           ) : (
             <p>{t('أكمل الحقول الستة لتظهر النتيجة. اكتب 0 إذا لم توجد تكلفة.', 'Fill in all six fields to see the result. Enter 0 where there is no cost.')}</p>
           )}
-          <button className="btn" onClick={() => print()}>{t('اطبع الخطة أو احفظها PDF', 'Print the plan or save as PDF')}</button>
+          <button className="btn" onClick={() => (sandboxed ? setPlan(!plan) : print())}>{sandboxed ? t('اعرض الخطة', 'Show the plan') : t('اطبع الخطة أو احفظها PDF', 'Print the plan or save as PDF')}</button>
           <details>
             <summary>{t('طريقة الحساب', 'How it is calculated')}</summary>
             <p>{t('الساعات = المهام × (الدقائق الآن − الدقائق بعد) ÷ 60. الصافي الشهري = الساعات × تكلفة الساعة − التشغيل. صافي السنة الأولى = الصافي × 12 − التأسيس. لا يشمل الحساب تحسن الجودة ولا وقت التدريب إلا إذا أضفته للتأسيس.', 'Hours = tasks × (minutes now − minutes after) ÷ 60. Monthly net = hours × hourly cost − running cost. First-year net = monthly net × 12 − setup. Quality gains and training time are not included unless you add training to setup.')}</p>
@@ -84,7 +85,7 @@ export function Roi({ id }: { id?: string }) {
         </div>
       </div>
 
-      <section className="plan" aria-hidden="true">
+      <section className={plan ? 'plan shown' : 'plan'} aria-hidden={!plan}>
         <h1>{t(s.title)}</h1>
         <p>{t(s.summary)}</p>
         <p><b>{t('الأدوات', 'Tools')}:</b> <bdi dir="ltr">{s.tools.join(' → ')}</bdi></p>

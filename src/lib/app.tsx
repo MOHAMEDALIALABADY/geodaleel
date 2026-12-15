@@ -1,6 +1,9 @@
 import { createContext, useContext, useEffect, useState, type ReactNode } from 'react'
 import type { L } from './types'
 
+/** Set for builds shown inside a sandboxed frame, where video embeds, remote images and printing are blocked. */
+export const sandboxed = import.meta.env.VITE_SANDBOXED === '1'
+
 export type Lang = 'ar' | 'en'
 
 interface AppState {
@@ -59,7 +62,7 @@ export function AppProvider({ children }: { children: ReactNode }) {
 
 export function useRoute(): [string, string | undefined] {
   const read = () => {
-    const [page = '', arg] = location.hash.replace(/^#\/?/, '').split('/')
+    const [page = '', arg] = location.hash.slice(1).split('--')
     return [page, arg && decodeURIComponent(arg)] as [string, string | undefined]
   }
   const [route, setRoute] = useState(read)

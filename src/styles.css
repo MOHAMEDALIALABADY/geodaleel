@@ -159,6 +159,10 @@ figcaption { margin-top: 0.7rem; color: var(--soft); font-size: 0.875rem; displa
 .result dd { font-weight: 600; white-space: nowrap; }
 summary { cursor: pointer; }
 .plan { display: none; }
+.plan.shown { display: grid; gap: 0.8rem; background: var(--sheet); border: 1px solid var(--line); border-radius: 10px; padding: 1.5rem; }
+.plan.shown ol { list-style: decimal; padding-inline-start: 1.5rem; }
+.plan.shown :is(td, th) { text-align: start; padding: 0.3rem 0; padding-inline-end: 1.5rem; }
+.thumb { display: grid; place-items: center; height: 72px; border-radius: 6px; background: var(--tint); color: var(--green); font-weight: 600; }
 
 .paths { display: grid; gap: 0.8rem; }
 .path { background: var(--sheet); border: 1px solid var(--line); border-radius: 10px; padding: 0 1.25rem; }

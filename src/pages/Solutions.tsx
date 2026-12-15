@@ -45,10 +45,10 @@ export function Solutions() {
 export function SolutionPage({ id }: { id: string }) {
   const { t } = useApp()
   const s = solutions.find((x) => x.id === id)
-  if (!s) return <div className="empty"><p>{t('هذا الحل غير موجود.', 'This solution does not exist.')}</p><a className="btn" href="#/solutions">{t('كل الحلول', 'All solutions')}</a></div>
+  if (!s) return <div className="empty"><p>{t('هذا الحل غير موجود.', 'This solution does not exist.')}</p><a className="btn" href="#solutions">{t('كل الحلول', 'All solutions')}</a></div>
   return (
     <article className="solution">
-      <p className="crumb"><a href="#/solutions">{t('الحلول', 'Solutions')}</a> / {t(teams[s.team])} / {t(levels[s.level])}</p>
+      <p className="crumb"><a href="#solutions">{t('الحلول', 'Solutions')}</a> / {t(teams[s.team])} / {t(levels[s.level])}</p>
       <h1>{t(s.title)}</h1>
       <p className="lead">{t(s.summary)}</p>
       <Chain tools={s.tools} />
@@ -60,7 +60,7 @@ export function SolutionPage({ id }: { id: string }) {
           <p>{t(s.check)}</p>
           <h3>{t('انتبه', 'Watch out')}</h3>
           <p className="warn">{t(s.caution)}</p>
-          <a className="btn" href={`#/roi/${s.id}`}>{t('احسب العائد وحمّل الخطة', 'Work out the return and get the plan')}</a>
+          <a className="btn" href={`#roi--${s.id}`}>{t('احسب العائد وحمّل الخطة', 'Work out the return and get the plan')}</a>
         </div>
         <div>
           <h2>{t('شروحات لهذا الحل', 'Tutorials for this')}</h2>

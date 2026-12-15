@@ -12,7 +12,7 @@ import { Videos } from './pages/Videos'
 import { site } from './site'
 
 const nav = [
-  ['', 'الرئيسية', 'Home'],
+  ['home', 'الرئيسية', 'Home'],
   ['solutions', 'الحلول', 'Solutions'],
   ['roi', 'حاسبة العائد', 'ROI calculator'],
   ['paths', 'مسارات التعلّم', 'Learning paths'],
@@ -37,13 +37,13 @@ export function App() {
         {t('تخطَّ إلى المحتوى', 'Skip to content')}
       </a>
       <header className="top">
-        <a className="brand" href="#/">
+        <a className="brand" href="#home">
           <img src="./favicon.svg" alt="" width="30" height="30" />
           {t(site.name)}
         </a>
         <nav className="nav" aria-label={t('الأقسام', 'Sections')}>
           {nav.map(([id, ar, en]) => (
-            <a key={id} href={`#/${id}`} aria-current={current[0] === id ? 'page' : undefined}>
+            <a key={id} href={`#${id}`} aria-current={current[0] === id ? 'page' : undefined}>
               {t(ar, en)}
             </a>
           ))}

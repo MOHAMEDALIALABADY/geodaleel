@@ -1,6 +1,6 @@
 import type { Solution } from '../content/solutions'
 import { teams } from '../content/solutions'
-import { useApp } from '../lib/app'
+import { sandboxed, useApp } from '../lib/app'
 import { clock, levels } from '../lib/data'
 import type { Video } from '../lib/types'
 
@@ -8,7 +8,7 @@ export function VideoRow({ video, at, note }: { video: Video; at?: number; note?
   const { open, t } = useApp()
   return (
     <button className="vrow" onClick={() => open(video.id, at)}>
-      <img src={`https://i.ytimg.com/vi/${video.id}/mqdefault.jpg`} alt="" loading="lazy" width="128" height="72" />
+      {sandboxed ? <span className="thumb"><bdi>{clock(video.seconds)}</bdi></span> : <img src={`https://i.ytimg.com/vi/${video.id}/mqdefault.jpg`} alt="" loading="lazy" width="128" height="72" />}
       <span>
         <b dir="auto">{video.title}</b>
         <small>
@@ -32,7 +32,7 @@ export function Chain({ tools }: { tools: string[] }) {
 export function SolutionCard({ s, words }: { s: Solution; words?: string[] }) {
   const { t } = useApp()
   return (
-    <a className="card" href={`#/solutions/${s.id}`}>
+    <a className="card" href={`#solutions--${s.id}`}>
       <small>{t(teams[s.team])} · {t(levels[s.level])}</small>
       <h3>{t(s.title)}</h3>
       <p>{t(s.summary)}</p>
