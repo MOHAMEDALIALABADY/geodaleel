@@ -2,6 +2,7 @@ import { useState } from 'react'
 import { ExpertCards } from './Expert'
 import { ProblemSearch, SolutionCard } from '../components/bits'
 import { Terrain, ViewSwitch, type View } from '../components/Terrain'
+import { firms } from '../content/firms'
 import { paths } from '../content/paths'
 import { solutions } from '../content/solutions'
 import { store, useApp } from '../lib/app'
@@ -55,6 +56,14 @@ export function Home() {
         <div className="cards">
           {featured.map((id) => <SolutionCard key={id} s={solutions.find((s) => s.id === id)!} />)}
         </div>
+      </section>
+
+      <section>
+        <div className="bar">
+          <h2>{t('كيف تعمل الشركات الكبرى', 'How the big firms work')}</h2>
+          <a href="#firms">{t('المسارات وأين تجدها', 'Workflows and where to find them')}</a>
+        </div>
+        <div className="chips parts">{firms.map((f) => <a key={f.id} href={`#firms--${f.id}`}>{f.name}</a>)}</div>
       </section>
 
       <section>

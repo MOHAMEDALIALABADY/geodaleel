@@ -249,6 +249,30 @@ legend small { display: block; font-weight: 400; }
 .err { fill: var(--green); }
 .mean { fill: var(--road); stroke: var(--sheet); stroke-width: 1.5; }
 
+.block { margin-top: 4rem; }
+.flow + .flow { margin-top: 2.5rem; }
+.plain li { padding: 0.2rem 0; }
+.solution h3 { margin-top: 1.6rem; }
+.sources li { display: grid; grid-template-columns: 2.2rem 1fr; padding: 0.5rem 0; overflow-wrap: anywhere; }
+.narrow { max-width: 62ch; }
+.scroll { position: relative; overflow-x: auto; margin: 1rem 0; }
+.matrix { border-collapse: collapse; width: 100%; min-width: 760px; background: var(--sheet); }
+.matrix th, .matrix td { border: 1px solid var(--line); padding: 0.6rem 0.7rem; text-align: center; }
+.matrix tr > :first-child { text-align: start; white-space: nowrap; font-weight: 600; }
+.yes { display: inline-block; width: 14px; height: 14px; border-radius: 50%; background: var(--green); }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.pickers { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 1rem; max-width: 720px; }
+.places { margin: 1.5rem 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 460px), 1fr)); gap: 0 2.5rem; }
+.places li, .notes-list li { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: 1rem 0; border-top: 1px solid var(--line); }
+.places h3 { margin: 0; }
+.note-form { max-width: 720px; justify-items: start; }
+.note-form > * { width: 100%; }
+.note-form > .btn { width: auto; }
+.prose { font-family: var(--body); }
+.notes-list { margin: 1.5rem 0 1rem; max-width: 720px; }
+.notes-list p { white-space: pre-wrap; overflow-wrap: anywhere; }
+.notes-list li > div { min-width: 0; }
+
 @media (max-width: 1060px) {
   .top { flex-wrap: wrap; gap: 0 1rem; padding-top: 0.7rem; }
   .brand { flex: 1; }

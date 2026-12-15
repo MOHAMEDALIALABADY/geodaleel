@@ -2325,6 +2325,321 @@
    "seconds": 250,
    "views": 5221,
    "chapters": []
+  },
+  "TO_7hgwYgnk": {
+   "title": "How an integrated GIS and BIM approach is making digital transformation possible for Parsons",
+   "channel": "Esri Australia",
+   "published": "2025-03-09",
+   "seconds": 140,
+   "views": 185,
+   "chapters": []
+  },
+  "IVo9R0ZiBj4": {
+   "title": "Caledonia Water Alliance- GIS Digitally transforms delivery of Infrastructure Framework- AECOM- SC22",
+   "channel": "Esri UK",
+   "published": "2023-08-11",
+   "seconds": 1041,
+   "views": 70,
+   "chapters": []
+  },
+  "P44JUN7bePk": {
+   "title": "ArcGIS GeoBIM EGIS Marseille",
+   "channel": "Lionel Henry",
+   "published": "2023-03-31",
+   "seconds": 553,
+   "views": 108,
+   "chapters": []
+  },
+  "Xboi5UU5_vQ": {
+   "title": "Autodesk + Esri: Build GeoBIM Workflows with APS Step-by-Step",
+   "channel": "Autodesk Developer",
+   "published": "2026-04-15",
+   "seconds": 2010,
+   "views": 782,
+   "chapters": []
+  },
+  "RSjnx8BbwmE": {
+   "title": "ArcGIS GeoBIM Webinar - 26th April 2022",
+   "channel": "Esri UK",
+   "published": "2024-01-26",
+   "seconds": 2629,
+   "views": 1377,
+   "chapters": []
+  },
+  "5Yxgiq6fIFo": {
+   "title": "Introducing ArcGIS GeoBIM",
+   "channel": "ArcGIS",
+   "published": "2021-10-04",
+   "seconds": 216,
+   "views": 38665,
+   "chapters": []
+  },
+  "cGi7CVhiQhE": {
+   "title": "Discover the Capabilities of ArcGIS GeoBIM Application",
+   "channel": "Esri Canada",
+   "published": "2022-04-11",
+   "seconds": 432,
+   "views": 6672,
+   "chapters": []
+  },
+  "SwxLPa7bnVU": {
+   "title": "Create ArcGIS GeoBIM Apps",
+   "channel": "Esri Canada",
+   "published": "2022-04-22",
+   "seconds": 362,
+   "views": 4989,
+   "chapters": []
+  },
+  "ZnrEuazSS9M": {
+   "title": "[SgGeoFest 2021] Applying GIS in Engineering Projects: Mott MacDonald’s Case Studies",
+   "channel": "GeoWorks SLA",
+   "published": "2021-09-13",
+   "seconds": 3145,
+   "views": 55,
+   "chapters": []
+  },
+  "Z9-zAYTL9B0": {
+   "title": "3. RTC Spotlights 2024 - WSP: GIS – The Foundation for All AEC Projects",
+   "channel": "RealTime Community",
+   "published": "2024-12-19",
+   "seconds": 330,
+   "views": 18,
+   "chapters": []
+  },
+  "NQD78NY9F1U": {
+   "title": "GIS for Architecture, Engineering, and Construction",
+   "channel": "Esri",
+   "published": "2025-01-31",
+   "seconds": 179,
+   "views": 5219,
+   "chapters": []
+  },
+  "gq2Ntp9I4zA": {
+   "title": "CAD / GIS Integration and Workflows",
+   "channel": "Esri Industries",
+   "published": "2018-10-31",
+   "seconds": 3987,
+   "views": 4265,
+   "chapters": []
+  },
+  "N018PaL94h8": {
+   "title": "Diving into the Latest GIS Capabilities for Infrastructure Management",
+   "channel": "Esri Industries",
+   "published": "2021-04-23",
+   "seconds": 3172,
+   "views": 3021,
+   "chapters": []
+  },
+  "_iI6wlA0_JA": {
+   "title": "Automation Techniques: Using ArcGIS for Workflow and Process Automation | #EsriDevTech2026",
+   "channel": "Esri Developers",
+   "published": "2026-11-06",
+   "seconds": 3365,
+   "views": 524,
+   "chapters": [
+    [
+     0,
+     "Intro & agenda"
+    ],
+    [
+     73,
+     "Why automation matters in a modern GIS"
+    ],
+    [
+     236,
+     "Automation tools & patterns in ArcGIS"
+    ],
+    [
+     369,
+     "Feature service webhooks & Notebook Server automation"
+    ],
+    [
+     532,
+     "ArcGIS Workflow Manager overview & architecture"
+    ],
+    [
+     715,
+     "Configuring Workflow Manager webhook receivers & web requests"
+    ],
+    [
+     977,
+     "Using Arcade, auto-assignment, versioning & data quality"
+    ],
+    [
+     1280,
+     "Demo: Notebook Server webhook receiver"
+    ],
+    [
+     1914,
+     "Demo: Workflow Manager webhook & Field Maps task automation"
+    ],
+    [
+     2563,
+     "Key considerations, limits & resources"
+    ],
+    [
+     2890,
+     "Q&A"
+    ]
+   ]
+  },
+  "FeycG9Zwe3Y": {
+   "title": "ISO 19650 Explained: How Autodesk Construction Cloud Supports Common Data Environments",
+   "channel": "Baker Baynes (Pty) Ltd",
+   "published": "2025-09-22",
+   "seconds": 3176,
+   "views": 959,
+   "chapters": []
+  },
+  "v6NF0i8ZUAs": {
+   "title": "Common Data Environment (CDE) in the ISO 19650 World: 12d Synergy",
+   "channel": "12d Synergy",
+   "published": "2022-02-14",
+   "seconds": 1369,
+   "views": 4688,
+   "chapters": []
+  },
+  "BNIIeABrGrs": {
+   "title": "What is a CDE? | ISO 19650 Common Data Environment Explained",
+   "channel": "BIMViktor",
+   "published": "2026-06-05",
+   "seconds": 176,
+   "views": 629,
+   "chapters": []
+  },
+  "pXn2GTFm9bk": {
+   "title": "الـ GIS مش مجرد Software | ليه بقى مطلوب من المطورين؟ وهل ربطه بالـ BIM هيوفر ملايين؟",
+   "channel": "Constra",
+   "published": "2026-10-31",
+   "seconds": 6141,
+   "views": 9612,
+   "chapters": [
+    [
+     0,
+     "promo"
+    ],
+    [
+     78,
+     "المقدمة"
+    ],
+    [
+     132,
+     "إيه هو الـ GIS ؟"
+    ],
+    [
+     586,
+     "بنجيب الخريطة منين؟"
+    ],
+    [
+     979,
+     "نظام الـ Mobile Mapping System"
+    ],
+    [
+     1470,
+     "هل الـ GIS هو esri؟"
+    ],
+    [
+     1666,
+     "مين يحتاج الـ GIS في مشروعه؟"
+    ],
+    [
+     1931,
+     "الـ GIS هو خطوة أولى للـ Facility Management"
+    ],
+    [
+     2217,
+     "متى يبدأ دخول الـ GIS في المشروع؟"
+    ],
+    [
+     2522,
+     "هل الـ GIS يوفّر فلوس؟"
+    ],
+    [
+     2892,
+     "GIS Scoop في العقود"
+    ],
+    [
+     3117,
+     "إيه هو الـ Laser Scanning؟"
+    ],
+    [
+     3463,
+     "أنواع الـ Laser Scanning"
+    ],
+    [
+     3939,
+     "بنعمل model زي الحقيقة مش زي الـ Design"
+    ],
+    [
+     4293,
+     "هل الـ Point Cloud لها وسيلة للتعامل معها؟"
+    ],
+    [
+     4432,
+     "إزاي تقارن بين العروض الفنية للشركات ؟"
+    ],
+    [
+     4858,
+     "إزاي نتأكد أنه الـ BIM model مطابق للـ point cloud؟"
+    ],
+    [
+     5157,
+     "هل الـ Digital Twin حقيقة ؟"
+    ],
+    [
+     5375,
+     "الـ AI في مجال GIS"
+    ],
+    [
+     5571,
+     "تأسيس Geo Pro ومستقبلها"
+    ],
+    [
+     5899,
+     "نصيحة المهندس إيهاب لدخول مجال GIS"
+    ],
+    [
+     6072,
+     "الخاتمة"
+    ]
+   ]
+  },
+  "nlhktF5zj6c": {
+   "title": "Geospatial Digital Twins Are Reshaping Construction",
+   "channel": "Esri",
+   "published": "2026-03-10",
+   "seconds": 471,
+   "views": 17322,
+   "chapters": [
+    [
+     0,
+     "Introduction"
+    ],
+    [
+     40,
+     "PortCoast and Esri GIS"
+    ],
+    [
+     65,
+     "Reality Capture: Drones, LiDAR, and Unmanned Vessels"
+    ],
+    [
+     110,
+     "A Living Model: Real-Time Port Monitoring"
+    ],
+    [
+     150,
+     "Learning from Accidents and Reducing Emissions"
+    ],
+    [
+     210,
+     "Planning for 2050: What-If Scenarios"
+    ],
+    [
+     250,
+     "The Future: GeoAI and Predictive Digital Twins"
+    ]
+   ]
   }
  }
 }

@@ -4,6 +4,7 @@ import { useApp, useRoute } from './lib/app'
 import { index } from './lib/data'
 import { Analysis } from './pages/Analysis'
 import { Expert } from './pages/Expert'
+import { Firms } from './pages/Firms'
 import { Home } from './pages/Home'
 import { KnowledgeMap } from './pages/KnowledgeMap'
 import { Paths } from './pages/Paths'
@@ -16,6 +17,7 @@ const nav = [
   ['home', 'الرئيسية', 'Home'],
   ['solutions', 'الحلول', 'Solutions'],
   ['expert', 'ركن الخبير', 'Expert corner'],
+  ['firms', 'الشركات', 'Firms'],
   ['roi', 'حاسبة العائد', 'ROI calculator'],
   ['paths', 'مسارات التعلّم', 'Learning paths'],
   ['videos', 'الفيديوهات', 'Videos'],
@@ -57,6 +59,7 @@ export function App() {
       <main id="main" tabIndex={-1}>
         {page === 'solutions' ? arg ? <SolutionPage key={arg} id={arg} /> : <Solutions />
           : page === 'expert' ? <Expert id={arg} />
+          : page === 'firms' ? <Firms key={arg} id={arg} />
           : page === 'roi' ? <Roi key={arg} id={arg} />
           : page === 'paths' ? <Paths />
           : page === 'videos' ? <Videos />

@@ -16,7 +16,8 @@
     {"id": "integration", "ar": "تكامل البيانات", "en": "Integration"},
     {"id": "realtime", "ar": "البيانات اللحظية", "en": "Real-time"},
     {"id": "enterprise", "ar": "إدارة Enterprise", "en": "Enterprise admin"},
-    {"id": "opensource", "ar": "المصادر المفتوحة", "en": "Open source"}
+    {"id": "opensource", "ar": "المصادر المفتوحة", "en": "Open source"},
+    {"id": "firms", "ar": "شركات الهندسة", "en": "Engineering firms"}
   ],
   "entities": [
     {"id": "pro", "kind": "tool", "ar": "ArcGIS Pro", "en": "ArcGIS Pro", "match": "arcgis ?pro"},
@@ -78,6 +79,10 @@
     {"id": "utilitynetwork", "kind": "tool", "ar": "Utility Network", "en": "Utility Network", "match": "utility network"},
     {"id": "hydrology", "kind": "concept", "ar": "الهيدرولوجيا والفيضانات", "en": "Hydrology & floods", "match": "hydrolog|watershed|flood|الهيدرولوجي"},
     {"id": "suitability", "kind": "concept", "ar": "تحليل الملاءمة", "en": "Suitability analysis", "match": "suitability|weighted overlay|الملاءمة"},
-    {"id": "change", "kind": "concept", "ar": "كشف التغير", "en": "Change detection", "match": "change detection"}
+    {"id": "change", "kind": "concept", "ar": "كشف التغير", "en": "Change detection", "match": "change detection"},
+    {"id": "geobim", "kind": "tool", "ar": "ArcGIS GeoBIM", "en": "ArcGIS GeoBIM", "match": "geobim"},
+    {"id": "cde", "kind": "concept", "ar": "بيئة البيانات المشتركة CDE", "en": "Common data environment", "match": "common data environment|\\bcde\\b"},
+    {"id": "aec", "kind": "concept", "ar": "GIS في شركات الهندسة", "en": "GIS in engineering firms", "match": "\\baec\\b|aecom|\\begis\\b|parsons|mott macdonald|architecture, engineering|infrastructure management"},
+    {"id": "twin", "kind": "concept", "ar": "التوأم الرقمي", "en": "Digital twin", "match": "digital twin"}
   ]
 }
