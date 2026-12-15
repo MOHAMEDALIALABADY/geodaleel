@@ -273,6 +273,20 @@ legend small { display: block; font-weight: 400; }
 .notes-list p { white-space: pre-wrap; overflow-wrap: anywhere; }
 .notes-list li > div { min-width: 0; }
 
+.parts button { background: var(--sheet); border: 1px solid var(--line); border-radius: 8px; padding: 0.4rem 0.95rem; }
+.parts button:hover { border-color: var(--green); }
+.ways { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr)); gap: 1.5rem 2rem; margin-top: 1.2rem; }
+.ways li { border-top: 2px solid var(--contour); padding-top: 0.8rem; display: grid; gap: 0.5rem; align-content: start; }
+.prompt { white-space: pre-wrap; overflow-wrap: anywhere; font: inherit; margin: 0; width: 100%; background: var(--paper); border-radius: 8px; padding: 1rem; }
+.gate { border-radius: 8px; padding: 1rem 1.2rem; font-weight: 600; border: 2px solid; }
+.gate.go { border-color: var(--green); }
+.gate.care { border-color: var(--contour); }
+.gate.stop { border-color: var(--road); color: var(--road); }
+.people { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); gap: 0 2.5rem; margin: 1.5rem 0; }
+.people li { border-top: 1px solid var(--line); padding: 1.1rem 0; overflow-wrap: anywhere; }
+.rows li { border-top: 1px solid var(--line); padding: 0.9rem 0; max-width: 80ch; }
+.q { margin-inline-end: 1rem; display: inline-block; }
+
 @media (max-width: 1060px) {
   .top { flex-wrap: wrap; gap: 0 1rem; padding-top: 0.7rem; }
   .brand { flex: 1; }

@@ -2640,6 +2640,631 @@
      "The Future: GeoAI and Predictive Digital Twins"
     ]
    ]
+  },
+  "FW_bp1TvIFA": {
+   "title": "I Gave Claude AI Full Control of QGIS (Here’s What Happened)",
+   "channel": "Matt Forrest",
+   "published": "2026-03-06",
+   "seconds": 1006,
+   "views": 62555,
+   "chapters": [
+    [
+     0,
+     "Giving Claude AI Control of QGIS"
+    ],
+    [
+     64,
+     "Installing the QGIS MCP Server"
+    ],
+    [
+     176,
+     "Connecting Claude Desktop to Your Maps"
+    ],
+    [
+     372,
+     "The First AI Prompt (Does it work?)"
+    ],
+    [
+     506,
+     "Making the AI Write Custom Map Symbology"
+    ],
+    [
+     702,
+     "Running Raster Geoprocessing with Prompts"
+    ],
+    [
+     831,
+     "The REAL Way You Should Be Using AI in GIS"
+    ]
+   ]
+  },
+  "r-hPfRtgo2U": {
+   "title": "QGIS and AI: Automating Spatial Analysis using AI Agents and MCP Server - Advanced QGIS",
+   "channel": "Spatial Thoughts",
+   "published": "2026-09-29",
+   "seconds": 3253,
+   "views": 7351,
+   "chapters": [
+    [
+     3,
+     "Overview of AI Tools in QGIS"
+    ],
+    [
+     636,
+     "Using QGIS MCP"
+    ],
+    [
+     1373,
+     "Setup Project Instructions (CLAUDE.md)"
+    ],
+    [
+     1654,
+     "Batch Processing with Agents"
+    ],
+    [
+     1933,
+     "Building Models with Agents"
+    ],
+    [
+     2616,
+     "Case Study: Maritime Piracy Hotspots"
+    ],
+    [
+     3158,
+     "Learning Resources"
+    ]
+   ]
+  },
+  "y3i825A9IDw": {
+   "title": "001 How to Install and Use QGIS MCP with Claude Desktop",
+   "channel": "Belal Mahmoud",
+   "published": "2026-07-16",
+   "seconds": 1521,
+   "views": 807,
+   "chapters": []
+  },
+  "0HzMuPk40uA": {
+   "title": "002 Connect Claude Desktop to ArcGIS Pro with MCP",
+   "channel": "Belal Mahmoud",
+   "published": "2026-07-17",
+   "seconds": 836,
+   "views": 1910,
+   "chapters": []
+  },
+  "oVD4eBb2TBI": {
+   "title": "003 ArcGIS Pro MCP Server | Let AI Agents Run Your GIS Workflows",
+   "channel": "Belal Mahmoud",
+   "published": "2026-11-21",
+   "seconds": 1135,
+   "views": 522,
+   "chapters": []
+  },
+  "D_mJJNGby_Q": {
+   "title": "004 Fixing the Claude Desktop and ArcGIS Pro Connection",
+   "channel": "Belal Mahmoud",
+   "published": "2026-11-22",
+   "seconds": 289,
+   "views": 281,
+   "chapters": []
+  },
+  "EUl8v3A0F6Q": {
+   "title": "ربط QGIS بـ Claude Desktop ||الذكاء الاصطناعي في الGIS",
+   "channel": "maher hassan",
+   "published": "2026-10-28",
+   "seconds": 1856,
+   "views": 1383,
+   "chapters": [
+    [
+     0,
+     "مقدمة وأهمية تعلم الأساسيات"
+    ],
+    [
+     73,
+     "استعراض دليل الربط ومفاهيم بروتوكول MCP"
+    ],
+    [
+     196,
+     "شرح المصطلحات التقنية الأساسية"
+    ],
+    [
+     710,
+     "المتطلبات الأساسية للنظام"
+    ],
+    [
+     802,
+     "تثبيت أداة uv وضبط متغيرات البيئة (Environment Variables)"
+    ],
+    [
+     1070,
+     "تحميل مستودع المشروع (QGIS MCP)"
+    ],
+    [
+     1178,
+     "تثبيت إضافة MCP Server داخل QGIS"
+    ],
+    [
+     1220,
+     "تهيئة ملف الإعدادات (claude_desktop_config.json)"
+    ],
+    [
+     1440,
+     "اختبار الاتصال وتنفيذ أوامر تحليلية على البيانات"
+    ],
+    [
+     1615,
+     "تصنيف البيانات وتعديل الترجمات العربية"
+    ],
+    [
+     1770,
+     "حل مشكلة توقف الاتصال وبرامج الحماية"
+    ]
+   ]
+  },
+  "XMQFL5D42oo": {
+   "title": "#خرائط_الذكاء_الاصطناعى هل تواكب التطور؟ دمج الذكاء الاصطناعي في ArcGIS Pro",
+   "channel": "maher hassan",
+   "published": "2026-11-25",
+   "seconds": 1593,
+   "views": 554,
+   "chapters": [
+    [
+     0,
+     "مقدمة عن دمج الذكاء الاصطناعي مع ArcGIS Pro عبر MCP"
+    ],
+    [
+     97,
+     "استعراض طبقات الخريطة ونظام الإحداثيات وعدد السجلات"
+    ],
+    [
+     200,
+     "فحص جودة البيانات (QC) والتحقق من سلامة الهندسة والتكرارات"
+    ],
+    [
+     415,
+     "إضافة حقل مخصص وتحديد السجلات التي تحتاج مراجعة"
+    ],
+    [
+     625,
+     "تحميل مباني OSM ومقارنتها بنطاق العمل (AOI)"
+    ],
+    [
+     1005,
+     "ضبط ومحاذاة الطبقات يدوياً (Move & Alignment)"
+    ],
+    [
+     1235,
+     "تحويل نظام الإحداثيات إلى WGS 84 UTM Zone 38N"
+    ],
+    [
+     1460,
+     "التحقق النهائي من تطابق الطبقات وخاتمة الفيديو"
+    ]
+   ]
+  },
+  "EAH3evAH53Y": {
+   "title": "Claude Code Runs ArcGIS Pro: an arcpy Workflow, Start to Finish",
+   "channel": "All Things Spatial",
+   "published": "2026-11-20",
+   "seconds": 282,
+   "views": 260,
+   "chapters": [
+    [
+     0,
+     "Claude Code's low-ground map of Lyons"
+    ],
+    [
+     35,
+     "The job: low ground from a USGS DEM"
+    ],
+    [
+     55,
+     "What a Python toolbox is"
+    ],
+    [
+     79,
+     "Run the toolbox in ArcGIS Pro"
+    ],
+    [
+     118,
+     "Band areas and the FEMA check"
+    ],
+    [
+     154,
+     "What the agent got wrong"
+    ],
+    [
+     182,
+     "How each error was caught"
+    ],
+    [
+     223,
+     "Run it headless with propy"
+    ]
+   ]
+  },
+  "LGiiIwPs6o4": {
+   "title": "How I built a GIS app with Claude Code",
+   "channel": "James Hayes",
+   "published": "2026-05-24",
+   "seconds": 950,
+   "views": 3198,
+   "chapters": []
+  },
+  "7rPwJMauvTc": {
+   "title": "Claude writes all my GIS SQL",
+   "channel": "Vladi makes maps",
+   "published": "2026-09-09",
+   "seconds": 357,
+   "views": 910,
+   "chapters": []
+  },
+  "TkOUzVZa-2U": {
+   "title": "I Replaced 5 Hours of GIS Work With These AI Prompts",
+   "channel": "Matt Forrest",
+   "published": "2026-04-27",
+   "seconds": 504,
+   "views": 4259,
+   "chapters": [
+    [
+     0,
+     "The Workflow Crashes That Eat Your Week"
+    ],
+    [
+     31,
+     "Fix 1: The Dirty Data Cleaner"
+    ],
+    [
+     138,
+     "Fix 2: The Documentation Black Hole"
+    ],
+    [
+     220,
+     "Fix 3: Decoding GDAL Errors"
+    ],
+    [
+     300,
+     "Why You Still Need to Learn the Core"
+    ],
+    [
+     348,
+     "Fix 4: Projection Mismatches"
+    ],
+    [
+     418,
+     "Bonus: Format Conversion With GDAL"
+    ],
+    [
+     468,
+     "What AI Can't Replace (And What's Next)"
+    ]
+   ]
+  },
+  "IPKOx66fogE": {
+   "title": "Don't Give AI Your Data: How I (Actually) Use Claude Code for Data Analysis",
+   "channel": "Thu Vu",
+   "published": "2026-11-05",
+   "seconds": 1033,
+   "views": 266755,
+   "chapters": [
+    [
+     0,
+     "Intro: Why uploading your data to AI is risky"
+    ],
+    [
+     41,
+     "The problem: Confidential data"
+    ],
+    [
+     90,
+     "The solution: Synthetic data proxy"
+    ],
+    [
+     171,
+     "Step 1: Create synthetic data locally (SDV)"
+    ],
+    [
+     302,
+     "Detecting metadata"
+    ],
+    [
+     387,
+     "Generating synthetic data"
+    ],
+    [
+     498,
+     "Pro tip: Data minimization"
+    ],
+    [
+     552,
+     "Step 2: Prompt Claude Code in the cloud"
+    ],
+    [
+     747,
+     "Step 3: Review the dashboard & Jupyter notebook"
+    ],
+    [
+     913,
+     "Step 4: Run code on real data"
+    ],
+    [
+     1005,
+     "Outro"
+    ]
+   ]
+  },
+  "UtxbwnmRN5A": {
+   "title": "Georeference & Digitise Maps with Claude AI",
+   "channel": "Made 4 Geek",
+   "published": "2026-10-25",
+   "seconds": 239,
+   "views": 4092,
+   "chapters": []
+  },
+  "J4d9A938HBw": {
+   "title": "Understanding MCP & A2A--A Primer for GIS Practitioners | #EsriDevTech2026",
+   "channel": "Esri Developers",
+   "published": "2026-09-02",
+   "seconds": 2544,
+   "views": 1208,
+   "chapters": [
+    [
+     0,
+     "Intro"
+    ],
+    [
+     97,
+     "Agenda"
+    ],
+    [
+     128,
+     "Introduction to MCP"
+    ],
+    [
+     243,
+     "Creating tools: What makes a good tool?"
+    ],
+    [
+     401,
+     "Consuming tools: Demos of Claude and Goose"
+    ],
+    [
+     788,
+     "But why use MCP? I can just write the tools in CoPilot, etc."
+    ],
+    [
+     886,
+     "Using MCP with an AI agent (agentic framework integration)"
+    ],
+    [
+     967,
+     "Demo of MCP clients"
+    ],
+    [
+     1188,
+     "Introduction to A2A"
+    ],
+    [
+     1327,
+     "Demo of agent communication"
+    ],
+    [
+     1768,
+     "A2A specification"
+    ],
+    [
+     2230,
+     "A2A in a GIS ecosystem"
+    ],
+    [
+     2275,
+     "How to sign up for the MCP beta programs"
+    ],
+    [
+     2316,
+     "Questions"
+    ]
+   ]
+  },
+  "TIDauoYWxNU": {
+   "title": "Introducing the ArcGIS Agentic Developer Toolkit",
+   "channel": "Esri Developers",
+   "published": "2026-12-10",
+   "seconds": 2975,
+   "views": 4109,
+   "chapters": [
+    [
+     0,
+     "Countdown"
+    ],
+    [
+     28,
+     "Introductions"
+    ],
+    [
+     164,
+     "ArcGIS Agentic Developer Toolkit Intro"
+    ],
+    [
+     389,
+     "ArcGIS MCP for ArcGIS Location Services"
+    ],
+    [
+     597,
+     "ArcGIS MCP for ArcGIS Enterprise and ArcGIS Location Service…"
+    ],
+    [
+     883,
+     "ArcGIS Agentic Developer Toolkit Install and Setup"
+    ],
+    [
+     1502,
+     "Ask, Plan, Code with the Toolkit"
+    ],
+    [
+     2069,
+     "ArcGIS Maps SDK for JavaScript Demo"
+    ],
+    [
+     2467,
+     "ArcGIS Maps SDK for Native Apps"
+    ],
+    [
+     2918,
+     "Wrap-Up"
+    ]
+   ]
+  },
+  "CwLe0BCVqlc": {
+   "title": "Geospatial AI in ArcGIS | What's New in 2026",
+   "channel": "ArcGIS",
+   "published": "2026-08-04",
+   "seconds": 1264,
+   "views": 13393,
+   "chapters": [
+    [
+     0,
+     "Geospatial AI in ArcGIS"
+    ],
+    [
+     47,
+     "ArcGIS AI Assistants Demo"
+    ],
+    [
+     583,
+     "GoVLM Foundation Model for Geospatial Imagery"
+    ],
+    [
+     757,
+     "AI Agents and Conversational GIS"
+    ],
+    [
+     976,
+     "Why AI Needs GIS"
+    ],
+    [
+     1065,
+     "Microsoft 365 Copilot Connected to ArcGIS"
+    ],
+    [
+     1244,
+     "What's Next for GeoAI"
+    ]
+   ]
+  },
+  "PMEZaW71YSA": {
+   "title": "Review of the QGIS GeoAI plugin",
+   "channel": "Hans van der Kwast",
+   "published": "2025-12-21",
+   "seconds": 644,
+   "views": 10405,
+   "chapters": [
+    [
+     0,
+     "Introduction"
+    ],
+    [
+     27,
+     "Installation instructions for Windows users"
+    ],
+    [
+     298,
+     "Download Aerial Photographs for the Netherlands"
+    ],
+    [
+     317,
+     "Review of the GeoAI plugin"
+    ]
+   ]
+  },
+  "CxEw6ClhAbM": {
+   "title": "AI and Automation for GIS: AI Assistant, MCP Agents, Python and R | NGIS 2026 Workshop (8/8)",
+   "channel": "Open Geospatial Solutions",
+   "published": "2026-11-22",
+   "seconds": 1627,
+   "views": 3747,
+   "chapters": []
+  },
+  "baG36LB0Ll4": {
+   "title": "Can AI Write Complex Google Earth Engine Code? (Tested)",
+   "channel": "GeoDev",
+   "published": "2026-09-28",
+   "seconds": 1282,
+   "views": 1190,
+   "chapters": [
+    [
+     0,
+     "Intro & Setting up the GEE AI Assistant"
+    ],
+    [
+     73,
+     "Task 1: Sentinel-2 NDVI & Cloud Masking"
+    ],
+    [
+     350,
+     "Task 2: Landsat 9 Pan-Sharpening & Swipe UI"
+    ],
+    [
+     687,
+     "Task 3: 4-Class LULC Threshold Mapping"
+    ],
+    [
+     923,
+     "Task 4: Urban Heat Island (UHI) Time-Series Analysis"
+    ],
+    [
+     1158,
+     "Standalone Gemini vs. In-Editor GEE AI & Final Verdict"
+    ]
+   ]
+  },
+  "autOge1Zu0Q": {
+   "title": "AI Is Reshaping GIS Careers (Here's How to Stay Ahead)",
+   "channel": "Matt Forrest",
+   "published": "2026-04-03",
+   "seconds": 416,
+   "views": 9815,
+   "chapters": [
+    [
+     0,
+     "The Article That Went Viral"
+    ],
+    [
+     40,
+     "AI Coding Tools Are Changing Everything"
+    ],
+    [
+     111,
+     "What I'm Seeing in Geospatial Right Now"
+    ],
+    [
+     150,
+     "Step 1: Understand the Landscape"
+    ],
+    [
+     169,
+     "Step 2: Start Learning the Tools"
+    ],
+    [
+     198,
+     "Step 3: Architect Projects, Don't Just Prompt"
+    ],
+    [
+     249,
+     "Step 4: Broaden Your Skill Set"
+    ],
+    [
+     283,
+     "Advice for Recent Grads and Early-Career Pros"
+    ],
+    [
+     351,
+     "Will AI Actually Wipe Out GIS Jobs?"
+    ],
+    [
+     402,
+     "Wrap Up"
+    ]
+   ]
   }
  }
 }

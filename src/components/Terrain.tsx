@@ -52,19 +52,18 @@ export function Terrain({ view }: { view: View }) {
     [view, plot, label, rtl, row],
   )
 
-  const contours = useMemo(
-    () =>
-      plot > 0
-        ? contourDensity<(typeof points)[number]>()
-            .x((p) => p.x)
-            .y((p) => p.y)
-            .size([width, height])
-            .cellSize(4)
-            .bandwidth(narrow ? 15 : 22)
-            .thresholds(9)(points)
-        : [],
-    [points, width, height, plot, narrow],
-  )
+  const contours = useMemo(() => {
+    if (plot <= 0) return []
+    const density = contourDensity<(typeof points)[number]>()
+      .x((p) => p.x)
+      .y((p) => p.y)
+      .size([width, height])
+      .cellSize(4)
+      .bandwidth(narrow ? 15 : 22)
+    // Levels are closer together at the low end, so one very dense topic does not flatten the rest.
+    const { max } = density.contours(points) as unknown as { max: number }
+    return density.thresholds(Array.from({ length: 11 }, (_, i) => max * ((i + 1) / 12) ** 1.9))(points)
+  }, [points, width, height, plot, narrow])
 
   const ticks: [number, string][] =
     view === 'time'

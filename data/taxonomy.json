@@ -17,7 +17,8 @@
     {"id": "realtime", "ar": "البيانات اللحظية", "en": "Real-time"},
     {"id": "enterprise", "ar": "إدارة Enterprise", "en": "Enterprise admin"},
     {"id": "opensource", "ar": "المصادر المفتوحة", "en": "Open source"},
-    {"id": "firms", "ar": "شركات الهندسة", "en": "Engineering firms"}
+    {"id": "firms", "ar": "شركات الهندسة", "en": "Engineering firms"},
+    {"id": "ai", "ar": "الذكاء الاصطناعي", "en": "AI assistants"}
   ],
   "entities": [
     {"id": "pro", "kind": "tool", "ar": "ArcGIS Pro", "en": "ArcGIS Pro", "match": "arcgis ?pro"},
@@ -83,6 +84,9 @@
     {"id": "geobim", "kind": "tool", "ar": "ArcGIS GeoBIM", "en": "ArcGIS GeoBIM", "match": "geobim"},
     {"id": "cde", "kind": "concept", "ar": "بيئة البيانات المشتركة CDE", "en": "Common data environment", "match": "common data environment|\\bcde\\b"},
     {"id": "aec", "kind": "concept", "ar": "GIS في شركات الهندسة", "en": "GIS in engineering firms", "match": "\\baec\\b|aecom|\\begis\\b|parsons|mott macdonald|architecture, engineering|infrastructure management"},
-    {"id": "twin", "kind": "concept", "ar": "التوأم الرقمي", "en": "Digital twin", "match": "digital twin"}
+    {"id": "twin", "kind": "concept", "ar": "التوأم الرقمي", "en": "Digital twin", "match": "digital twin"},
+    {"id": "claude", "kind": "tool", "ar": "كلود Claude", "en": "Claude", "match": "claude"},
+    {"id": "mcp", "kind": "concept", "ar": "بروتوكول MCP", "en": "MCP", "match": "\\bmcps?\\b"},
+    {"id": "aiagents", "kind": "concept", "ar": "الذكاء الاصطناعي في GIS", "en": "AI in GIS", "match": "\\bai\\b|geoai|agentic|الذكاء الاصطناع"}
   ]
 }

@@ -60,6 +60,14 @@ export function Home() {
 
       <section>
         <div className="bar">
+          <h2>{t('Claude والذكاء الاصطناعي في GIS', 'Claude and AI in GIS')}</h2>
+          <a href="#ai">{t('الأوامر والمتخصصون', 'Prompts and specialists')}</a>
+        </div>
+        <p className="sub">{t('أوامر جاهزة على مقاس بياناتك، ومشاريع GitHub لربط Claude بـ ArcGIS Pro وQGIS، وفحص سريع قبل مشاركة أي بيانات.', 'Prompts fitted to your data, GitHub projects that link Claude to ArcGIS Pro and QGIS, and a quick check before sharing any data.')}</p>
+      </section>
+
+      <section>
+        <div className="bar">
           <h2>{t('كيف تعمل الشركات الكبرى', 'How the big firms work')}</h2>
           <a href="#firms">{t('المسارات وأين تجدها', 'Workflows and where to find them')}</a>
         </div>

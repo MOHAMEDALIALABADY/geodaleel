@@ -2,6 +2,7 @@ import { useEffect } from 'react'
 import { Player } from './components/Player'
 import { useApp, useRoute } from './lib/app'
 import { index } from './lib/data'
+import { Ai } from './pages/Ai'
 import { Analysis } from './pages/Analysis'
 import { Expert } from './pages/Expert'
 import { Firms } from './pages/Firms'
@@ -17,6 +18,7 @@ const nav = [
   ['home', 'الرئيسية', 'Home'],
   ['solutions', 'الحلول', 'Solutions'],
   ['expert', 'ركن الخبير', 'Expert corner'],
+  ['ai', 'الذكاء الاصطناعي', 'AI'],
   ['firms', 'الشركات', 'Firms'],
   ['roi', 'حاسبة العائد', 'ROI calculator'],
   ['paths', 'مسارات التعلّم', 'Learning paths'],
@@ -59,6 +61,7 @@ export function App() {
       <main id="main" tabIndex={-1}>
         {page === 'solutions' ? arg ? <SolutionPage key={arg} id={arg} /> : <Solutions />
           : page === 'expert' ? <Expert id={arg} />
+          : page === 'ai' ? <Ai />
           : page === 'firms' ? <Firms key={arg} id={arg} />
           : page === 'roi' ? <Roi key={arg} id={arg} />
           : page === 'paths' ? <Paths />
