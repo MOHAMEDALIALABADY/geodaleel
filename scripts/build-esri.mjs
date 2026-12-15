@@ -16,6 +16,7 @@ for (const file of ['data/esri-steps.txt', 'data/esri-read.txt']) {
       id = name
       own[id] = []
       how[id] = way ?? 'stops'
+      if (!['stops', 'read', 'part', 'seen'].includes(how[id])) throw new Error(`${id}: unknown review kind ${way}`)
       continue
     }
     const [at, ar, en] = line.split('|')

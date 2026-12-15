@@ -32,7 +32,7 @@ describe('Esri worldwide', () => {
     expect(themes.flatMap((x) => x.topics).sort()).toEqual(topics.map((x) => x.id).sort())
   })
   it('times steps from reading inside the video, in order', () => {
-    const went = esriVideos.filter((v) => v.how === 'read' || v.how === 'seen')
+    const went = esriVideos.filter((v) => v.how && v.how !== 'stops')
     expect(went.length).toBeGreaterThan(30)
     for (const v of went) v.own!.forEach((s, i) => {
       expect(s.at, v.id).toBeLessThan(v.seconds)

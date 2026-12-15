@@ -16,7 +16,7 @@ export interface EsriVideo {
   /** The video's own steps, with their times. Missing where we have only the title and description. */
   own?: (L & { at: number })[]
   /** Where own steps came from: the chapter list, the full transcript, or frames of the video. */
-  how?: 'stops' | 'read' | 'seen'
+  how?: 'stops' | 'read' | 'part' | 'seen'
   /** The speaker's own advice. */
   tip?: L
 }
