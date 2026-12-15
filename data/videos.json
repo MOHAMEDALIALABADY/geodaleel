@@ -1,0 +1,1894 @@
+{
+ "fetchedAt": "2026-12-15",
+ "videos": {
+  "w8mdhD3dxDo": {
+   "title": "Getting Started with Model Builder in ArcGIS Pro",
+   "channel": "ArcGIS",
+   "published": "2024-01-04",
+   "seconds": 355,
+   "views": 39173,
+   "chapters": []
+  },
+  "fxcAb-xw_zU": {
+   "title": "ArcGIS Pro Model Builder | ArcGIS Mastery Course",
+   "channel": "ArcGIS Mastery",
+   "published": "2020-12-16",
+   "seconds": 1373,
+   "views": 79710,
+   "chapters": []
+  },
+  "VWP84nRvTvg": {
+   "title": "An Introduction to ModelBuilder in ArcGIS Pro",
+   "channel": "GeoMarvel",
+   "published": "2023-11-29",
+   "seconds": 744,
+   "views": 5585,
+   "chapters": [
+    [
+     0,
+     "Introduction/Overview"
+    ],
+    [
+     137,
+     "Model Elements (Tools, Variables, Connectors, & Groups)"
+    ],
+    [
+     208,
+     "Begin to Create Layer (Parcels and Clip Tool)"
+    ],
+    [
+     299,
+     "Add Field Tool & Select Variables"
+    ],
+    [
+     344,
+     "Calculate Geometry Attribute Tool"
+    ],
+    [
+     406,
+     "Make Feature Layer Tool & Layer to KML Tool"
+    ],
+    [
+     494,
+     "Create Labels to Identify Steps"
+    ],
+    [
+     561,
+     "Update Model's Name, Label And Description. Save, Validate…"
+    ],
+    [
+     666,
+     "Open Catalog and View Results."
+    ],
+    [
+     710,
+     "Outro/Summary"
+    ]
+   ]
+  },
+  "U8CBwO3nqN8": {
+   "title": "Make a Geoprocessing Model in ArcGIS Pro",
+   "channel": "ArcGIS",
+   "published": "2025-12-22",
+   "seconds": 687,
+   "views": 3830,
+   "chapters": []
+  },
+  "BOBWSPmcUms": {
+   "title": "حول عملك إلى أداة ذكية في ArcGIS Pro باستخدام Model Builder (GIS Automation)",
+   "channel": "Naser geographical",
+   "published": "2026-02-14",
+   "seconds": 671,
+   "views": 893,
+   "chapters": []
+  },
+  "MbMop0pCVC4": {
+   "title": "كورس الـ Model Builder For ArcGIS كامل من أ إلى ي",
+   "channel": "GIS 4 YOU",
+   "published": "2020-01-14",
+   "seconds": 420,
+   "views": 20876,
+   "chapters": []
+  },
+  "fXW1sTzc-ng": {
+   "title": "نمذجة مكانية ArcGIS Pro | ما هو منشئ النماذج ModelBuilder",
+   "channel": "GIS 4 YOU",
+   "published": "2025-12-20",
+   "seconds": 780,
+   "views": 3065,
+   "chapters": []
+  },
+  "CPklQfc20Vo": {
+   "title": "Master ArcGIS Pro Tasks in 3 Minutes | Setup to Execution",
+   "channel": "ArcGIS",
+   "published": "2025-12-29",
+   "seconds": 182,
+   "views": 3138,
+   "chapters": [
+    [
+     0,
+     "How to use a task in ArcGIS Pro"
+    ],
+    [
+     57,
+     "How to create a task in ArcGIS Pro"
+    ],
+    [
+     117,
+     "Configure step actions for a Task in ArcGIS Pro"
+    ]
+   ]
+  },
+  "VDp6jwxW5h4": {
+   "title": "Python: Map Automation in ArcGIS Pro",
+   "channel": "Esri Events",
+   "published": "2019-04-03",
+   "seconds": 3248,
+   "views": 30407,
+   "chapters": []
+  },
+  "nPUkTyDaIhg": {
+   "title": "How to create an ArcGIS Pro Python Toolbox with example code",
+   "channel": "Spatial Monkey",
+   "published": "2023-08-29",
+   "seconds": 343,
+   "views": 34516,
+   "chapters": []
+  },
+  "_aHw_dIlIOY": {
+   "title": "Better Python Coding in ArcGIS Pro with a Development Environment (Step-by-Step)",
+   "channel": "Spatial Monkey",
+   "published": "2025-05-25",
+   "seconds": 906,
+   "views": 3818,
+   "chapters": []
+  },
+  "yINQ2ypISy0": {
+   "title": "Python Automation in ArcGIS Pro/ArcMap | ArcPy Raster Calculator | 1,000 maps using simple codes",
+   "channel": "LatLongCoder",
+   "published": "2023-06-05",
+   "seconds": 1576,
+   "views": 1476,
+   "chapters": []
+  },
+  "ntGIhsf-qrw": {
+   "title": "1 _ Introduction to ArcPy",
+   "channel": "Reda Badr",
+   "published": "2024-02-28",
+   "seconds": 3867,
+   "views": 8469,
+   "chapters": []
+  },
+  "PPGGFvJCni4": {
+   "title": "تنفيذ التحليل الهيدرولوجي كامل في ArcGIS Pro باستخدام Python ArcPy | وفر ساعات من العمل",
+   "channel": "GIS Room_Hussein",
+   "published": "2026-06-01",
+   "seconds": 661,
+   "views": 372,
+   "chapters": []
+  },
+  "OQ80JcPn1c4": {
+   "title": "Introduction to the ArcGIS API for Python",
+   "channel": "Esri Events",
+   "published": "2021-05-21",
+   "seconds": 3638,
+   "views": 24271,
+   "chapters": []
+  },
+  "QYRPH71TgV0": {
+   "title": "Getting Started with ArcGIS Notebooks (Part 1)",
+   "channel": "GeoMarvel",
+   "published": "2021-03-25",
+   "seconds": 420,
+   "views": 7428,
+   "chapters": []
+  },
+  "Y42EKSvfUaQ": {
+   "title": "Scheduling Notebooks with ArcGIS Enterprise",
+   "channel": "Esri Events",
+   "published": "2020-03-11",
+   "seconds": 261,
+   "views": 2050,
+   "chapters": []
+  },
+  "noaE3NqHtEQ": {
+   "title": "Automate ArcGIS Online Feature Layer Backup with Python Notebook | Step-by-Step Guide",
+   "channel": "GeoAI Smith",
+   "published": "2025-03-17",
+   "seconds": 408,
+   "views": 596,
+   "chapters": []
+  },
+  "rdjBIyLbeSg": {
+   "title": "How to batch geocode addresses with the ArcGIS API for python and python pandas",
+   "channel": "Micah",
+   "published": "2024-07-31",
+   "seconds": 164,
+   "views": 511,
+   "chapters": []
+  },
+  "wOe-eL5YT3w": {
+   "title": "Schedule an ArcGIS Online Notebook to Update a Data Dictionary",
+   "channel": "All Things Spatial",
+   "published": "2026-10-16",
+   "seconds": 419,
+   "views": 14,
+   "chapters": [
+    [
+     0,
+     "What a scheduled run updates"
+    ],
+    [
+     28,
+     "What the notebook does"
+    ],
+    [
+     52,
+     "Upload the notebook to ArcGIS Online"
+    ],
+    [
+     77,
+     "The settings cell"
+    ],
+    [
+     109,
+     "Tag parameters and injected-parameters"
+    ],
+    [
+     143,
+     "Connect with GIS home and publish one item"
+    ],
+    [
+     174,
+     "First run by hand"
+    ],
+    [
+     196,
+     "Create the task and its parameters"
+    ],
+    [
+     231,
+     "Set the schedule"
+    ],
+    [
+     246,
+     "Advanced: run time, workspace, update notebook"
+    ],
+    [
+     294,
+     "The scheduled run and its results"
+    ],
+    [
+     326,
+     "Credits and limits, as recorded"
+    ],
+    [
+     362,
+     "Pause and delete"
+    ],
+    [
+     387,
+     "Recap"
+    ]
+   ]
+  },
+  "1XkyO_mxU1k": {
+   "title": "ArcGIS Survey123 Connect (Part 1) | Creating and Publishing Survey Forms",
+   "channel": "GeoMarvel",
+   "published": "2022-05-20",
+   "seconds": 599,
+   "views": 29970,
+   "chapters": []
+  },
+  "8Ix_Zn2Qkto": {
+   "title": "Understanding ArcGIS Survey 123 Connect (how it really works)",
+   "channel": "Shawn's Spotlight on GIS",
+   "published": "2022-10-11",
+   "seconds": 3547,
+   "views": 32563,
+   "chapters": []
+  },
+  "mxwF0k39fG0": {
+   "title": "ArcGIS Survey123: Product Overview",
+   "channel": "ArcGIS",
+   "published": "2021-05-10",
+   "seconds": 209,
+   "views": 105468,
+   "chapters": []
+  },
+  "V2-JNOXTbpo": {
+   "title": "Setup Webhooks in ArcGIS Survey123 using Microsoft Power Automate",
+   "channel": "Esri Canada",
+   "published": "2024-03-19",
+   "seconds": 159,
+   "views": 8908,
+   "chapters": [
+    [
+     0,
+     "Intro"
+    ],
+    [
+     15,
+     "Add Webhook in ArcGIS Survey123 Web Designer"
+    ],
+    [
+     26,
+     "Create New Automate Cloud Flow using Microsoft Power Automate"
+    ],
+    [
+     54,
+     "Configure Webhook Parameters"
+    ],
+    [
+     116,
+     "Review Webhook in ArcGIS Survey123 Web Designer"
+    ],
+    [
+     130,
+     "Test Automatic Email Response in ArcGIS Survey123 Application"
+    ]
+   ]
+  },
+  "ehZWx5T2m2g": {
+   "title": "Survey123 How To: Automate your Web GIS Using Webhooks, Microsoft Flow, & the ArcGIS Rest API",
+   "channel": "Esri Canada",
+   "published": "2019-03-06",
+   "seconds": 620,
+   "views": 13808,
+   "chapters": []
+  },
+  "4Gi6cEQtscc": {
+   "title": "Automate Integrations with Survey123 and ArcGIS Field Maps using FME and Webhooks",
+   "channel": "FME by Safe Software",
+   "published": "2022-06-22",
+   "seconds": 558,
+   "views": 6241,
+   "chapters": []
+  },
+  "qoCbCRHHhHU": {
+   "title": "شرح كامل لتطبيق Survey 123 / ArcGIS Online",
+   "channel": "GIS Academy II",
+   "published": "2020-08-05",
+   "seconds": 1903,
+   "views": 10502,
+   "chapters": []
+  },
+  "KL1qfHojkwQ": {
+   "title": "ArcGIS Field Maps: Taking Your Maps Offline",
+   "channel": "Esri Events",
+   "published": "2021-05-12",
+   "seconds": 3535,
+   "views": 18890,
+   "chapters": []
+  },
+  "9XPlFgQFku4": {
+   "title": "Creating an Offline Area in ArcGIS Field Maps",
+   "channel": "GeoOps",
+   "published": "2024-10-28",
+   "seconds": 157,
+   "views": 3649,
+   "chapters": []
+  },
+  "YQZSo34mVeA": {
+   "title": "FIELD MAPS TUTORIAL - CREATE A PROJECT - SHARE TO ARCGIS ONLINE - DATA COLLECTION - EXPORT DATA",
+   "channel": "Maps by RGD",
+   "published": "2024-07-15",
+   "seconds": 715,
+   "views": 12622,
+   "chapters": [
+    [
+     0,
+     "Intro"
+    ],
+    [
+     28,
+     "Creating a Project"
+    ],
+    [
+     388,
+     "Field Maps App (Data Collection)"
+    ],
+    [
+     512,
+     "ArcGIS Online (Exporting the Project)"
+    ],
+    [
+     685,
+     "Outro"
+    ]
+   ]
+  },
+  "dG8hPA4bKUw": {
+   "title": "Get to Know ArcGIS Field Maps",
+   "channel": "ArcGIS",
+   "published": "2020-11-17",
+   "seconds": 205,
+   "views": 94311,
+   "chapters": []
+  },
+  "rFEpURtrHhk": {
+   "title": "An Overview of ArcGIS Workflow Manager - Sep 2021",
+   "channel": "ArcGIS",
+   "published": "2021-09-10",
+   "seconds": 843,
+   "views": 16684,
+   "chapters": []
+  },
+  "KSDhsmV1AmE": {
+   "title": "ArcGIS Workflow Manager In Action",
+   "channel": "Esri",
+   "published": "2023-08-16",
+   "seconds": 94,
+   "views": 6840,
+   "chapters": []
+  },
+  "TF0RtIRZPHg": {
+   "title": "Getting Started with ArcGIS Workflow Manager Service-Driven Deployment",
+   "channel": "ArcGIS",
+   "published": "2020-08-20",
+   "seconds": 1296,
+   "views": 12670,
+   "chapters": []
+  },
+  "cLIPC_K76Y8": {
+   "title": "Using Attribute Rules to Automate Your ArcGIS Pro Workflow",
+   "channel": "ArcGIS",
+   "published": "2026-01-12",
+   "seconds": 308,
+   "views": 3142,
+   "chapters": [
+    [
+     0,
+     "Create a Constraint Rule in ArcGIS Pro"
+    ],
+    [
+     57,
+     "Use a Constraint Rule in ArcGIS Pro"
+    ],
+    [
+     97,
+     "Create a Validation Rule in ArcGIS Pro"
+    ],
+    [
+     147,
+     "Create an Immediate Calculation Rule in ArcGIS Pro"
+    ],
+    [
+     207,
+     "Use an Immediate Calculation Rule in ArcGIS Pro"
+    ],
+    [
+     244,
+     "Evaluate a Validation Rule Using the Error Inspector in ArcGIS Pro"
+    ]
+   ]
+  },
+  "WOOVHqRJcF4": {
+   "title": "Working with Validation Attribute Rules",
+   "channel": "ArcGIS",
+   "published": "2020-09-15",
+   "seconds": 566,
+   "views": 5836,
+   "chapters": []
+  },
+  "TFsaYAmuBXE": {
+   "title": "ArcGIS Data Reviewer: Automate, Simplify, and Improve How You Manage Data Quality",
+   "channel": "Esri Events",
+   "published": "2021-10-21",
+   "seconds": 3541,
+   "views": 13036,
+   "chapters": []
+  },
+  "QPV_ydeoVY0": {
+   "title": "Generating Unique IDs with Attribute Rules",
+   "channel": "ArcGIS",
+   "published": "2020-09-15",
+   "seconds": 295,
+   "views": 24435,
+   "chapters": []
+  },
+  "VX-VCAgYleg": {
+   "title": "Using Arcade to Create Constraint and Validation Attribute Rules in ArcGIS Pro",
+   "channel": "ArcGIS",
+   "published": "2025-05-07",
+   "seconds": 269,
+   "views": 1153,
+   "chapters": []
+  },
+  "zsuAicP8Muw": {
+   "title": "Using Arcade to Create Calculation Attribute Rules in ArcGIS Pro",
+   "channel": "ArcGIS",
+   "published": "2025-05-02",
+   "seconds": 297,
+   "views": 2586,
+   "chapters": []
+  },
+  "DHl_POjJ1LA": {
+   "title": "كورس ArcGIS pro من البدابة للاحتراف || Attribute rules || المحاضرة السابعة والاربعون",
+   "channel": "maher hassan",
+   "published": "2025-08-25",
+   "seconds": 2121,
+   "views": 4013,
+   "chapters": [
+    [
+     0,
+     "مقدمة المحاضرة والتعريف بمفهوم قواعد السمات (Attribute Rules)."
+    ],
+    [
+     30,
+     "أهمية قواعد السمات في ضمان سلامة البيانات وأتمتة سير العمل."
+    ],
+    [
+     70,
+     "شرح النوع الأول: قواعد الحساب (Calculation Rules) وحساب القيم تلقائياً"
+    ],
+    [
+     142,
+     "شرح النوع الثاني: قواعد التقييد (Constraint Rules) ومنع التعديلات…"
+    ],
+    [
+     200,
+     "أمثلة عملية على التقييد: منع القيم السالبة أو السرعات غير المنطقية."
+    ],
+    [
+     235,
+     "شرح النوع الثالث: قواعد التحقق (Validation Rules) لمراجعة الجودة…"
+    ],
+    [
+     255,
+     "فوائد قواعد السمات مقارنة بالطرق التقليدية مثل Field Calculator…"
+    ],
+    [
+     335,
+     "متطلبات البدء: تفعيل المعرف العالمي (Global ID) للطبقات."
+    ],
+    [
+     425,
+     "تطبيق عملي 1: إنشاء قاعدة لحساب تاريخ ووقت الإنشاء تلقائياً."
+    ],
+    [
+     610,
+     "شرح لغة البرمجة Arcade وكيفية كتابة الأكواد داخل الـ Expression."
+    ],
+    [
+     705,
+     "تجربة عملية لرسم نقاط وملاحظة تسجيل التاريخ والوقت لحظياً."
+    ],
+    [
+     965,
+     "تطبيق عملي 2: ربط الطبقات (جلب اسم المنطقة District تلقائياً…"
+    ],
+    [
+     1180,
+     "كتابة كود برمجى لعمل تقاطع مكاني (Intersects) بين النقطة والمضلع."
+    ],
+    [
+     1415,
+     "تطبيق عملي 3: تقييد حقل السرعة (Speed) بقيم محددة وإظهار رسائل خطأ…"
+    ],
+    [
+     1585,
+     "كيفية ضبط التريجرز (Triggers) عند الإضافة (Insert) أو التحديث (Update)"
+    ],
+    [
+     1680,
+     "مقدمة عن قواعد التحقق والفرق بينها وبين التوبولوجي."
+    ],
+    [
+     1990,
+     "أهمية تفعيل تتبع المحررين (Editor Tracking) لعمل القواعد المتقدمة."
+    ],
+    [
+     2100,
+     "خاتمة المحاضرة وتلخيص لأهمية القواعد في المشاريع الكبرى."
+    ]
+   ]
+  },
+  "0ZX0KbD4kQ8": {
+   "title": "ArcGIS Pro: Topology",
+   "channel": "Tessellations Incorporated",
+   "published": "2021-05-04",
+   "seconds": 294,
+   "views": 37012,
+   "chapters": []
+  },
+  "5D-_jF3dTQY": {
+   "title": "كورس ArcGIS pro من البدابة للاحتراف ||تصحيح اخطاء الرسم Topology || المحاضرةالاربعون",
+   "channel": "maher hassan",
+   "published": "2024-08-08",
+   "seconds": 2248,
+   "views": 9351,
+   "chapters": []
+  },
+  "z3vG0XJa02E": {
+   "title": "Edit like a Pro: Preserve Data Integrity Using ArcGIS Pro Map Topology",
+   "channel": "ArcGIS",
+   "published": "2023-02-09",
+   "seconds": 293,
+   "views": 5402,
+   "chapters": []
+  },
+  "sJvfUugrBjg": {
+   "title": "Apply Arcade Expressions in ArcGIS Pro",
+   "channel": "ArcGIS",
+   "published": "2026-12-10",
+   "seconds": 981,
+   "views": 1459,
+   "chapters": []
+  },
+  "DPE3o70r9z8": {
+   "title": "Pump Up Your Pop-ups with Arcade Expressions",
+   "channel": "Esri Events",
+   "published": "2021-05-26",
+   "seconds": 1549,
+   "views": 10668,
+   "chapters": []
+  },
+  "rni0vTLodZE": {
+   "title": "How to create an interactive ArcGIS Dashboard",
+   "channel": "Esri Australia",
+   "published": "2025-11-05",
+   "seconds": 787,
+   "views": 12409,
+   "chapters": []
+  },
+  "FhIIHsgC4CQ": {
+   "title": "طريقة إنشاء لوحة المعلومات Dashboard for ArcGIS للمبتديئن من الصفر الجزء الاول",
+   "channel": "GIS 4 YOU",
+   "published": "2020-04-12",
+   "seconds": 2838,
+   "views": 39905,
+   "chapters": []
+  },
+  "50zlRRvygYA": {
+   "title": "ArcGIS Dashboards: Tips and Tricks",
+   "channel": "Esri Events",
+   "published": "2021-05-26",
+   "seconds": 1510,
+   "views": 34655,
+   "chapters": []
+  },
+  "P4x035teP78": {
+   "title": "Advice for ArcGIS Dashboard Design",
+   "channel": "John Nelson Maps",
+   "published": "2026-03-23",
+   "seconds": 257,
+   "views": 5354,
+   "chapters": [
+    [
+     0,
+     "Introduction"
+    ],
+    [
+     23,
+     "Anti-patterns: What not to do"
+    ],
+    [
+     106,
+     "Dashboards are about questions"
+    ],
+    [
+     144,
+     "How to tame a dashboard"
+    ],
+    [
+     236,
+     "Closing"
+    ]
+   ]
+  },
+  "zQMBhtQOwwY": {
+   "title": "Get to Know ArcGIS Experience Builder: Build an Experience from Scratch",
+   "channel": "Esri Canada",
+   "published": "2019-10-30",
+   "seconds": 652,
+   "views": 39864,
+   "chapters": []
+  },
+  "CJQjBSxd9Ok": {
+   "title": "ArcGIS Experience Builder: Tips & Tricks for Designing & Building Exciting Apps | #EsriDevTech2026",
+   "channel": "Esri Developers",
+   "published": "2026-09-09",
+   "seconds": 3497,
+   "views": 2264,
+   "chapters": [
+    [
+     0,
+     "Intro"
+    ],
+    [
+     8,
+     "Overview"
+    ],
+    [
+     141,
+     "What's new"
+    ],
+    [
+     321,
+     "Persist layers through URL parameters"
+    ],
+    [
+     354,
+     "Themes and theme mode switcher"
+    ],
+    [
+     549,
+     "Google fonts"
+    ],
+    [
+     627,
+     "Design"
+    ],
+    [
+     1071,
+     "Common problems"
+    ],
+    [
+     1280,
+     "Let's (re)design this app"
+    ],
+    [
+     1535,
+     "Column widgets, elements, and more"
+    ],
+    [
+     2032,
+     "Layout types (full, partial, reference), manual vs auto for mobile…"
+    ],
+    [
+     2254,
+     "Developer Edition"
+    ],
+    [
+     2345,
+     "Deployment options"
+    ],
+    [
+     2460,
+     "Developer Edition use cases"
+    ],
+    [
+     2689,
+     "Custom widgets"
+    ],
+    [
+     2789,
+     "Dev Edition responsibilities"
+    ],
+    [
+     2857,
+     "Version compatibility table"
+    ],
+    [
+     2883,
+     "Custom themes"
+    ],
+    [
+     3172,
+     "Questions"
+    ],
+    [
+     3206,
+     "Question about using Widget Controller and other controls…"
+    ],
+    [
+     3330,
+     "How many actions are available to configure around the map?"
+    ],
+    [
+     3455,
+     "Version management: Is there one suggested workflow for updating…"
+    ]
+   ]
+  },
+  "2aGG-Mbvr0w": {
+   "title": "ArcGIS Experience Builder: An Introduction | #EsriDevSummit2024",
+   "channel": "Esri Developers",
+   "published": "2024-08-20",
+   "seconds": 4071,
+   "views": 24538,
+   "chapters": [
+    [
+     0,
+     "Introduction"
+    ],
+    [
+     24,
+     "User Applications Showcase"
+    ],
+    [
+     36,
+     "Greenprint Explorer"
+    ],
+    [
+     185,
+     "Marine Spatial Planning Policy Example"
+    ],
+    [
+     320,
+     "Agenda"
+    ],
+    [
+     337,
+     "What is Experience Builder"
+    ],
+    [
+     402,
+     "Key Features of Experience Builder"
+    ],
+    [
+     518,
+     "Accessing Experience Builder"
+    ],
+    [
+     570,
+     "Quick tour: Creating a Web Application with Experience Builder"
+    ],
+    [
+     798,
+     "Adding Resources and External Content"
+    ],
+    [
+     1018,
+     "Configuring Widgets and Themes"
+    ],
+    [
+     1271,
+     "Templates"
+    ],
+    [
+     1344,
+     "Widgets"
+    ],
+    [
+     1573,
+     "Widget actions demo"
+    ],
+    [
+     1753,
+     "Data Source"
+    ],
+    [
+     1929,
+     "Dynamic Content & Data view demo"
+    ],
+    [
+     2357,
+     "Themes"
+    ],
+    [
+     2576,
+     "Mobile Optimization demo"
+    ],
+    [
+     2860,
+     "Publish Apps"
+    ],
+    [
+     2897,
+     "Developer Edition"
+    ],
+    [
+     3041,
+     "Demo Developer Edition"
+    ],
+    [
+     3242,
+     "2024 Roadmap"
+    ],
+    [
+     3382,
+     "Related sessions"
+    ],
+    [
+     3389,
+     "Helpful resources"
+    ],
+    [
+     3442,
+     "Q&A Session"
+    ]
+   ]
+  },
+  "T_5B5KIK95A": {
+   "title": "إنشاء Enterprise Geodatabase على SQL Server خطوة بخطوة | ArcGIS Pro",
+   "channel": "GIS Islam Mohamed",
+   "published": "2026-12-02",
+   "seconds": 883,
+   "views": 110,
+   "chapters": [
+    [
+     0,
+     "مقدمة والاتصال بالخادم"
+    ],
+    [
+     207,
+     "إعداد قاعدة البيانات"
+    ],
+    [
+     478,
+     "ملف الترخيص"
+    ],
+    [
+     652,
+     "فحص النتيجة"
+    ],
+    [
+     805,
+     "فتح القاعدة من المشروع"
+    ]
+   ]
+  },
+  "o6Waacy8J6A": {
+   "title": "How to create Enterprise Geodatabase in SQL Server and create map service in ArcGIS server?",
+   "channel": "Muqit Zoarder",
+   "published": "2019-08-28",
+   "seconds": 1814,
+   "views": 10860,
+   "chapters": []
+  },
+  "QX1tNECBJZs": {
+   "title": "Enterprise Geodatabase SQL Create new Login User Schema Permissions #arcgispro #enterprise #esri",
+   "channel": "Geo Magazine",
+   "published": "2021-12-31",
+   "seconds": 681,
+   "views": 3293,
+   "chapters": []
+  },
+  "vyBjuoVhoD8": {
+   "title": "Getting to Know Branch Versioning",
+   "channel": "ArcGIS",
+   "published": "2020-08-21",
+   "seconds": 2312,
+   "views": 18853,
+   "chapters": [
+    [
+     96,
+     "Versioning Summary"
+    ],
+    [
+     125,
+     "What is Branch Versioning"
+    ],
+    [
+     274,
+     "Benefits of Branch Versioning"
+    ],
+    [
+     494,
+     "When to use Branch Versioning"
+    ],
+    [
+     580,
+     "Demo: Preparing and Publishing Branch Versioned Data"
+    ],
+    [
+     974,
+     "Demo: Editing Workflows"
+    ],
+    [
+     1546,
+     "Demo: Version Administration Workflows"
+    ],
+    [
+     1771,
+     "Demo: Editing in a Protected Default Version"
+    ],
+    [
+     1845,
+     "What’s New in ArcGIS Pro and Enterprise 10.8.1"
+    ],
+    [
+     1992,
+     "Summary"
+    ],
+    [
+     2058,
+     "Frequently Asked Questions"
+    ]
+   ]
+  },
+  "p19PqDRwvv4": {
+   "title": "Branch Version Administration",
+   "channel": "ArcGIS",
+   "published": "2020-08-21",
+   "seconds": 227,
+   "views": 4401,
+   "chapters": []
+  },
+  "a_hOuawEQxY": {
+   "title": "Version Management with ArcGIS | #EsriDevTech2026",
+   "channel": "Esri Developers",
+   "published": "2026-08-06",
+   "seconds": 4323,
+   "views": 850,
+   "chapters": [
+    [
+     0,
+     "Intro"
+    ],
+    [
+     35,
+     "Agenda"
+    ],
+    [
+     67,
+     "Overview of branch versioning"
+    ],
+    [
+     327,
+     "Comparing branch versioning to traditional versioning"
+    ],
+    [
+     668,
+     "Configuring branch versioning"
+    ],
+    [
+     727,
+     "Database queries (internal tables, retrieving rows, and more)"
+    ],
+    [
+     729,
+     "Data model"
+    ],
+    [
+     1422,
+     "Version Management Server"
+    ],
+    [
+     1619,
+     "REST API"
+    ],
+    [
+     2260,
+     "Demo: REST endpoint"
+    ],
+    [
+     3194,
+     "Conclusion"
+    ],
+    [
+     3306,
+     "References"
+    ],
+    [
+     3353,
+     "Questions"
+    ]
+   ]
+  },
+  "D7KY9eNIlRo": {
+   "title": "ArcGIS Pro | مقدمة عامة في قواعد البيانات الجغرافية للمبتدئين",
+   "channel": "GIS 4 YOU",
+   "published": "2024-08-02",
+   "seconds": 803,
+   "views": 6138,
+   "chapters": []
+  },
+  "Hm82g-DUFlU": {
+   "title": "Subtypes and Domains in ArcGIS Pro (شرح عربي مبسط)",
+   "channel": "Geo Technology (GIS Center)",
+   "published": "2026-02-14",
+   "seconds": 551,
+   "views": 1837,
+   "chapters": []
+  },
+  "eDk_q-TQtmo": {
+   "title": "Single Machine Base Deployment of ArcGIS Enterprise",
+   "channel": "GeoMarvel",
+   "published": "2023-05-02",
+   "seconds": 1814,
+   "views": 12895,
+   "chapters": [
+    [
+     0,
+     "Intro/Overview"
+    ],
+    [
+     59,
+     "\"My Esri\" Pre-Install Setup"
+    ],
+    [
+     138,
+     "Install ArcGIS Server"
+    ],
+    [
+     572,
+     "Install ArcGIS Data Store"
+    ],
+    [
+     850,
+     "Install Portal for ArcGIS"
+    ],
+    [
+     1158,
+     "Install Web Adaptor for Server"
+    ],
+    [
+     1307,
+     "Install Web Adaptor for Portal"
+    ],
+    [
+     1415,
+     "Configure \"Internal Information Services\" (IIS)"
+    ],
+    [
+     1559,
+     "Configure Portal for ArcGIS"
+    ],
+    [
+     1622,
+     "Configure ArcGIS Server Portal with ArcGIS Server"
+    ],
+    [
+     1707,
+     "Install Enterprise Updates & Security Patches"
+    ],
+    [
+     1787,
+     "Outro/Summary"
+    ]
+   ]
+  },
+  "BXPelZ7pysg": {
+   "title": "ArcGIS Enterprise - How Services and Items REALLY Work, and administrative GUI Tour",
+   "channel": "Shawn's Spotlight on GIS",
+   "published": "2024-02-15",
+   "seconds": 2719,
+   "views": 7146,
+   "chapters": []
+  },
+  "c9710C10wXA": {
+   "title": "Installing and Configuring ArcGIS Data Store (ArcGIS Enterprise Deployment Ep-07)",
+   "channel": "Nick Chai",
+   "published": "2025-11-23",
+   "seconds": 918,
+   "views": 2010,
+   "chapters": [
+    [
+     0,
+     "Intro"
+    ],
+    [
+     27,
+     "The deployment so far"
+    ],
+    [
+     59,
+     "Creating a new Azure VM for ArcGIS Data Store"
+    ],
+    [
+     279,
+     "Configuring ports and network rules for server communication"
+    ],
+    [
+     310,
+     "Connecting to the VM"
+    ],
+    [
+     365,
+     "Opening ports for data store"
+    ],
+    [
+     454,
+     "Downloading and installing ArcGIS Data Store 11.5 from My Esri"
+    ],
+    [
+     536,
+     "Extracting the setup files and Installing Data Store"
+    ],
+    [
+     654,
+     "Config and Connecting Data Store to your ArcGIS Server site"
+    ],
+    [
+     795,
+     "Validating the Data Store connection in ArcGIS Server Manager"
+    ],
+    [
+     874,
+     "Outro"
+    ]
+   ]
+  },
+  "A2dVFQQSw9A": {
+   "title": "Installing and Licensing ArcGIS Server (ArcGIS Enterprise Deployment Ep-05)",
+   "channel": "Nick Chai",
+   "published": "2025-11-18",
+   "seconds": 983,
+   "views": 2594,
+   "chapters": [
+    [
+     0,
+     "Intro"
+    ],
+    [
+     26,
+     "what we've done so far"
+    ],
+    [
+     53,
+     "Downloading ArcGIS Server 11.5 and the IIS Web Adapter from My Esri"
+    ],
+    [
+     188,
+     "Creating an Advanced-level license file for ArcGIS Server"
+    ],
+    [
+     342,
+     "Running the installation wizard and service-account setup"
+    ],
+    [
+     545,
+     "Authorizing the software using the provisioning file"
+    ],
+    [
+     630,
+     "Creating your initial ArcGIS Server site and admin user"
+    ],
+    [
+     742,
+     "Importing and binding your SSL (PFX) certificate in ArcGIS Server…"
+    ],
+    [
+     951,
+     "Outro"
+    ]
+   ]
+  },
+  "5gt-zRXiFQ4": {
+   "title": "Migrating Your ArcGIS Enterprise Deployment",
+   "channel": "GeoMarvel",
+   "published": "2022-07-25",
+   "seconds": 1666,
+   "views": 5109,
+   "chapters": [
+    [
+     0,
+     "Title"
+    ],
+    [
+     8,
+     "Introduction"
+    ],
+    [
+     30,
+     "Agenda Review"
+    ],
+    [
+     104,
+     "Replacing Your ArcGIS Enterprise Infrastructure"
+    ],
+    [
+     327,
+     "Infrastructure Migration Strategies"
+    ],
+    [
+     491,
+     "Introduction to the ArcGIS Enterprise Migration Checklist"
+    ],
+    [
+     519,
+     "Migrating ArcGIS Enterprise (Demonstration)"
+    ],
+    [
+     1628,
+     "Outro"
+    ]
+   ]
+  },
+  "2h-_h6qPh-Y": {
+   "title": "ArcGIS Velocity: Connect to Real-Time Aviation Data",
+   "channel": "ArcGIS",
+   "published": "2021-05-17",
+   "seconds": 301,
+   "views": 3640,
+   "chapters": []
+  },
+  "syT5HyJTHvo": {
+   "title": "ArcGIS GeoEvent Server: Visualizing Real-Time Data",
+   "channel": "Esri Events",
+   "published": "2019-04-03",
+   "seconds": 3039,
+   "views": 3843,
+   "chapters": []
+  },
+  "1uP4VyR9zC4": {
+   "title": "ArcGIS Velocity: Design a Real-time Analytic",
+   "channel": "ArcGIS",
+   "published": "2020-01-14",
+   "seconds": 709,
+   "views": 1520,
+   "chapters": []
+  },
+  "eZb5VLTc9-o": {
+   "title": "QGIS Model Builder / Graphical Modeler (Version 3.x)",
+   "channel": "Geospatial School",
+   "published": "2019-07-01",
+   "seconds": 675,
+   "views": 68754,
+   "chapters": []
+  },
+  "RlGluu9MkKE": {
+   "title": "Batch Processing - Advanced QGIS",
+   "channel": "Spatial Thoughts",
+   "published": "2024-05-16",
+   "seconds": 617,
+   "views": 5575,
+   "chapters": []
+  },
+  "bK9Je14BXbI": {
+   "title": "How to Use Model Designer in QGIS: Step-by-Step Tutorial",
+   "channel": "GISWorld",
+   "published": "2024-05-31",
+   "seconds": 750,
+   "views": 12731,
+   "chapters": []
+  },
+  "X-LvGvNor4E": {
+   "title": "QGIS Python Tutorial (PyQGIS Tutorial)",
+   "channel": "Geospatial School",
+   "published": "2023-01-08",
+   "seconds": 1977,
+   "views": 65520,
+   "chapters": []
+  },
+  "Vpmu-Hzjdu0": {
+   "title": "How to Use Python in QGIS | Beginner's Guide for GIS Automation",
+   "channel": "GIS & RS Made Easy",
+   "published": "2025-01-08",
+   "seconds": 426,
+   "views": 4408,
+   "chapters": []
+  },
+  "_sNw9a4eRp4": {
+   "title": "في ٣٠ دقيقة QGIS تعلم",
+   "channel": "Dr. Haitham Elwany (د. هيثم علواني)",
+   "published": "2020-04-03",
+   "seconds": 2326,
+   "views": 100650,
+   "chapters": [
+    [
+     160,
+     "بدأ استخدام البرنامج والتعرف على واجهة المستخدم"
+    ],
+    [
+     201,
+     "كيفية إضافة بعض عناصر الخريطة وجولة سريعة بالبرنامج"
+    ],
+    [
+     294,
+     "كيفية التعامل مع الاسقاط ونظام الإحداثيات"
+    ],
+    [
+     433,
+     "كيفية إضافة خرائط الأنترنت لملف المشروع"
+    ],
+    [
+     545,
+     "كيفية إنشاء وحفظ وإعادة فتح ملف المشروع"
+    ],
+    [
+     607,
+     "كيفية إنشاء أول بيانات جغرافية خاصة بك"
+    ],
+    [
+     795,
+     "كيفية إنشاء طبقة دائمة بدلالة طبقة مؤقتة"
+    ],
+    [
+     845,
+     "كيفية التحكم في خصائص شكل طبقة المضلعات"
+    ],
+    [
+     954,
+     "كيفية إضافة مسميات لعناصر الخريطة"
+    ],
+    [
+     995,
+     "كيفية لتعامل مع طبقة البيانات الوصفية والجداول"
+    ],
+    [
+     1170,
+     "كيفية إنشاء ملف مشروع جديد وإضافة بياناتي داخله"
+    ],
+    [
+     1276,
+     "كيفية إنشاء شكل مخصص افتراضي لجميع مصادر البيانات"
+    ],
+    [
+     1342,
+     "كيفية استخدام خاصية \"المضلعات المعكوسة\" والتحكم في خصائص شكل الطبقات"
+    ],
+    [
+     1428,
+     "كيفية إضافة طبقة الطرق واستخدام خاصية الالتقاط"
+    ],
+    [
+     1669,
+     "كيفية التحكم في خصائص شكل طبقة الخطوط"
+    ],
+    [
+     1771,
+     "كيفية إضافة طبقة نقاط إلى الخريطة"
+    ],
+    [
+     1839,
+     "كيفية التحكم في خصائص شكل طبقة النقاط"
+    ],
+    [
+     1905,
+     "كيفية إخراج الخريطة"
+    ],
+    [
+     2188,
+     "الخاتمة"
+    ],
+    [
+     2263,
+     "التعريف بمُقَدِمْ الفيديو"
+    ]
+   ]
+  },
+  "gPC9C9Ld9LE": {
+   "title": "كورس QGIS 1 | مقدمة عامة عن البرنامج مع شرح واجهة الاستخدام",
+   "channel": "GIS 4 YOU",
+   "published": "2020-03-27",
+   "seconds": 1243,
+   "views": 94509,
+   "chapters": []
+  },
+  "FKzw9HJ6XYA": {
+   "title": "PostGIS Explained: The Spatial Database Every GIS Pro Should Know",
+   "channel": "Matt Forrest",
+   "published": "2025-09-04",
+   "seconds": 1143,
+   "views": 26744,
+   "chapters": []
+  },
+  "MWfB0t5u3V0": {
+   "title": "Getting started with PostGIS",
+   "channel": "Supabase",
+   "published": "2024-06-13",
+   "seconds": 578,
+   "views": 31369,
+   "chapters": [
+    [
+     0,
+     "Intro to PostGIS"
+    ],
+    [
+     26,
+     "Create a new Supabase Project"
+    ],
+    [
+     63,
+     "Enable PostGIS on Supabase"
+    ],
+    [
+     94,
+     "Enable PostGIS on a separate Schema"
+    ],
+    [
+     144,
+     "Enable Postgres extensions in the Supabase Dashboard"
+    ],
+    [
+     185,
+     "Create a table with a geography column"
+    ],
+    [
+     197,
+     "Store lat long locations in PostGIS"
+    ],
+    [
+     254,
+     "Create a spatial index"
+    ],
+    [
+     289,
+     "Insert latitude and longitude data into Supabase"
+    ],
+    [
+     348,
+     "Spatial proximity Query"
+    ],
+    [
+     355,
+     "Create a remote procedure call to query from the client-side"
+    ],
+    [
+     530,
+     "Recap & Outro"
+    ]
+   ]
+  },
+  "PxI0w32AHKI": {
+   "title": "Learn Spatial SQL: Import Data to PostGIS",
+   "channel": "Matt Forrest",
+   "published": "2022-03-22",
+   "seconds": 637,
+   "views": 3104,
+   "chapters": []
+  },
+  "0mWgVVH_dos": {
+   "title": "Geospatial Python - Full Course for Beginners with Geopandas",
+   "channel": "Matt Forrest",
+   "published": "2025-01-06",
+   "seconds": 7491,
+   "views": 131126,
+   "chapters": [
+    [
+     0,
+     "Intro"
+    ],
+    [
+     75,
+     "What is GeoPandas"
+    ],
+    [
+     291,
+     "Set Up"
+    ],
+    [
+     876,
+     "Geospatial Data in Python"
+    ],
+    [
+     1924,
+     "Visualizing Geospatial Data in Python"
+    ],
+    [
+     2732,
+     "Loading Geospatial Files"
+    ],
+    [
+     3919,
+     "Spatial Functions in GeoPandas"
+    ],
+    [
+     5648,
+     "Spatial Joins in Python"
+    ],
+    [
+     5982,
+     "Final Spatial Analysis Project"
+    ]
+   ]
+  },
+  "t7lliJXFt8w": {
+   "title": "An Absolute Beginner's Guide to Python GeoPandas",
+   "channel": "GeoDelta Labs",
+   "published": "2020-11-12",
+   "seconds": 2921,
+   "views": 131345,
+   "chapters": [
+    [
+     0,
+     "Introduction"
+    ],
+    [
+     31,
+     "Installing Geopandas Library"
+    ],
+    [
+     172,
+     "Introducing Spyder IDE"
+    ],
+    [
+     368,
+     "Creating a new Python Script"
+    ],
+    [
+     443,
+     "Import ESRI Shapefiles into Python using Geopandas"
+    ],
+    [
+     663,
+     "Basic plotting using Geopandas"
+    ],
+    [
+     1214,
+     "Multiple Plots (Side-by-side)"
+    ],
+    [
+     1518,
+     "Multiple layers on the same figure"
+    ],
+    [
+     1857,
+     "Working with projections in Geopandas"
+    ],
+    [
+     2320,
+     "Intersecting layers using Geopandas"
+    ],
+    [
+     2562,
+     "Geometrical computations (calculating areas of polygons)"
+    ],
+    [
+     2727,
+     "Exporting Geopandas GeoDataFrames into ESRI Shapefiles"
+    ]
+   ]
+  },
+  "_uqKX2xjeiQ": {
+   "title": "Getting Started with Data Integration: FME Form 101",
+   "channel": "FME by Safe Software",
+   "published": "2025-08-13",
+   "seconds": 2933,
+   "views": 3233,
+   "chapters": []
+  },
+  "_jfTe3X3nQc": {
+   "title": "Automated Spatial Data Pipelines with FME & ArcGIS Enterprise",
+   "channel": "Nick Chai",
+   "published": "2025-12-28",
+   "seconds": 2280,
+   "views": 1989,
+   "chapters": [
+    [
+     0,
+     "Intro"
+    ],
+    [
+     70,
+     "What problem we’re solving: getting real data into Enterprise GIS"
+    ],
+    [
+     125,
+     "Overview of the existing ArcGIS Enterprise + SDE + FME setup"
+    ],
+    [
+     220,
+     "What a WFS is and why it’s useful for automated pipelines"
+    ],
+    [
+     320,
+     "Creating and validating an SDE connection file"
+    ],
+    [
+     465,
+     "Using the SDE connection in FME as a writer"
+    ],
+    [
+     630,
+     "Configuring a WFS reader in FME"
+    ],
+    [
+     820,
+     "Mapping schemas and feature types into the Enterprise Geodatabase"
+    ],
+    [
+     970,
+     "Writing data into SDE and handling credentials"
+    ],
+    [
+     1100,
+     "Verifying the data inside ArcGIS Pro"
+    ],
+    [
+     1210,
+     "Discussion on scaling this pattern for production pipelines"
+    ],
+    [
+     1260,
+     "Outro"
+    ]
+   ]
+  },
+  "oAElakLgCdA": {
+   "title": "Google Earth Engine 101: An Introduction for Complete Beginners",
+   "channel": "Stanford Geospatial Center",
+   "published": "2021-01-28",
+   "seconds": 5707,
+   "views": 104535,
+   "chapters": []
+  },
+  "I-wFYm4Hnhg": {
+   "title": "Google Earth Engine 101 Part 1",
+   "channel": "Google Earth",
+   "published": "2020-08-03",
+   "seconds": 4625,
+   "views": 121788,
+   "chapters": []
+  },
+  "g0FDARaciiI": {
+   "title": "Deep Learning Object Detection Workflow in ArcGIS Pro",
+   "channel": "Esri Canada",
+   "published": "2023-07-04",
+   "seconds": 463,
+   "views": 49122,
+   "chapters": [
+    [
+     0,
+     "Introduction"
+    ],
+    [
+     21,
+     "Collect Training Data"
+    ],
+    [
+     146,
+     "Format Training Data"
+    ],
+    [
+     202,
+     "Train Deep Learning Model"
+    ],
+    [
+     301,
+     "Inspect Model Performance"
+    ],
+    [
+     370,
+     "Run model on new image"
+    ]
+   ]
+  },
+  "20ZMPALFAE0": {
+   "title": "How to use Deep learning model in ArcGIS Pro to extract Trees and Building",
+   "channel": "Made 4 Geek",
+   "published": "2023-05-08",
+   "seconds": 472,
+   "views": 42953,
+   "chapters": []
+  },
+  "6pqvhmSFllg": {
+   "title": "كورس ArcGIS pro من البدابة للاحتراف || Deep learning in ArcGIS pro || المحاضرة التاسعة والاربعون",
+   "channel": "maher hassan",
+   "published": "2025-10-29",
+   "seconds": 1799,
+   "views": 2608,
+   "chapters": [
+    [
+     0,
+     "مقدمة المحاضرة وأهمية الذكاء الاصطناعي في نظم المعلومات الجغرافية."
+    ],
+    [
+     50,
+     "شرح نظري لمفاهيم الذكاء الاصطناعي، التعلم الآلي، والتعلم العميق…"
+    ],
+    [
+     225,
+     "آلية عمل الشبكات العصبية الاصطناعية (ANN) ومفهوم الخلايا العصبية…"
+    ],
+    [
+     375,
+     "شرح الشبكات العصبية التلافيفية (CNN) ودورها في تحليل الصور والفلترة."
+    ],
+    [
+     465,
+     "كيفية تحميل بيانات التدريب ومكتبات الذكاء الاصطناعي من GitHub."
+    ],
+    [
+     650,
+     "التحقق من تراخيص البرنامج (Advanced License) وتفعيل Image Analyst."
+    ],
+    [
+     690,
+     "إدارة حزم البايثون (Package Manager) والتأكد من تثبيت مكتبات…"
+    ],
+    [
+     840,
+     "تطبيق عملي: استعراض صورة الأقمار الصناعية بالأشعة تحت الحمراء…"
+    ],
+    [
+     885,
+     "استخدام أداة Label Objects for Deep Learning لرسم عينات التدريب."
+    ],
+    [
+     1040,
+     "شرح أداة Export Training Data for Deep Learning لتقطيع الصور…"
+    ],
+    [
+     1245,
+     "مرحلة تدريب النموذج (Train Deep Learning Model) وشرح المعاملات…"
+    ],
+    [
+     1410,
+     "استعراض مصفوفة النتائج (Model Metrics) والمقارنة بين التوقعات والواقع."
+    ],
+    [
+     1450,
+     "تشغيل أداة Detect Objects Using Deep Learning لاستخراج المعالم…"
+    ],
+    [
+     1560,
+     "شرح مفهوم \"عتبة الثقة\" (Confidence Threshold) وتفسير النتائج."
+    ],
+    [
+     1725,
+     "فحص جدول البيانات الوصفية للمعالم المكتشفة آلياً والتأكد من دقتها."
+    ],
+    [
+     1795,
+     "خاتمة المحاضرة وتلخيص سير عمل الـ Deep Learning."
+    ]
+   ]
+  },
+  "DCVMqDqdq9c": {
+   "title": "A Beginners Guide to Drone2Map",
+   "channel": "Esri Australia",
+   "published": "2022-09-27",
+   "seconds": 484,
+   "views": 14015,
+   "chapters": []
+  },
+  "Rg6k4TdwLE8": {
+   "title": "ArcGIS Pro Complete Drone images processing Point Cloud, DSM, DTM, Orthoimage (No GCPs)",
+   "channel": "Made 4 Geek",
+   "published": "2026-01-26",
+   "seconds": 526,
+   "views": 6402,
+   "chapters": []
+  },
+  "iuk6q1USHKM": {
+   "title": "ArcGIS Pro - Linear Referencing/Measures",
+   "channel": "GIS Coordinated",
+   "published": "2024-12-04",
+   "seconds": 1306,
+   "views": 5085,
+   "chapters": []
+  },
+  "tgTxs35Xrds": {
+   "title": "Linear Referencing Basics",
+   "channel": "Keith Weber",
+   "published": "2021-03-29",
+   "seconds": 1218,
+   "views": 8731,
+   "chapters": []
+  },
+  "NGGK__Vvfh4": {
+   "title": "Implementation of a Linear Reference System (LRS) in the State Road Network",
+   "channel": "Hnit Baltic",
+   "published": "2021-04-29",
+   "seconds": 870,
+   "views": 1737,
+   "chapters": []
+  },
+  "HcESlqEBebU": {
+   "title": "Easily Create a Spatial Map Series in ArcGIS Pro",
+   "channel": "ArcGIS",
+   "published": "2023-02-09",
+   "seconds": 457,
+   "views": 56780,
+   "chapters": []
+  },
+  "FioJmySzc_s": {
+   "title": "Creating Layouts & Map Series in ArcGIS Pro",
+   "channel": "Adam Corcoran",
+   "published": "2023-09-12",
+   "seconds": 1409,
+   "views": 18390,
+   "chapters": []
+  },
+  "38FOgejdSRU": {
+   "title": "How to configure a layout in ArcGIS Pro using a map series",
+   "channel": "Esri UK",
+   "published": "2025-05-29",
+   "seconds": 368,
+   "views": 2097,
+   "chapters": [
+    [
+     96,
+     "Creating a layout in ArcGIS Pro"
+    ],
+    [
+     134,
+     "Creating a map series"
+    ],
+    [
+     203,
+     "Adding dynamic text to a map layout"
+    ],
+    [
+     315,
+     "Sharing your layout with others"
+    ]
+   ]
+  }
+ }
+}

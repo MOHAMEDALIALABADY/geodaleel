@@ -1,0 +1,31 @@
+{
+  "name": "geodaleel",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Arabic-first GIS solution finder: from a work problem to a clear GIS plan",
+  "scripts": {
+    "dev": "vite",
+    "data:refresh": "node scripts/refresh.mjs",
+    "data:build": "node scripts/build-index.mjs",
+    "build": "npm run data:build && tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "npm run data:build && vitest run"
+  },
+  "dependencies": {
+    "@fontsource-variable/alexandria": "^5.3.1",
+    "@fontsource-variable/vazirmatn": "^5.3.1",
+    "d3-contour": "^4.0.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/d3-contour": "^3.0.6",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.3",
+    "vitest": "^5.1.2"
+  }
+}

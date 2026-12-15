@@ -1,0 +1,60 @@
+import { useState } from 'react'
+import { ProblemSearch, SolutionCard } from '../components/bits'
+import { Terrain, ViewSwitch, type View } from '../components/Terrain'
+import { paths } from '../content/paths'
+import { solutions } from '../content/solutions'
+import { store, useApp } from '../lib/app'
+import { videos } from '../lib/data'
+
+const featured = ['data-errors', 'paper-forms', 'multi-editor', 'road-chainage', 'map-book', 'manager-report']
+
+export function Home() {
+  const { t, num } = useApp()
+  const [q, setQ] = useState('')
+  const [view, setView] = useState<View>('time')
+  const go = (text: string) => {
+    store.set('query', text)
+    location.hash = '#/solutions'
+  }
+  const withChapters = videos.filter((v) => v.chapters.length)
+
+  return (
+    <>
+      <section className="hero">
+        <h1>{t('من مشكلة في عملك إلى خطة GIS واضحة', 'From a work problem to a clear GIS plan')}</h1>
+        <p className="lead">
+          {t(
+            'صف مهمة تستهلك وقت فريقك. ستحصل على خطوات التنفيذ والأدوات والشرح المناسب، وتحسب العائد قبل أن تبدأ.',
+            'Describe a task that eats your team’s time. Get the steps, the tools and the right tutorial, and work out the return before you start.',
+          )}
+        </p>
+        <ProblemSearch value={q} onChange={setQ} onSubmit={go} />
+      </section>
+
+      <section>
+        <div className="bar">
+          <h2>{t('تضاريس المحتوى', 'The lay of the land')}</h2>
+          <ViewSwitch view={view} set={setView} />
+        </div>
+        <p className="sub">{t('كل نقطة فيديو تعليمي. القمم حيث يكثر الشرح، والسهول حيث يقل. اختر نقطة لتشغيلها.', 'Each point is a tutorial. Peaks are where teaching is dense, flats are where it is thin. Pick a point to play it.')}</p>
+        <Terrain view={view} />
+        <dl className="stats">
+          <div><dt>{t('حلول جاهزة', 'ready solutions')}</dt><dd>{num(solutions.length)}</dd></div>
+          <div><dt>{t('مسارات تعلّم', 'learning paths')}</dt><dd>{num(paths.length)}</dd></div>
+          <div><dt>{t('فيديو مفهرس', 'indexed videos')}</dt><dd>{num(videos.length)}</dd></div>
+          <div><dt>{t('فصلًا بتوقيت', 'timed chapters')}</dt><dd>{num(withChapters.reduce((s, v) => s + v.chapters.length, 0))}</dd></div>
+        </dl>
+      </section>
+
+      <section>
+        <div className="bar">
+          <h2>{t('مشكلات يواجهها كل فريق GIS', 'Problems every GIS team meets')}</h2>
+          <a href="#/solutions">{t('كل الحلول', 'All solutions')}</a>
+        </div>
+        <div className="cards">
+          {featured.map((id) => <SolutionCard key={id} s={solutions.find((s) => s.id === id)!} />)}
+        </div>
+      </section>
+    </>
+  )
+}
