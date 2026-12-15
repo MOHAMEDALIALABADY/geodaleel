@@ -1889,6 +1889,442 @@
      "Sharing your layout with others"
     ]
    ]
+  },
+  "HL3sBOsysk0": {
+   "title": "ArcGIS Pro | اجعل البرنامج يقوم بتحديد نظام الإحداثيات المناسب لمشروعك بشكل آلي",
+   "channel": "GIS 4 YOU",
+   "published": "2024-01-27",
+   "seconds": 491,
+   "views": 6930,
+   "chapters": []
+  },
+  "OtSh8yZxD1g": {
+   "title": "ArcGIS Pro | إدخال نظام الإحداثيات للمشروع والتعرف على بعض التفاصيل",
+   "channel": "GIS 4 YOU",
+   "published": "2024-01-27",
+   "seconds": 655,
+   "views": 11208,
+   "chapters": []
+  },
+  "xoUNfKtoz4k": {
+   "title": "How to Apply Geographic Transformation in ArcGIS Pro (7-Parameter Datum Transformation)",
+   "channel": "Geomatics Engineer",
+   "published": "2026-03-07",
+   "seconds": 784,
+   "views": 397,
+   "chapters": []
+  },
+  "BDEwgALrL68": {
+   "title": "Projections and Datums in ArcGIS Pro (#2 of 5): Examples and Reasons to Project",
+   "channel": "Jenness Enterprises: Adventures in GIS",
+   "published": "2022-08-22",
+   "seconds": 1202,
+   "views": 475,
+   "chapters": []
+  },
+  "8g2XOtj6DkE": {
+   "title": "How to Change CRS Fast & Easy in ArcGIS Pro — Project & Define Projection Explained",
+   "channel": "Delta Base Core",
+   "published": "2026-05-12",
+   "seconds": 178,
+   "views": 132,
+   "chapters": []
+  },
+  "Kwk5ndihFd0": {
+   "title": "Georeferencing a DWG in ArcGIS Pro",
+   "channel": "eGIS Associates",
+   "published": "2019-03-28",
+   "seconds": 881,
+   "views": 57019,
+   "chapters": []
+  },
+  "qRKpGyOeQ_Q": {
+   "title": "Georeference CAD data—ArcGIS Pro",
+   "channel": "Gis Arab Center",
+   "published": "2022-11-01",
+   "seconds": 347,
+   "views": 2003,
+   "chapters": []
+  },
+  "aBKbtQTWV7I": {
+   "title": "طريقة دمج Civil 3D مع ArcGIS Pro خطوة بخطوة | شرح BIM to GIS",
+   "channel": "RAGEOMATICS",
+   "published": "2026-04-05",
+   "seconds": 255,
+   "views": 391,
+   "chapters": []
+  },
+  "XD5dYnsNUk4": {
+   "title": "BIM to GIS Made Easy: GeoReferencing Revit Models in ArcGIS Pro",
+   "channel": "ELITE GEOSPATIAL",
+   "published": "2026-06-11",
+   "seconds": 563,
+   "views": 696,
+   "chapters": []
+  },
+  "sbcQVlA-U6U": {
+   "title": "Tips & Tricks to Optimize your ArcGIS Enterprise for Speed",
+   "channel": "ROK Technologies",
+   "published": "2024-12-10",
+   "seconds": 3679,
+   "views": 770,
+   "chapters": []
+  },
+  "jys3PD3tzmY": {
+   "title": "ArcGIS Enterprise: Tuning and Scaling",
+   "channel": "Esri Events",
+   "published": "2021-05-17",
+   "seconds": 3297,
+   "views": 4394,
+   "chapters": []
+  },
+  "6HP2-zkpvv8": {
+   "title": "compress geodatabase, diagnose version metadata/tables, re-build indexes and Analyze datasets",
+   "channel": "GISdonwell",
+   "published": "2019-09-14",
+   "seconds": 456,
+   "views": 185,
+   "chapters": []
+  },
+  "hXgWHoVxdJI": {
+   "title": "How to Backup ArcGIS Enterprise: Utilizing WebGIS DR",
+   "channel": "GeoMarvel",
+   "published": "2022-02-26",
+   "seconds": 573,
+   "views": 11546,
+   "chapters": []
+  },
+  "JIutVBlcOaA": {
+   "title": "Restore ArcGIS Enterprise Using the webgisdr Utility",
+   "channel": "GeoMarvel",
+   "published": "2022-04-22",
+   "seconds": 445,
+   "views": 5427,
+   "chapters": []
+  },
+  "pP0tbxFeYAE": {
+   "title": "Automate ArcGIS Enterprise Backup",
+   "channel": "GIS INFO",
+   "published": "2023-03-07",
+   "seconds": 875,
+   "views": 2578,
+   "chapters": []
+  },
+  "OMZD7XknYAE": {
+   "title": "ArcGIS Enterprise: High Availability and Disaster Recovery",
+   "channel": "Esri Events",
+   "published": "2021-05-14",
+   "seconds": 3144,
+   "views": 5176,
+   "chapters": []
+  },
+  "DQAQcvcrCCs": {
+   "title": "ArcGIS Enterprise: Security Best Practices",
+   "channel": "Esri Events",
+   "published": "2021-05-17",
+   "seconds": 2961,
+   "views": 4042,
+   "chapters": []
+  },
+  "YeCv1RP862g": {
+   "title": "ArcGIS Enterprise: Security Best Practices | 2025 Esri UAE User Conference",
+   "channel": "gistec",
+   "published": "2025-04-03",
+   "seconds": 1240,
+   "views": 314,
+   "chapters": []
+  },
+  "DsEODkF8wCs": {
+   "title": "Building Security into Your ArcGIS System",
+   "channel": "Esri Developers",
+   "published": "2026-07-29",
+   "seconds": 3883,
+   "views": 392,
+   "chapters": [
+    [
+     0,
+     "Intro"
+    ],
+    [
+     7,
+     "Overview"
+    ],
+    [
+     54,
+     "Agenda"
+    ],
+    [
+     125,
+     "Guidance - Hardening Guide, Security Advisor"
+    ],
+    [
+     598,
+     "Demos"
+    ],
+    [
+     604,
+     "Automation & authentication"
+    ],
+    [
+     629,
+     "Machine authentication"
+    ],
+    [
+     2227,
+     "Certificates with Let's Encrypt/Certbot"
+    ],
+    [
+     3241,
+     "Questions"
+    ]
+   ]
+  },
+  "ic8Vf62bWlk": {
+   "title": "Exploring and Importing Metadata in ArcGIS Pro",
+   "channel": "ArcGIS",
+   "published": "2023-07-26",
+   "seconds": 331,
+   "views": 9799,
+   "chapters": []
+  },
+  "YpwV1rvrlkI": {
+   "title": "Creating Metadata in ArcGIS Pro",
+   "channel": "James Ellis",
+   "published": "2025-03-17",
+   "seconds": 697,
+   "views": 1584,
+   "chapters": []
+  },
+  "5zUQxNDR_aw": {
+   "title": "Design a Geodatabase",
+   "channel": "Esri Events",
+   "published": "2020-04-27",
+   "seconds": 1775,
+   "views": 33287,
+   "chapters": []
+  },
+  "4QTVG8Z-EXo": {
+   "title": "Metadata Management Tips and Tricks for your Geodatabase",
+   "channel": "Katie Scheurer",
+   "published": "2020-01-29",
+   "seconds": 519,
+   "views": 2146,
+   "chapters": []
+  },
+  "DsHia610YrI": {
+   "title": "#شكبات_المرافق || شبكة المياه Water utility network || خطوة بخطوة مع ArcGIS || المحاضرة الاولى",
+   "channel": "maher hassan",
+   "published": "2026-04-04",
+   "seconds": 1242,
+   "views": 4461,
+   "chapters": [
+    [
+     0,
+     "مقدمة المحاضرة والتعريف بموضوع شبكات مياه الشرب."
+    ],
+    [
+     50,
+     "استعراض مفاهيم إدارة الشبكات والأهداف من استخدام Utility Network."
+    ],
+    [
+     123,
+     "شرح سيناريو مشروع الإنشاءات الجديد وضرورة عزل الخدمة."
+    ],
+    [
+     182,
+     "بدء التطبيق العملي داخل ArcGIS Pro وتحميل بيانات شبكة المياه."
+    ],
+    [
+     271,
+     "استخدام أداة Find Subnetwork للتعرف على مناطق التوزيع والضغط."
+    ],
+    [
+     340,
+     "استعراض بيانات ومعلومات الشبكة الفرعية (مثل أطوال المواسير)."
+    ],
+    [
+     381,
+     "شرح وتنفيذ \"تتبع العزل\" (Isolation Trace) لتحديد نطاق التأثير."
+    ],
+    [
+     464,
+     "إضافة نقطة البداية (Starting Point) وتحديد الصمامات القابلة للتشغيل…"
+    ],
+    [
+     574,
+     "تحديد الأصول المتأثرة (Affected Assets) بالكامل نتيجة الإغلاق."
+    ],
+    [
+     673,
+     "عرض معلومات وقت وتاريخ انقطاع الخدمة المخطط له."
+    ],
+    [
+     735,
+     "تكرار عملية التتبع لخط مياه آخر وتحديد المحابس المسؤولة عن قفله."
+    ],
+    [
+     905,
+     "إحصاء عدد المشتركين والعدادات المتأثرة (41 مشترك في منطقة المثال)."
+    ],
+    [
+     980,
+     "رسم \"مناطق الانقطاع\" (Outage Areas) يدوياً واستخراج قوائم المشتركين…"
+    ],
+    [
+     1216,
+     "خاتمة المحاضرة."
+    ]
+   ]
+  },
+  "kb-qGfYQcq4": {
+   "title": "Understanding the Utility Network | #EsriDevTech2026",
+   "channel": "Esri Developers",
+   "published": "2026-07-13",
+   "seconds": 3351,
+   "views": 2502,
+   "chapters": [
+    [
+     0,
+     "Intro"
+    ],
+    [
+     59,
+     "Agenda"
+    ],
+    [
+     132,
+     "Introduction and overview"
+    ],
+    [
+     898,
+     "Demo: Introduction and overview"
+    ],
+    [
+     1409,
+     "What problems can it solve?"
+    ],
+    [
+     1584,
+     "Question:"
+    ],
+    [
+     1608,
+     "Is this network limited to only utility networks…"
+    ],
+    [
+     1733,
+     "Demo: Advanced concepts"
+    ],
+    [
+     2698,
+     "Question about the Validate consistency menu item"
+    ],
+    [
+     2758,
+     "Where can you use it?"
+    ],
+    [
+     2945,
+     "Where to go from here? (What's new)"
+    ],
+    [
+     3096,
+     "Questions"
+    ]
+   ]
+  },
+  "J7M7aFXTWpg": {
+   "title": "Deriving Rivers and Watersheds using ArcGIS Pro",
+   "channel": "GeoDelta Labs",
+   "published": "2023-05-04",
+   "seconds": 2028,
+   "views": 97201,
+   "chapters": []
+  },
+  "0DVVihogMQ0": {
+   "title": "How to Perform Hydrology Analysis and Flood Risk Mapping in ArcGIS? A Complete Tutorial.",
+   "channel": "HealthGIS",
+   "published": "2022-06-16",
+   "seconds": 2526,
+   "views": 173191,
+   "chapters": [
+    [
+     0,
+     "Purpose of the lab"
+    ],
+    [
+     69,
+     "Load DEM/Slope, Landcover, and precipitation data"
+    ],
+    [
+     461,
+     "Hillshade/shaded relief map"
+    ],
+    [
+     639,
+     "Hydrology Analysis (Fill, Flow Direction, Flow Accumulation, Extract Streams)"
+    ],
+    [
+     1468,
+     "Proximity to streams"
+    ],
+    [
+     1567,
+     "Reclassify all criteria (rate/score all layers)"
+    ],
+    [
+     2177,
+     "Generate Flood Risk Map: Combine layers based on given weights"
+    ]
+   ]
+  },
+  "g20DwQ1hNY4": {
+   "title": "Flood Simulation Using ArcGIS Pro 3.3",
+   "channel": "HydroMohsen",
+   "published": "2024-05-18",
+   "seconds": 507,
+   "views": 38149,
+   "chapters": []
+  },
+  "FX2u5GeWytw": {
+   "title": "ArcGIS Pro Suitability Modeler",
+   "channel": "Esri Events",
+   "published": "2020-07-13",
+   "seconds": 337,
+   "views": 31126,
+   "chapters": []
+  },
+  "jWjets9L3xI": {
+   "title": "تحليل الملاءمة المكانية باستخدام ArcGIS Pro | Path Distance و Weighted Overlay",
+   "channel": "Naser geographical",
+   "published": "2026-01-05",
+   "seconds": 840,
+   "views": 3081,
+   "chapters": []
+  },
+  "VE8qESy_G14": {
+   "title": "Introduction: Change Detection Wizard in ArcGIS Pro 2.7",
+   "channel": "ArcGIS",
+   "published": "2021-03-10",
+   "seconds": 263,
+   "views": 15978,
+   "chapters": []
+  },
+  "_j5yLjjGS9c": {
+   "title": "Change detection in ArcGIS Pro",
+   "channel": "Geospatial Solution",
+   "published": "2022-11-21",
+   "seconds": 634,
+   "views": 21817,
+   "chapters": []
+  },
+  "GhpJxa3veAw": {
+   "title": "ArcGIS Online: Administration Basics",
+   "channel": "ArcGIS",
+   "published": "2024-09-09",
+   "seconds": 250,
+   "views": 5221,
+   "chapters": []
   }
  }
 }

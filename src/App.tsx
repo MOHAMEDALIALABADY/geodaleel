@@ -3,6 +3,7 @@ import { Player } from './components/Player'
 import { useApp, useRoute } from './lib/app'
 import { index } from './lib/data'
 import { Analysis } from './pages/Analysis'
+import { Expert } from './pages/Expert'
 import { Home } from './pages/Home'
 import { KnowledgeMap } from './pages/KnowledgeMap'
 import { Paths } from './pages/Paths'
@@ -14,6 +15,7 @@ import { site } from './site'
 const nav = [
   ['home', 'الرئيسية', 'Home'],
   ['solutions', 'الحلول', 'Solutions'],
+  ['expert', 'ركن الخبير', 'Expert corner'],
   ['roi', 'حاسبة العائد', 'ROI calculator'],
   ['paths', 'مسارات التعلّم', 'Learning paths'],
   ['videos', 'الفيديوهات', 'Videos'],
@@ -54,6 +56,7 @@ export function App() {
       </header>
       <main id="main" tabIndex={-1}>
         {page === 'solutions' ? arg ? <SolutionPage key={arg} id={arg} /> : <Solutions />
+          : page === 'expert' ? <Expert id={arg} />
           : page === 'roi' ? <Roi key={arg} id={arg} />
           : page === 'paths' ? <Paths />
           : page === 'videos' ? <Videos />

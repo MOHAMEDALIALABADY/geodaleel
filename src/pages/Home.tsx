@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import { ExpertCards } from './Expert'
 import { ProblemSearch, SolutionCard } from '../components/bits'
 import { Terrain, ViewSwitch, type View } from '../components/Terrain'
 import { paths } from '../content/paths'
@@ -54,6 +55,12 @@ export function Home() {
         <div className="cards">
           {featured.map((id) => <SolutionCard key={id} s={solutions.find((s) => s.id === id)!} />)}
         </div>
+      </section>
+
+      <section>
+        <h2>{t('ركن الخبير', 'Expert corner')}</h2>
+        <p className="sub">{t('أدوات للقرارات التي يصعب التراجع عنها.', 'Tools for decisions that are hard to undo.')}</p>
+        <ExpertCards />
       </section>
     </>
   )

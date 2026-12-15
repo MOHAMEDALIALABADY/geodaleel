@@ -1,4 +1,5 @@
 import type { L } from '../lib/types'
+import { moreSolutions } from './solutions-more'
 
 export type Team = 'field' | 'data' | 'analysis' | 'admin' | 'management'
 
@@ -25,7 +26,7 @@ export interface Solution {
   videos: string[]
 }
 
-export const solutions: Solution[] = [
+const coreSolutions: Solution[] = [
   {
     id: 'paper-forms',
     team: 'field',
@@ -357,3 +358,5 @@ export const solutions: Solution[] = [
     videos: ['gPC9C9Ld9LE', 'bK9Je14BXbI', 'RlGluu9MkKE', 'FKzw9HJ6XYA'],
   },
 ]
+
+export const solutions = [...coreSolutions, ...moreSolutions]

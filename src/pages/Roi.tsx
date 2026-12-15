@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import { depth } from '../content/depth'
 import { solutions } from '../content/solutions'
 import { sandboxed, useApp } from '../lib/app'
 import { pick } from '../lib/data'
@@ -93,6 +94,9 @@ export function Roi({ id }: { id?: string }) {
         <ol>{s.steps.map((x) => <li key={x.en}>{t(x)}</li>)}</ol>
         <p><b>{t('معيار النجاح', 'Success check')}:</b> {t(s.check)}</p>
         <p><b>{t('انتبه', 'Watch out')}:</b> {t(s.caution)}</p>
+        <p><b>{t('لا تبدأ به إذا', 'Do not start this if')}:</b> {t(depth[s.id].avoid)}</p>
+        <p><b>{t('ما تحتاجه قبل البدء', 'What you need first')}:</b> {t(depth[s.id].need)}</p>
+        <p><b>{t('ما يغفله كثيرون', 'What many teams miss')}:</b> {t(depth[s.id].insight)}</p>
         {r && (
           <>
             <h2>{t('تقدير العائد', 'Estimated return')}</h2>

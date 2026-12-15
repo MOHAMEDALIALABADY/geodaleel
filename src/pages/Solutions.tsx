@@ -1,5 +1,6 @@
 import { useMemo, useState } from 'react'
 import { Chain, ProblemSearch, SolutionCard, VideoRow } from '../components/bits'
+import { depth } from '../content/depth'
 import { solutions, teams, type Team } from '../content/solutions'
 import { store, useApp } from '../lib/app'
 import { levels, pick } from '../lib/data'
@@ -60,6 +61,12 @@ export function SolutionPage({ id }: { id: string }) {
           <p>{t(s.check)}</p>
           <h3>{t('انتبه', 'Watch out')}</h3>
           <p className="warn">{t(s.caution)}</p>
+          <h3>{t('لا تبدأ به إذا', 'Do not start this if')}</h3>
+          <p>{t(depth[s.id].avoid)}</p>
+          <h3>{t('ما تحتاجه قبل البدء', 'What you need first')}</h3>
+          <p>{t(depth[s.id].need)}</p>
+          <h3>{t('ما يغفله كثيرون', 'What many teams miss')}</h3>
+          <p className="insight">{t(depth[s.id].insight)}</p>
           <a className="btn" href={`#roi--${s.id}`}>{t('احسب العائد وحمّل الخطة', 'Work out the return and get the plan')}</a>
         </div>
         <div>
