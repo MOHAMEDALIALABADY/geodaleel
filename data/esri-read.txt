@@ -671,3 +671,241 @@
 2344|ارسم منطقة محظورة ليصل تنبيه لمن يدخلها (Geofence).|Draw a no-entry area so anyone entering gets an alert (geofence).
 3029|وزّع التراخيص بحسب الدور: مشاهد، أو محرر، أو عامل ميداني.|Give licences by role: viewer, editor or mobile worker.
 !لا تعتمد على التنبيه وحده في السلامة، فالموقع في الفيديو يتحدث كل 30 ثانية تقريبًا.|Do not rely on the alert alone for safety: in the video the position updates about every 30 seconds.
+# Dashboards and web apps
+@ailBP64xOY4|read
+15|تصفح معرض تطبيقات Esri لترى أمثلة جاهزة.|Browse Esri’s app galleries for examples.
+26|حدد جمهورك والرسالة التي تريد إيصالها.|Decide on your audience and message.
+34|جهّز خريطة أو مشهدًا واضحًا قبل التطبيق.|Prepare a clear map or scene before the app.
+42|اختر الأداة: Instant Apps للأسرع، وExperience Builder للتخصيص.|Choose the builder: Instant Apps for speed, Experience Builder for custom work.
+57|أو StoryMaps للسرد، وDashboards للأرقام على شاشة واحدة.|Or StoryMaps for a narrative, Dashboards for figures on one screen.
+82|عاين قالبين أو ثلاثة قبل أن تختار.|Preview a couple of templates before choosing.
+@UOIkN8-NpIw|read
+63|جهّز صفحة HTML بسيطة وافتحها في المتصفح.|Prepare a simple HTML page and open it in the browser.
+93|اجعل مشاركة خريطة الويب عامة Public.|Set the web map’s sharing to public.
+120|من إعدادات الخريطة اختر Embed map.|In the map’s settings choose Embed map.
+140|اختر ما يظهر: العنوان، ومفتاح الخريطة، والمظهر الداكن.|Choose what shows: title, legend, dark mode.
+165|أوقف التكبير بالتمرير حتى لا يعلق القارئ في الخريطة.|Keep scroll zoom off so readers do not get stuck in the map.
+185|اختر iframe وانسخ الكود.|Choose iframe and copy the code.
+210|الصق الكود داخل الصفحة واحفظ ثم حدّث المتصفح.|Paste it into the page, save and refresh.
+254|اجعل العرض 100% ليملأ الشاشة.|Set the width to 100% to fill the screen.
+!الخريطة العامة يراها كل من معه الرابط. لا تضمّن بهذه الطريقة بيانات غير مصرح بنشرها.|Anyone with the link can see a public map. Do not embed data this way unless it may be published.
+@rni0vTLodZE|read
+75|سجّل الدخول وافتح خريطة جديدة.|Sign in and open a new map.
+97|ابحث عن الطبقة في ArcGIS Online واختر الأحدث تحديثًا.|Search ArcGIS Online for the layer and take the most recently updated.
+123|احفظ الخريطة.|Save the map.
+149|من Create app اختر Dashboards.|From Create app choose Dashboards.
+194|فعّل البحث ومفتاح الخريطة وتبديل الخلفية.|Turn on search, legend and basemap switcher.
+242|أضف مخططًا دائريًا واختر الحقل الذي يقسم البيانات.|Add a pie chart and choose the field that splits the data.
+371|طابق ألوان المخطط مع ألوان الخريطة.|Match the chart’s colours to the map.
+415|من Actions اجعل النقر على المخطط يصفّي الخريطة.|In Actions make a click on the chart filter the map.
+486|أضف مؤشرًا رقميًا Indicator.|Add an indicator.
+589|أضف مخططًا متسلسلًا بحسب السنة.|Add a serial chart by year.
+679|اجعله يصفّي الخريطة والمخطط الدائري معًا.|Make it filter both the map and the pie chart.
+752|جرّب النقر على كل عنصر ثم احفظ.|Click each element to test, then save.
+@8if1f7JHuRM|read
+98|ابدأ من طبقة البيانات، وافتحها في خريطة.|Start from the feature layer and open it in a map.
+193|انسخ الطبقة لتعرض النوع مرة ودرجة الخطر مرة.|Copy the layer to show type once and risk level once.
+242|لوّن كل نسخة بحقلها.|Style each copy by its own field.
+350|تدرّج بالألوان من الآمن إلى الخطر.|Grade the colours from safe to dangerous.
+427|احفظ الخريطة، ثم أنشئ منها لوحة.|Save the map, then create a dashboard from it.
+516|اختر المظهر ولون النص قبل إضافة العناصر.|Pick the theme and text colour before adding elements.
+572|فعّل مفتاح الخريطة وإظهار الطبقات.|Turn on the legend and layer visibility.
+627|أضف عنوانًا، ثم لوحة جانبية تشرح المحتوى.|Add a header, then a side panel explaining the content.
+809|أضف مخططًا دائريًا للأنواع بألوان الخريطة نفسها.|Add a pie chart of types in the map’s colours.
+1046|أضف مخطط أعمدة لدرجة الخطر وسمِّ المحورين.|Add a column chart of risk level and label both axes.
+1260|أضف Action من نوع Filter إلى كل مخطط.|Add a filter action to each chart.
+1401|احفظ، ثم شارك الرابط من صفحة اللوحة.|Save, then share the link from the dashboard’s page.
+!احفظ كل بضع دقائق، فالعمل يجري على الويب مباشرة.|Save every few minutes, since you are working online.
+@ZV_hDDcy-m8|read
+90|افتح Dashboards من قائمة التطبيقات وأنشئ لوحة جديدة.|Open Dashboards from the app launcher and create one.
+190|أضف الخريطة أول عنصر، وفعّل مفتاحها والتكبير.|Add the map first with legend and zoom on.
+401|أضف مخططًا متسلسلًا لعدد البلاغات حسب النوع.|Add a serial chart counting reports by type.
+568|أضف مخططًا زمنيًا يعرض الاتجاه بالشهر والسنة.|Add a trend chart by month and year.
+685|أضف مخططًا دائريًا لحالة الاستجابة.|Add a pie chart of response status.
+872|أضف مؤشرات، وغيّر العدّ إلى Sum عند جمع قيم حقل.|Add indicators, switching count to sum when adding up a field.
+1167|أضف العنوان Header ثم رتّب العناصر بالسحب.|Add the header, then drag elements into place.
+1316|أضف في العنوان قائمة تصفية للمنطقة.|Add an area filter in the header.
+1424|فعّل Actions لكل عنصر حتى تتغير معًا.|Turn on actions for each element so they change together.
+1599|أضف شريطًا جانبيًا فيه فلتر النوع والسنة.|Add a sidebar with type and year filters.
+1859|اجعل الشريط قابلًا للطي.|Make the sidebar collapsible.
+1926|احفظ واختر المظهر.|Save and choose a theme.
+!كثير من المستخدمين لا يعرف أن المخطط قابل للنقر، فأضف فلترًا ظاهرًا دائمًا.|Many users do not know a chart can be clicked, so always add a visible filter.
+@vjReZbdwxGg|read
+294|ابدأ بالسؤال: من سيستخدم التطبيق؟ وما الذي لا غنى عنه؟|Start by asking who will use it and what is essential.
+343|اعرف قوالب Experience Builder الثلاثة: شاشة كاملة، وشبكة، وصفحة تمرير.|Know Experience Builder’s three kinds: full screen, grid, scrolling page.
+511|استفد من حريته في التخطيط والأحجام لكل الشاشات.|Use its freedom in layout and sizing for all screens.
+630|اعرف حدّه: لا يمكنك تغيير تسلسل العمل داخل الأداة.|Know its limit: you cannot change the flow inside a widget.
+888|في VertiGIS Studio Web ابنِ السلوك من أوامر وأحداث.|In VertiGIS Studio Web build behaviour from commands and events.
+1041|اربط وظيفة بطبقة محددة فقط.|Attach a function to one layer only.
+1299|افصل نسخ التطوير والاختبار والإنتاج.|Keep development, test and production copies apart.
+1486|اختر Experience Builder للعرض العام، وVertiGIS لأدوات العمل المتخصصة.|Choose Experience Builder for public viewing, VertiGIS for specialised work tools.
+!المتحدثان يقدمان دورات في VertiGIS، وهو منتج إضافي مدفوع. ابدأ بما لديك.|The speakers offer VertiGIS training, and it is a paid extra. Start with what you have.
+@kGmpnREjonY|read
+143|اقرأ مقال Esri عن مهارة بناء أدوات Experience Builder.|Read Esri’s article on the skill for building Experience Builder widgets.
+168|اطلب من مساعد برمجي قراءة المقال وتجهيز بيئة التطوير على جهازك.|Ask a coding assistant to read it and set up the developer edition on your computer.
+192|كرّر المحاولات حتى تعمل الأداة، وراقب الاستهلاك.|Iterate until the widget works, and watch usage.
+217|حدد فكرة واحدة: أداة تصف الخريطة بالكلمات.|Pick one idea: a widget that describes the map in words.
+242|ترسل الأداة صورة الخريطة إلى نموذج ذكاء اصطناعي فيعيد نصًا.|The widget sends the map image to an AI model and gets text back.
+262|حوّل النص إلى صوت ليستفيد منه المكفوفون.|Turn the text into audio for blind users.
+!الأداة ترسل صورة خريطتك إلى خدمة خارجية. لا تجربها على بيانات عملك قبل موافقة جهتك.|This widget sends your map image to an outside service. Do not try it on work data without approval.
+@t4wcERcfz4M|read
+31|اسأل المستخدمين: ماذا يريدون أن يروا وكيف؟|Ask users what they want to see and how.
+96|وحّد الرموز والألوان والتسميات بين كل الفروع.|Standardise codes, colours and names across every branch.
+140|اجمع البيانات في قاعدة Enterprise واحدة.|Bring the data into one Enterprise database.
+262|استبدل دفاتر الميدان بنموذج Survey123.|Replace field notebooks with a Survey123 form.
+329|أعطِ المشرفين المخططات في Field Maps بدل الورق.|Give supervisors their plans in Field Maps, not on paper.
+446|ابنِ أدوات خاصة حين لا تكفي الأدوات الجاهزة.|Build your own widgets when the ready ones fall short.
+705|أتح تحميل بيانات الاستشاري ومقارنتها ببياناتك.|Let users load a consultant’s data and compare it with yours.
+881|حدد لكل مستخدم منطقته فقط.|Limit each user to their own area.
+977|ضع قواعد تحقق ترفض أي رمز غير معتمد.|Add checks that reject any code not approved.
+!التوحيد أخذ منهم نحو 5 سنوات بحسب المتحدث. ابدأ به قبل التطبيق.|The speaker says standardising took them about 5 years. Start with it, before the app.
+@m6ZzUQTfs0I|read
+587|افتح Experience Builder وأنشئ تجربة جديدة.|Open Experience Builder and create a new experience.
+631|عاين القوالب قبل أن تختار.|Preview templates before choosing.
+772|اختر المظهر Theme.|Pick the theme.
+818|أضف مصادر البيانات: خريطة أو أكثر.|Add data sources: one map or more.
+909|اربط عنصر الخريطة بالمصدر.|Connect the map element to its source.
+999|أضف أدوات: مشاركة، وفلتر بعبارة SQL.|Add widgets: share, and a filter with an SQL expression.
+1151|افتح قفل التخطيط لتستطيع إضافة عناصر.|Unlock the layout so you can add elements.
+1224|أضف Bookmarks واربطها بالخريطة.|Add bookmarks and connect them to the map.
+1473|عدّل التخطيط لشاشة الجهاز اللوحي ثم الهاتف.|Adjust the layout for tablet, then phone.
+1611|أضف صفحة بداية فيها زر ينقل إلى الخريطة.|Add a start page with a button to the map.
+1920|احفظ وعاين، ثم انشر.|Save, preview, then publish.
+!على الهاتف انقل العنصر إلى قائمة الانتظار Pending ولا تحذفه، فالحذف يزيله من كل الشاشات.|For phones move an element to Pending. Deleting removes it from the whole experience.
+@ItkxDZUWEH4|read
+69|حدد القرار الذي تخدمه اللوحة قبل بنائها.|Decide which decision the dashboard serves before building.
+253|اجمع البيانات وارفعها، ثم ابنِ خريطة الويب.|Collect and upload the data, then build the web map.
+558|أضف سجلًا جديدًا من الخريطة لتحديث اللوحة.|Add a record on the map to update the dashboard.
+762|احفظ الخريطة ثم أنشئ منها لوحة.|Save the map, then create a dashboard from it.
+837|أضف مؤشر العدد الكلي مع عنوان وأيقونة.|Add a total indicator with a title and icon.
+950|كرر المؤشر بفلتر لكل حالة.|Repeat it with a filter for each status.
+1190|أضف مخططًا بالفئة العمرية، وقسّمه حسب الجنس.|Add a chart by age group, split by gender.
+1426|اربط المخطط بالمؤشرات والخريطة من Actions.|Link the chart to the indicators and map in Actions.
+1620|أضف قائمة تعرض حقولها داخل أقواس {}.|Add a list that shows its fields inside {} brackets.
+1771|اربط القائمة بطبقتين عبر حقل الرقم المشترك.|Link the list to two layers through a shared ID field.
+1869|أضف لوحة تفاصيل، ثم العنوان والشعار.|Add a details panel, then the header and logo.
+1964|اختر المظهر الداكن أو الفاتح.|Choose a dark or light theme.
+!حقل رقم مشترك بين الطبقات يجعل النقر على القائمة يصفّي الخريطة كلها. جهّزه من البداية.|A shared ID across layers lets a click on the list filter the whole map. Prepare it from the start.
+@cQsgS9xAE4c|read
+274|حدد نوع اللوحة: تشغيلية للفرق، أو تحليلية للمديرين، أو استراتيجية للتنفيذيين.|Choose the kind: operational for teams, analytical for managers, strategic for executives.
+790|قرر كيف ستصل البيانات وكم مرة تُحدّث.|Decide how data arrives and how often it updates.
+1050|ابدأ بخريطة ويب نظيفة، وأبقِ الطبقات المهمة فقط.|Start with a clean web map, keeping only the layers that matter.
+1200|اختر خلفية هادئة، فصور الأقمار ليست مطلوبة دائمًا.|Pick a quiet basemap; imagery is not always needed.
+1224|صمم نافذة منبثقة فيها ما يفيد المدير، لا رقم المعرّف.|Design a pop-up with what a manager needs, not the ID.
+1588|اسأل: ما السؤال الذي تجيب عنه اللوحة؟|Ask which question the dashboard answers.
+2385|اجعل المخطط الدائري 6 فئات أو أقل، واجمع الصغيرة معًا.|Keep pie charts to 6 categories or fewer, grouping small ones.
+2672|لوّن المؤشر بالشروط: أخضر ضمن الحد، وأحمر فوقه.|Colour indicators by rule: green within the limit, red above.
+2797|في القوائم اعرض اسم الفريق والمدة بدل Object ID.|In lists show team name and duration, not the object ID.
+3092|وحّد ألوان الخريطة والمخططات، واستخدم هوية جهتك.|Match map and chart colours and use your organisation’s identity.
+3293|بعد اعتماد اللوحة أنشئ نسخة للهاتف.|Once approved, make a phone version.
+!الفيديو من 2020، واسم المنتج اليوم ArcGIS Dashboards. مبادئ التصميم ما زالت صالحة.|The video is from 2020; the product is now ArcGIS Dashboards. The design principles still hold.
+@rXtpk9slSK8|read
+414|ابدأ بسؤال لا ببيانات: من المستخدم؟ وما القرار؟|Start with a question, not data: who is the user and what is the decision?
+649|ضع الأهم في أعلى الصفحة، والتفاصيل في الأسفل.|Put what matters most at the top and details at the bottom.
+1957|أنشئ اللوحة من قائمة التطبيقات أو من الخريطة.|Create the dashboard from the app launcher or the map.
+2179|أضف الخريطة وفعّل الأدوات المطلوبة فقط.|Add the map and turn on only the tools you need.
+2303|أضف مؤشرًا وصفِّه بالنوع والمنطقة.|Add an indicator filtered by type and area.
+2498|اضغط Shift أثناء السحب لتجميع العناصر.|Hold Shift while dragging to group elements.
+3445|في الجدول اختر Features لتظهر السجلات نفسها.|In the table choose features to show the records themselves.
+3547|لوّن الصف بعبارة Arcade: أصفر أو أحمر إذا تأخرت الاستجابة.|Colour rows with Arcade: yellow or red when response is late.
+3594|اربط الجدول بالخريطة: تمييز وانتقال ونافذة.|Link the table to the map: flash, pan and pop-up.
+4183|أضف شاشة ترحيب تشرح اللوحة.|Add a splash screen explaining the dashboard.
+4302|أضف عرض الهاتف وانسخ إليه المؤشرات المهمة دون الجدول.|Add a mobile view and copy in key indicators, not the table.
+!اختبار الخمس ثوانٍ: إن لم يفهم المستخدم غرض اللوحة خلالها فبسّطها.|The five-second test: if a user cannot grasp the purpose in that time, simplify.
+@LOLebRvoYE8|read
+559|حدد الغرض والمستخدم قبل اختيار الأداة.|Settle purpose and user before choosing the tool.
+2136|أنشئ تجربة من قالب فارغ.|Create an experience from a blank template.
+2160|أضف الخريطة بملء الشاشة واضبط العرض الابتدائي.|Add a full-screen map and set the starting view.
+2225|أضف عمودًا على اليسار للنصوص والمخططات.|Add a column on the left for text and charts.
+2356|أضف مخططًا دائريًا واربطه بالطبقة.|Add a pie chart and connect it to the layer.
+2722|حدد ما يظهر حين لا يختار المستخدم شيئًا.|Set what shows when the user has selected nothing.
+3243|اربط النص بالبيانات ليتغير مع اختيار المعلم.|Connect the text to data so it changes with the selected feature.
+3598|أضف البحث، واجعله يقرّب الخريطة إلى النتيجة.|Add search and have it zoom the map to the result.
+3718|أضف صفحة ثانية تعرض لوحة جاهزة عبر Embed.|Add a second page embedding an existing dashboard.
+3814|أضف قائمة للتنقل بين الصفحتين.|Add a menu to move between pages.
+4046|عدّل التخطيط للجهاز اللوحي والهاتف.|Adjust the layout for tablet and phone.
+4508|انشر، ثم حدد من يراه من إعدادات المشاركة.|Publish, then set who can see it in sharing.
+4624|احفظ التصميم قالبًا لتعيد استخدامه.|Save the design as a template to reuse.
+!لا يظهر خيار المحتوى الديناميكي إلا بعد ربط النص بالبيانات. وهذا أكثر ما يُنسى.|The dynamic content option only appears after you connect the text to data. This is the step people forget.
+@-ze9jDWSeBY|read
+886|تأكد أولًا أن الأدوات الجاهزة لا تكفي.|First make sure the ready widgets are not enough.
+1130|نزّل نسخة المطورين Developer Edition.|Download the Developer Edition.
+1245|أنشئ Client ID من بوابتك وأضف رابط localhost.|Create a client ID in your portal and add the localhost address.
+1465|في مجلد server نفّذ npm ci ثم npm start.|In the server folder run npm ci, then npm start.
+1543|افتح العنوان المحلي وأدخل رابط البوابة وClient ID.|Open the local address and enter your portal URL and client ID.
+1683|افتح client ثم your-extensions ثم widgets، ولكل أداة مجلد.|Open client, your-extensions, widgets; each widget has its own folder.
+1787|اكتب تعريف الأداة في manifest.json.|Describe the widget in manifest.json.
+1834|اكتب الواجهة والمنطق في widget.tsx بلغة React وTypeScript.|Write interface and logic in widget.tsx with React and TypeScript.
+1883|أضف settings عند الحاجة إلى لوحة إعدادات.|Add settings if you need a configuration panel.
+2160|شغّل npm start في مجلد client لتظهر أداتك.|Run npm start in the client folder to see your widget.
+2356|انشر الأداة في ArcGIS Enterprise لتستخدمها جهتك.|Deploy the widget to ArcGIS Enterprise for your organisation.
+!يحتاج هذا المسار معرفة بالبرمجة. نسخ أداة مثال وتعديلها أسهل من البدء من الصفر.|This path needs programming. Copying a sample widget and changing it is easier than starting from nothing.
+@y8QjvGgRu2c|read
+374|افهم الخطوات الأربع: المظهر، والخريطة، والأدوات، والسمات.|Learn the four steps: theme, map, widgets, attributes.
+505|أنشئ التطبيق من المحتوى أو من خريطة محفوظة.|Create the app from content or a saved map.
+620|اختر المظهر واللون والتخطيط.|Choose theme, colour and layout.
+737|حدد الخريطة والعرض الابتدائي.|Set the map and starting view.
+888|اضبط جدول السمات: الحقول والترتيب والتصدير.|Set up the attribute table: fields, order, export.
+1146|أضف أداة الفلتر بقائمة قيم جاهزة.|Add a filter widget with a list of values.
+1295|أضف أداة الملخص لعدّ المعالم وجمع المبيعات.|Add a summary widget to count features and add up sales.
+1425|أضف الاتجاهات مع البحث في طبقتك.|Add directions with search in your own layer.
+1562|أضف أداة التحديد والتصدير.|Add select and export.
+1665|عاين على الهاتف ثم شغّل.|Preview on phone, then launch.
+!هذه الأداة انتهت: لا تبدأ بها مشروعًا جديدًا. نفّذ الأفكار نفسها في Experience Builder.|This tool is retired: do not start new work in it. Do the same ideas in Experience Builder.
+@lTt2joKTD-g|seen
+20|افتح معرض القوالب وصفِّها.|Open the template gallery and filter it.
+55|تعرّف على الواجهة: العناصر في جهة والإعدادات في الأخرى.|Learn the screen: elements on one side, settings on the other.
+89|اسحب أداة الخريطة إلى الصفحة.|Drag the map widget onto the page.
+124|اختر مصدر الخريطة وفعّل أدواتها.|Pick the map’s source and turn on its tools.
+158|كبّر الخريطة وأضف بجانبها أداة القائمة List.|Enlarge the map and add a List widget beside it.
+193|اربط القائمة بالطبقة.|Connect the list to the layer.
+228|اجعل الصورة والنص في القائمة ديناميكيين من البيانات.|Make the list’s image and text come from the data.
+262|أضف Trigger ليتحرك المستخدم على الخريطة عند اختيار عنصر.|Add a trigger so choosing an item moves the map.
+297|أضف رأس الصفحة واضبط ارتفاعه.|Add a header and set its height.
+331|اكتب العنوان ونسّقه.|Write and style the title.
+400|عاين التطبيق وجرّب القائمة مع الخريطة.|Preview and try the list with the map.
+@b7GjEgPJ7YA|seen
+16|ابدأ بخريطة جديدة قبل التطبيق.|Start with a new map before the app.
+44|أخفِ الحقول غير المطلوبة من النافذة المنبثقة.|Hide fields you do not need in the pop-up.
+101|احفظ الخريطة بعنوان ووسوم.|Save the map with a title and tags.
+129|اختر مظهرًا فيه لوحات للأدوات.|Choose a theme with widget panels.
+157|حدد هدف الفلتر: الغابات التي أزيلت لإنشاء الطريق.|Set the filter’s goal: forest cleared for the road.
+185|أضف شرطًا لكل رمز من رموز تغير الغطاء الأرضي.|Add a condition for each land cover change code.
+213|غيّر المنطق إلى «أي شرط صحيح» بدل «كل الشروط».|Switch the logic to any condition, not all.
+241|فعّل الفلتر واختبره على الخريطة.|Turn the filter on and test it.
+297|شغّل التطبيق في نافذة مستقلة.|Launch the app in its own window.
+!مثال قريب من مشاريع الطرق، لكن الأداة انتهت. نفّذ الفلتر نفسه في Experience Builder.|A close match for road projects, but the tool is retired. Build the same filter in Experience Builder.
+@FqwjWo4kDR8|seen
+40|ابحث عن الطبقات وأضفها إلى خريطة جديدة.|Search for layers and add them to a new map.
+108|قرّب إلى طبقة القطع وافتح نافذتها المنبثقة.|Zoom to the parcels layer and open its pop-up.
+176|عدّل النافذة لتعرض رقم القطعة ومساحتها.|Change the pop-up to show parcel number and area.
+243|احفظ الخريطة.|Save the map.
+311|أنشئ التطبيق واختر المظهر.|Create the app and choose a theme.
+379|أضف الأدوات وتأكد من ظهورها في الشريط.|Add widgets and check they appear in the bar.
+447|اضبط أداة الاستعلام بلا إظهار عبارة SQL.|Set up the query widget without showing the SQL.
+514|اجعل قائمة القطع تتبع الحي المختار قبلها.|Make the parcel list depend on the district chosen first.
+582|اسمح للمستخدم بإضافة بياناته.|Let users add their own data.
+718|شغّل التطبيق وابحث عن قطعة.|Launch the app and look up a parcel.
+786|قارن الطبقات بأداة السحب Swipe.|Compare layers with the swipe tool.
+!القوائم المتتابعة (الحي ثم القطعة) تمنع أخطاء البحث. والأداة نفسها انتهت، فطبقها في Experience Builder.|Linked lists (district, then parcel) prevent search errors. The tool itself is retired, so do this in Experience Builder.
+@cCZF0I-orow|seen
+46|اعرف المزايا: تصميم مرن، وثنائي وثلاثي الأبعاد، ودعم الجوال.|Know the strengths: flexible design, 2D and 3D, mobile ready.
+123|راجع أمثلة من مطار وميناء وجامعة.|See examples from an airport, a port and a university.
+200|ابدأ من قالب فيه خريطة وشريط أدوات.|Start from a template with a map and toolbar.
+277|استبدل الخريطة بخريطتك وأكد الرسالة.|Swap in your own map and confirm the message.
+354|أضف أداة الفلتر إلى الشريط.|Add the filter widget to the toolbar.
+431|اضبط الفلتر وجرّبه في العرض الحي.|Set up the filter and try it in live view.
+508|حدد موضع اللوحة وحجمها عند الفتح.|Set where the panel opens and its size.
+661|بدّل إلى مشهد ثلاثي الأبعاد.|Switch to a 3D scene.
+738|أضف أدوات المشهد لعرض نموذج مبنى.|Add scene tools to show a building model.
+892|راجع جدول مقابلة الأدوات عند النقل من Web AppBuilder.|Check the widget comparison table when moving from Web AppBuilder.
+@n0FusDu2cDk|seen
+108|حدد نوع التطبيق: صفحة أو عدة صفحات، بخريطة أو بدونها.|Decide the kind: one page or several, with a map or without.
+175|احفظ الخطوات الست: قالب، ومظهر، وبيانات، وأدوات، وأجهزة، ونشر.|Remember six steps: template, theme, data, widgets, devices, publish.
+243|قارن مع Web AppBuilder: الأدوات هنا تتفاعل معًا.|Compare with Web AppBuilder: here widgets work together.
+445|تصفح أمثلة منشورة متعددة الصفحات.|Browse published multi-page examples.
+513|ابنِ قائمة محطات بجانب الخريطة.|Build a station list beside the map.
+580|أضف خريطة ومشهدًا من لوحة البيانات.|Add a map and a scene in the data panel.
+648|اربط صور القائمة بحقل في الطبقة.|Link the list’s images to a field in the layer.
+715|ابحث عن محطة لتنتقل الخريطة إليها.|Search for a station and the map moves to it.
+783|ضع نموذج Survey123 داخل الصفحة نفسها.|Place a Survey123 form on the same page.
