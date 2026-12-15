@@ -412,3 +412,262 @@
 144|أضف ملاحظة بأداة Markup.|Add a note with markup.
 177|يمكن فتح PDF من موقع خارجي مباشرة، لكن لن تصلك تحديثاته.|You can open an outside PDF directly, but it will not update.
 !الخريطة هنا للقراءة فقط، ولا تصلح لجمع البيانات.|This map is read only, so it cannot collect data.
+# Roads, utilities and field work
+@r_6S_AeOnBQ|read
+25|اعرض العملاء نقاطًا مع كمية مشترياتهم وشبكة الشوارع.|Show customers as points with their purchases and the street network.
+119|حدد عوامل التوازن بين المناطق: عدد العملاء، والكمية، وعدد الزيارات.|Set what each territory should balance: customers, volume and visits.
+143|شغّل نموذجًا يقسم المدينة إلى العدد المطلوب من المناطق، وهو 32 في المثال.|Run a model that splits the city into the number of territories you need, 32 in the example.
+173|راجع المضلعات الناتجة وتأكد من تقارب الأرقام بينها.|Check the resulting polygons and that their figures are close.
+222|استخدم Vehicle Routing Problem لإنشاء مسارات كل منطقة.|Use Vehicle Routing Problem to build each territory’s routes.
+270|وزّع الزيارات على أيام الأسبوع بحيث تتقارب مواقع كل يوم.|Spread visits over weekdays so each day’s stops sit close together.
+363|أنشئ خلايا سداسية واجمع فيها المبيعات لترى القوي والضعيف.|Build hexagons and sum sales to see strong and weak areas.
+653|اعرض النتائج الحية على لوحة متابعة.|Show live results on a dashboard.
+677|سجّل زيارة من الهاتف وراقب اللوحة تتغير.|Record a visit on a phone and watch the dashboard change.
+!الفكرة نفسها تصلح لتوزيع فرق الصيانة: استبدل العملاء بالبلاغات، والكميات بساعات العمل.|The same idea works for maintenance crews: swap customers for reports and volume for work hours.
+@JHoUfhK0bKw|read
+141|حدد المشكلة: أفضل مسارات لأسطول يخدم عدة طلبات بقيود.|Frame the problem: best routes for a fleet serving many orders under limits.
+238|اختر الأداة: Route لمركبة واحدة، وVRP أو Last Mile Delivery لعدة مركبات.|Pick the tool: Route for one vehicle, VRP or Last Mile Delivery for several.
+310|في ArcGIS Online افتح أداة تخطيط المسارات ضمن التحليل.|In ArcGIS Online open the route planning tool under analysis.
+475|حدد نقطة البداية والنهاية والمواقع ونوع القيادة وعدد المركبات.|Set start, end, stops, travel mode and number of vehicles.
+522|راجع تقدير الرصيد قبل التشغيل.|Check the credit estimate before running.
+569|في Pro افتح Network Analysis وحدد مصدر الشبكة: محلي أو سحابي.|In Pro open Network Analysis and choose the network source, local or cloud.
+668|أنشئ طبقة VRP ثم نفّذ ثلاث خطوات: استورد الطلبات، ثم المستودعات، ثم أضف المسارات.|Create a VRP layer, then three steps: import orders, import depots, add routes.
+715|أدخل نوافذ الوقت وقيود كل مركبة.|Enter time windows and each vehicle’s limits.
+785|كرر بالبيانات نفسها في طبقة Last Mile Delivery.|Repeat with the same data in a Last Mile Delivery layer.
+855|قارن المسارين في الطول والترتيب.|Compare the two in length and order.
+1092|اختر: Last Mile للتوصيل البسيط من مركز واحد، وVRP للقيود المعقدة.|Choose: Last Mile for simple delivery from one depot, VRP for complex limits.
+!ابدأ بـLast Mile إن كانت حالتك متوسطة، ثم انتقل إلى VRP عندما تحتاج قيودًا أكثر.|If your case is in between, start with Last Mile and move to VRP when you need more limits.
+@p8nM-wt5_ts|read
+201|جهّز قاعدة البيانات: الأعمدة، والعملاء، وخطوط الكهرباء من مصدر عام.|Prepare the base: poles, customers and power lines from a public source.
+270|ارسم منطقة المشروع.|Draw the project area.
+316|استبعد الأعمدة غير الصالحة، مثل التي عليها محولات.|Drop unsuitable poles, such as those with transformers.
+437|ميّز المباني ذات الكثافة العالية لتخدمها شبكة خاصة.|Flag high-density buildings that need their own network.
+556|شغّل الأداة وأدخل اسم المشروع ومنطقة التغطية.|Run the tool with the project name and coverage area.
+603|حدد نسبة الاشتراك المتوقعة وأقصى مسافة إلى المنزل.|Set the expected take-up rate and the longest drop distance.
+751|راجع الناتج: أفضل عمود لكل صندوق، وخط التوصيل إلى كل عميل.|Review the output: best pole for each box and the drop to each customer.
+853|صدّر قائمة المواد والمنازل إلى إكسل.|Export materials and homes to Excel.
+926|اعرض الكميات والتكلفة على لوحة، وصدّر إلى AutoCAD عند الحاجة.|Show quantities and cost on a dashboard, and export to AutoCAD if needed.
+950|أرسل المطلوب للفرق الميدانية عبر Survey123 لاستكمال الرفع.|Send it to crews through Survey123 for the extra survey.
+!الناتج تصميم أولي، ويحتاج رفعًا ميدانيًا قبل التنفيذ.|The output is a preliminary design and needs a field survey before construction.
+@hl3Dpb55Uvg|read
+69|افصل بين التخطيط والتنفيذ: النظام يخطط للفصل ولا يشغّل المعدات.|Separate planning from switching: the system plans outages and does not operate equipment.
+168|اكتب المتطلبات: ربط الأنظمة، وخطوات العمل الحالية، وسهولة التوسع.|Write the requirements: system links, today’s workflow, room to grow.
+214|قارن Experience Builder مع Maps SDK for JavaScript، واختر الثاني إذا احتجت أدوات خاصة كثيرة.|Compare Experience Builder with the JavaScript Maps SDK, and pick the SDK when most widgets would be custom.
+281|ابنِ على Utility Network وخدماته، وأضف جداول لحفظ النتائج.|Build on the utility network and its services, adding tables for results.
+403|للرموز المعقدة ضع Map Service للعرض وفوقه Feature Service شفافًا للتفاعل.|For complex symbols draw with a map service and put a transparent feature service on top for interaction.
+451|أنشئ طلب فصل وحدد السبب والمنطقة.|Create an outage request with its reason and area.
+565|شغّل Trace لمعرفة نقطة التغذية ثم حدد موضع الفصل.|Run a trace to find the feeding point, then place the switch-off.
+612|احسب الأثر وراجع العملاء والكابلات المتأثرة.|Compute the effect and review affected customers and cables.
+704|احفظ إعدادات Trace داخل الشبكة لتختبرها من Pro والويب.|Store trace configurations in the network so you can test them in Pro and on the web.
+840|اربط الموافقات بـSharePoint وإشعار العملاء بـSAP.|Link approvals to SharePoint and customer notices to SAP.
+!لا تجعل شفافية الطبقة كاملة، فقد يتجاهلها المتصفح. اتركها ظاهرة بدرجة ضئيلة.|Do not make the layer fully transparent or it gets optimised away. Leave it faintly visible.
+@MYxQOAgMixw|read
+385|افهم نموذج البيانات: طبقات قليلة تنقسم إلى Asset Groups ثم Asset Types.|Learn the data model: few classes split into asset groups, then asset types.
+431|استخدم Containment لإظهار ما داخل الخزانة أو المحطة.|Use containment to show what is inside a cabinet or station.
+478|استخدم Connectivity Associations لربط نقاط غير متلامسة.|Use connectivity associations to link points that do not touch.
+525|استخدم Structural Attachments لربط المعدات بالعمود فتتحرك معه.|Use structural attachments so equipment moves with its pole.
+574|أضف معالم جديدة بـGroup Templates، وستمنعك القواعد من ربط خاطئ.|Add features with group templates; the rules block wrong connections.
+648|شغّل Validate Network Topology لإزالة Dirty Areas.|Run Validate Network Topology to clear dirty areas.
+697|نفّذ Upstream Trace من نقطة الخدمة حتى المصدر.|Run an upstream trace from the service point to the source.
+747|أنشئ Network Diagram لرؤية منطقية للشبكة.|Create a network diagram for a logical view.
+840|انشر الشبكة وجرّب Trace من تطبيق ويب.|Publish the network and try a trace in a web app.
+938|جهّز المتطلبات: Enterprise، وAsset Package للقطاع، وقاعدة مؤسسية.|Prepare what is needed: Enterprise, an asset package for your sector and an enterprise geodatabase.
+1230|للتجربة ابدأ بقالب جاهز داخل File Geodatabase لمستخدم واحد.|To try it, start with a template in a file geodatabase for one user.
+!نسخة File Geodatabase للتجربة فقط: لا تعمل مع الويب أو الجوال أو الأنظمة الأخرى.|The file geodatabase version is for trying out only: no web, mobile or system links.
+@9ZzCXdqS-q0|read
+19|من Analysis اختر Simulation ثم Rainfall.|On Analysis choose Simulation, then Rainfall.
+23|حدد مركز المنطقة، واضغط R لكتابة نصف القطر.|Click the centre, and press R to type the radius.
+55|حدد كمية المطر في الساعة.|Set the rainfall rate per hour.
+66|من Configuration أدخل معدل التسرب ومستوى الماء الابتدائي وتغير المطر.|In Configuration enter infiltration, starting water level and changing rainfall.
+80|اختر عرض العمق أو التدفق ثم شغّل المحاكاة.|Show depth or flow, then run.
+117|امسح النتيجة وأضف حاجزًا أو قناة وأعد التشغيل.|Clear it, add a barrier or channel and run again.
+138|انقر موقعًا لترى العمق والسرعة والاتجاه.|Click a place to see depth, speed and direction.
+154|صدّر صور TIF على فترات زمنية لتحليلها في Spatial Analyst.|Export TIF images at time slices for Spatial Analyst.
+!رقم المطر في الفيديو (100 ملم في الساعة) مبالغ فيه للعرض. استخدم رقمًا معتمدًا لمنطقتك.|The video’s rainfall (100 mm an hour) is deliberately extreme. Use an approved figure for your area.
+@fGWg-OJxQgc|read
+0|أحضر مخطط شبكة تصريف الأمطار من البلدية.|Get the storm drainage plan from the municipality.
+18|استخرج منه مواقع غرف التفتيش وأقطارها، والأنابيب وبياناتها، وكمية الماء التي تستوعبها.|Take from it manhole positions and sizes, pipes and how much water each can pass.
+40|أضف طبقة تضاريس.|Add terrain.
+45|أضف غطاء الأرض، فهو يحدد أين يتسرب الماء وأين يبقى.|Add land cover, which decides where water soaks in or stays.
+59|حاكِ عاصفة مطرية قوية واعرض اتجاه التدفق.|Simulate a heavy storm and show the flow.
+80|حدد موضع تجمع الماء وتأكد من المنخفض في التضاريس.|Find where water collects and confirm the dip in the terrain.
+119|في Pro اضبط مدة المطر وشدته والتضاريس والتسرب.|In Pro set rainfall duration, intensity, terrain and infiltration.
+143|أضف غرفة تفتيش بشبك واربطها بالشبكة ثم أعد المحاكاة.|Add a grated inlet joined to the network and simulate again.
+187|صدّر النتيجة إلى Raster وانشرها في المشهد.|Export the result to a raster and publish it to the scene.
+!مثال مباشر لاختيار مواقع مصائد السيول: حاكِ، ثم أضف مصيدة، ثم قارن. ولا يغني عن حساب هيدروليكي معتمد.|A direct example for placing catch basins: simulate, add an inlet, compare. It does not replace approved hydraulic design.
+@zG3yAgj_vMo|read
+22|افتح موقع Survey123 وسجّل الدخول.|Open the Survey123 website and sign in.
+51|أنشئ نموذجًا جديدًا واكتب اسمه.|Create a new survey and name it.
+146|أضف سؤال نص من سطر واحد، واجعله إلزاميًا.|Add a single line text question and make it required.
+196|أضف التاريخ والوقت بقيمة تلقائية وقت التعبئة.|Add date and time, filled automatically.
+242|أضف سؤال الصورة.|Add the image question.
+287|أضف قائمة منسدلة، والصق الخيارات دفعة واحدة من Batch edit.|Add a dropdown and paste all choices at once with batch edit.
+333|أضف الخريطة واختر نقطة أو خطًا أو مساحة.|Add the map and choose point, line or area.
+383|اختر خلفية صور مع أسماء الشوارع وفعّل زر الموقع.|Choose imagery with street names and turn on the locate button.
+434|أضف التوقيع للتحقق ممن عبأ النموذج.|Add a signature to confirm who filled it in.
+460|احفظ ثم انشر وشارك.|Save, publish and share.
+!صمم الأسئلة على ورقة أولًا. نوع الرسم على الخريطة لا يتغير بعد النشر.|Sketch the questions on paper first. The map’s drawing type cannot be changed later.
+@nMSeOIkRdQg|read
+65|حدد منطقة التعديل بأداة Markup المحسنة.|Mark the change area with the improved markup tool.
+85|اعمل على نسخة Branch Version من داخل التطبيق.|Work in a branch version from inside the app.
+107|أضف عدادًا جديدًا إلى الشبكة والنموذج يرشدك.|Add a new meter to the network, guided by the form.
+125|استخدم سؤال الاختيار المتعدد الجديد.|Use the new multiple choice question.
+160|أرسل السجل: سيرفضه التطبيق لأن الصورة ناقصة.|Submit: the app refuses because the photo is missing.
+180|اجعل الصورة إلزامية بشرط من داخل النموذج.|Make the photo required through form logic.
+233|التقط الصورة وأرسل.|Take the photo and submit.
+!اشتراط الصورة في النموذج يوفّر زيارة ثانية للموقع.|Requiring the photo in the form saves a second visit.
+@lw5dOvRwG2U|read
+24|جهّز طبقة الأصول وجدول الأعمال في قاعدة بيانات واحدة.|Put the assets layer and the work table in one geodatabase.
+42|أنشئ Relationship Class بمعرّف الأصل وعلاقة واحد إلى متعدد.|Create a relationship class on the asset ID, one to many.
+69|فعّل المرفقات على الجدول المرتبط.|Enable attachments on the related table.
+133|تأكد أن كل الجداول المرتبطة موجودة في الخريطة قبل النشر.|Make sure every related table is in the map before publishing.
+160|انشر Feature Service وأضفه إلى خريطة ويب.|Publish the feature service and add it to a web map.
+170|فعّل النافذة المنبثقة للجدول المرتبط.|Enable the pop-up for the related table.
+206|رتّب السجلات المرتبطة حسب التاريخ.|Sort the related records by date.
+240|من الهاتف افتح الأصل واعرض السجلات أو أضف سجلًا جديدًا.|On the phone open the asset, view its records or add one.
+!هذه أفضل طريقة لسجل الصيانة: أصل واحد وزيارات كثيرة. طبّقها اليوم في Field Maps بدل Collector.|This is the right shape for a maintenance log: one asset, many visits. Do it today in Field Maps, not Collector.
+@kreTvvezrC4|read
+51|جهّز خريطة ويب فيها طبقة قابلة للتحرير.|Prepare a web map with an editable layer.
+67|تأكد من تفعيل التحرير في إعدادات الطبقة.|Check editing is enabled in the layer’s settings.
+86|في Field Maps Designer افتح Tasks وفعّلها للطبقة.|In Field Maps Designer open Tasks and enable it for the layer.
+111|راجع مراحل المهمة: غير مسندة، ومسندة، وقيد التنفيذ، ومكتملة.|Review the stages: unassigned, assigned, in progress, completed.
+166|اضبط الفلاتر وقائمة المكلّفين.|Set the filters and the list of assignees.
+194|راجع النموذج وحقول المهمة.|Check the form and task fields.
+252|أنشئ تطبيق الموزّع من قالب Web Editor في Instant Apps.|Build the dispatcher app with the Web Editor template in Instant Apps.
+272|اجعل طبقة المهام وحدها قابلة للتحديد ثم انشر.|Make only the task layer selectable, then publish.
+300|حدد معلمًا وأسنده إلى عامل.|Select a feature and assign it to a worker.
+!بحسب الفيديو أوقفت Esri تطبيق Workforce في نوفمبر 2026. انقل توزيع العمل إلى Tasks في Field Maps.|The video says Esri retired Workforce in November 2026. Move assignments to Tasks in Field Maps.
+@DN4CvR7pPug|read
+24|فعّل Sync على خدمة المعالم.|Enable sync on the feature service.
+72|فعّل الوضع غير المتصل على خريطة الويب.|Enable offline mode on the web map.
+96|استخدم خلفية تدعم التنزيل.|Use a basemap that can be downloaded.
+166|اضغط التنزيل من التطبيق وحدد المنطقة.|Press download in the app and choose the area.
+212|حدد مستوى التفاصيل وراقب الحجم.|Set the level of detail and watch the size.
+235|اقصر التنزيل على Wi-Fi من الإعدادات.|Limit downloads to Wi-Fi in the settings.
+282|افصل الشبكة وسجّل بلاغًا جديدًا مع صورة.|Go offline and record a new report with a photo.
+329|راجع عدد التعديلات غير المتزامنة ثم زامن.|Check the count of unsynced edits, then sync.
+377|احذف النسخة المحلية، واحتفظ بالخلفية إن كنت ستعود إلى المنطقة.|Remove the local copy, keeping the basemap if you will return.
+!زامن قبل حذف أي خريطة من الجهاز. والخطوات نفسها تقريبًا في Field Maps.|Sync before removing any map. Field Maps works much the same way.
+@h6UFRNg97NE|read
+167|اعتمد ثلاث مراحل: كلّف، ثم افحص، ثم قرر.|Use three stages: assign, inspect, decide.
+207|افتح تطبيق الموزّع، ولوّن المهام بحسب حالتها.|Open the dispatch app with tasks coloured by status.
+231|حدد كل غرف التفتيش في القطاع.|Select every manhole in the sector.
+258|أسند المهام مع النوع والأولوية والموعد.|Assign with type, priority and due date.
+283|عند الطوارئ حدد الأصول المتأثرة وارفع أولويتها.|In an emergency select the affected assets and raise priority.
+349|يفتح العامل الإشعار ويصفّي المهام العالية الأولوية.|The worker opens the notification and filters high priority.
+397|يبدأ المهمة فيتغير لونها عند المكتب.|They start the task and its colour changes at the office.
+446|إن كانت الحالة سيئة يفتح نموذج Survey123 مرتبطًا بالأصل.|If the condition is poor a linked Survey123 form opens.
+512|يخفي ما هو حساس في الصورة ثم يرسل.|They redact anything sensitive in the photo and submit.
+538|تابع نسبة الإنجاز والصيانة المطلوبة على اللوحة وقرر التالي.|Follow completion and needed repairs on the dashboard and decide next steps.
+!هذا أقرب مثال لدورة تنظيف مصائد السيول: تكليف، ثم فحص بصورة، ثم قرار من اللوحة.|The closest example to a catch basin cleaning cycle: assign, inspect with a photo, decide from the dashboard.
+@mFT1WSWfCS0|read
+47|اضبط أنواع الحقول، فحقل التاريخ يفتح تقويمًا على الهاتف.|Set field types well; a date field opens a calendar on the phone.
+96|اكتب Alias واضحًا لكل حقل.|Give every field a clear alias.
+117|استخدم Domains بدل الكتابة الحرة.|Use domains, not free typing.
+145|استخدم Subtypes حين تختلف القائمة باختلاف النوع.|Use subtypes when the list depends on type.
+195|فعّل المرفقات.|Enable attachments.
+240|انشر الطبقة مع Feature Access والصلاحيات المطلوبة.|Publish with feature access and the rights you need.
+311|أنشئ خريطة ويب واضبط النافذة المنبثقة، فهي نموذج الإدخال.|Create a web map and set its pop-up, which becomes the form.
+429|احفظ وشارك مع مجموعة العمل.|Save and share with the work group.
+600|من الهاتف أضف معلمًا واملأ بياناته وأرفق صورة.|On the phone add a feature, fill it in and attach a photo.
+673|حدد الدقة الدنيا المقبولة لـGPS.|Set the lowest GPS accuracy you accept.
+720|أرسل وتأكد من ظهوره في الخريطة عند غيرك.|Submit and check others see it.
+!جودة العمل الميداني تتحدد قبل الخروج: نوع الحقل، والاسم الواضح، والقائمة.|Field quality is settled before you go out: field type, clear name, list.
+@Xps-euWJJDQ|read
+301|افتح Survey123 وأنشئ نموذجًا فارغًا.|Open Survey123 and create a blank form.
+400|أضف التاريخ والوقت تلقائيًا من الجهاز.|Add date and time taken from the device.
+428|أضف الموقع واجعله يُلتقط من الجهاز آليًا.|Add location captured from the device.
+475|أضف سؤال اختيار متعدد للحالات، مثل التخريب.|Add a multiple choice question for conditions such as vandalism.
+523|عاين النموذج على الهاتف والجهاز اللوحي.|Preview on phone and tablet.
+540|انشر وشارك مع الفريق الميداني.|Publish and share with the crew.
+594|جرّب التعبئة وتأكد من الإحداثيات والصور الإلزامية.|Test it, checking coordinates and required photos.
+719|تابع النتائج على لوحة: المواقع، والصور، وإنتاجية كل فني.|Follow results on a dashboard: places, photos, output per technician.
+772|أضف فلترًا للمقاول، فيفيدك في مراجعة المستخلصات.|Add a contractor filter, useful when checking payments.
+@LW-y3aiMTog|read
+360|اختر الأداة: المصمم على الويب للبسيط، وConnect للمنطق والتكرار والحسابات.|Choose: the web designer for simple forms, Connect for logic, repeats and calculations.
+583|ثبّت Survey123 Connect وسجّل الدخول.|Install Survey123 Connect and sign in.
+676|أنشئ نموذجًا جديدًا من قالب، وسيفتح ملف XLSForm في إكسل.|Create a survey from a template; its XLSForm opens in Excel.
+785|احذف الأمثلة من ورقتي survey وchoices.|Clear the sample rows in the survey and choices sheets.
+1048|أضف سؤال نص: النوع، ثم الاسم الداخلي، ثم التسمية الظاهرة.|Add a text question: type, internal name, visible label.
+1177|أضف select_one واكتب خياراته في ورقة choices بالاسم نفسه.|Add select_one and list its choices in the choices sheet under the same name.
+1341|اجعل رقم الهاتف نصًا حتى لا يضيع الصفر الأول.|Store phone numbers as text so the leading zero stays.
+2092|لخيار «أخرى» أضف سؤال نص وشرط relevant من نوع selected.|For “other” add a text question with a relevant rule using selected.
+2717|أضف geopoint للموقع ثم image للصورة.|Add a geopoint for location, then an image.
+3253|اجعل الأسئلة المهمة إلزامية من عمود required.|Make key questions required in the required column.
+3414|انشر النموذج.|Publish the survey.
+3947|بلا شبكة احفظ في Outbox، ثم أرسل عند الاتصال.|Offline, save to the outbox and send once connected.
+3998|افتح الطبقة في ArcGIS Online وراجع النقاط.|Open the layer in ArcGIS Online and check the points.
+!اكتب الخيار في شرط relevant بحروفه نفسها في ورقة choices، فحالة الأحرف مهمة.|Spell the choice in the relevant rule exactly as in the choices sheet; letter case matters.
+@gLI9tqxBkEE|read
+578|ابدأ من الوضع المعتاد: خريطة بنقاط حمراء وخضراء لا تخبر العامل بأي شيء يبدأ.|Start from the usual map: red and green points that do not say what to do first.
+647|اجعل الصورة إلزامية وأضف الاختيار المتعدد في النموذج.|Require a photo and add multiple choice in the form.
+725|اختصر النافذة المنبثقة إلى ما يحتاجه العامل فقط.|Cut the pop-up to what the worker needs.
+796|اطلب من مساعد Arcade شريط حالة من أربعة أجزاء مبنيًا على حقل الحالة.|Ask the Arcade assistant for a four-part status bar based on the status field.
+866|راجع الناتج ونظّفه قبل استخدامه.|Review and clean the result before use.
+985|فعّل قائمة المهام ليرى كل عامل مهامه وترتيبها.|Turn on the task list so each worker sees their jobs in order.
+1058|عند غياب عامل حدد مهامه من المكتب وانقلها إلى غيره.|If someone is absent, select their tasks at the office and reassign.
+1177|احسب المسار ليرتب المهام بأقل زمن قيادة.|Solve the route to order tasks by least driving time.
+1277|رتّب القائمة بحسب المسار، وأضف زر الملاحة في النافذة.|Sort the list by route and add a navigation button to the pop-up.
+1421|في Experience Builder أضف أداة التقارير مع قالب.|In Experience Builder add the report widget with a template.
+1467|حدد المعالم أو صفِّها ثم أنشئ تقرير PDF أو Word.|Select or filter features and generate a PDF or Word report.
+!مساعد Arcade يوصلك إلى 70 أو 80% تقريبًا بحسب المتحدث، والباقي مراجعتك.|The speaker says the Arcade assistant gets you about 70 to 80% there; the rest is your review.
+@4Q6nrzMH0hs|seen
+24|من Survey123 اختر نموذجًا جديدًا فارغًا.|In Survey123 choose a new blank survey.
+55|افتح المساعد من أسفل الشريط الجانبي.|Open the assistant at the bottom of the side bar.
+71|راجع أمثلته وقدراته وحدوده.|Read its examples, abilities and limits.
+86|اكتب وصف النموذج المطلوب في جملة.|Describe the form you want in a sentence.
+101|راجع الأسئلة التي أنشأها، وهي هنا لتقييم الأضرار.|Review the questions it made, here for damage assessment.
+117|في سؤال الوصف أضف حسابًا مصدره سؤال الصورة.|On the description question add a calculation sourced from the photo.
+132|اختر تحليل الصورة واكتب ما تريد وصفه.|Choose image analysis and write what to describe.
+148|عاين النموذج وأرفق صورة.|Preview the form and attach a photo.
+163|راجع الوصف الذي كُتب آليًا وعدّله.|Check the description it wrote and edit it.
+!تأكد من الوصف الآلي قبل الإرسال، وراجع سياسة البيانات في جهتك قبل رفع الصور.|Check the automatic description before sending, and your organisation’s data policy before uploading photos.
+@twShvAvVgZc|seen
+7|من إعدادات Collection فعّل GPS Averaging وحدد عدد القراءات.|In Collection settings turn on GPS averaging and set how many readings.
+20|حدد الدقة المطلوبة Accuracy قبل قبول النقطة.|Set the required accuracy before a point is accepted.
+58|فعّل التتبع برابط فيه trackingON=true وtrackingDuration.|Turn on tracking by link with trackingON=true and trackingDuration.
+96|اقرأ بيانات المسار: النشاط، والبطارية، والدقة الأفقية، والسرعة.|Read the track data: activity, battery, horizontal accuracy, speed.
+!أخبر فريقك بالتتبع واحصل على موافقتهم قبل تفعيله.|Tell your crew about tracking and get their agreement before turning it on.
+@75fsHUs3O2g|seen
+6|صِل جهاز GPS بالحاسوب.|Connect the GPS device to the computer.
+27|انسخ مجلد بيانات ArcPad من الجهاز.|Copy the ArcPad data folder from the device.
+38|الصقه في مجلد على الحاسوب.|Paste it into a folder on the computer.
+70|في ArcMap ابدأ التحرير على قاعدة البيانات الأصلية.|In ArcMap start editing the original geodatabase.
+81|افتح نافذة إدخال بيانات ArcPad.|Open the ArcPad check-in window.
+92|حدد ملف AXF المنسوخ.|Pick the copied AXF file.
+102|اختر الطبقات التي تغيرت.|Tick the layers that changed.
+113|نفّذ الإدخال وراجع المضاف والمعدل.|Check in and review what was added and changed.
+!طريقة قديمة. اليوم تغني المزامنة في Field Maps عن النسخ اليدوي.|An old method. Today Field Maps sync replaces manual copying.
+@w4B1FoeKWd0|read
+380|اجعل خريطة GIS مصدر المعلومة الواحد لقسم الشبكة والفرق.|Make the GIS map the one source for the network team and crews.
+443|قِس بـGPS كل إصلاح أو مشروع يوميًا وحدّث الخريطة.|Measure every repair or project by GPS daily and update the map.
+585|أتح الخريطة من المتصفح لكل موظف بحسابه.|Give every employee the map in a browser with their own login.
+629|شاركها مع المصممين والمساحين والدفاع المدني والبلدية.|Share it with designers, surveyors, the fire service and the city.
+724|عند البلاغ: حدد الموقع، ومادة الأنبوب، والمحابس الواجب إغلاقها.|On a report find the place, the pipe material and the valves to close.
+866|صحّح مسار الأنبوب على الخريطة إن خالف ما وجدته في الحفر.|Correct the pipe on the map if digging shows it runs elsewhere.
+1194|امسح المخططات الورقية القديمة وأضفها إلى النظام.|Scan old paper plans and add them to the system.
+1305|استخدم مواقع تكرار الأعطال لاختيار الشارع الذي يُجدد أولًا.|Use where faults repeat to choose which street to renew first.
+!هذه مقابلة وليست شرحًا على الشاشة. خذ منها أسلوب العمل لا الأزرار.|This is an interview, not a screen demo. Take the working method from it, not the buttons.
+@QFjaBrdaXwU|read
+1119|ارسم دورة العمل: تخطيط، ثم تنقل، ثم جمع، ثم متابعة.|Map the cycle: plan, navigate, collect, monitor.
+1204|وزّع الأدوار: مفتش، وفني صيانة، ومدير عمليات.|Split roles: inspector, maintenance worker, operations manager.
+1262|يحمّل المفتش خريطة منطقته للعمل بلا اتصال.|The inspector downloads their area for offline work.
+1286|يفعّل التتبع لمدة محددة، مثل 8 ساعات.|They turn on tracking for a set time, such as 8 hours.
+1337|يفتح صنبور الحريق ويضيف تفتيشًا: الضغط، والدهان، واللوحة، والأعطال.|They open the hydrant and add an inspection: pressure, paint, sign, faults.
+1453|يراجع المدير التفتيش من لوحة فيها نموذج مدمج ثم يغلقه.|The manager reviews it on a dashboard with a built-in form, then closes it.
+1499|ينشئ أمر صيانة ويسنده إلى فني.|They create a maintenance order and assign it.
+1595|يجد الفني المهمة في بريده داخل التطبيق ويسجل ما نفذه.|The worker finds it in the app’s inbox and records the work.
+1685|يغلق المدير الأمر ويصله تقرير بالبريد.|The manager closes the order and gets an emailed report.
+!استبدل صنبور الحريق بمصيدة سيول والدورة نفسها تعمل: تفتيش، ثم أمر، ثم إغلاق.|Swap the hydrant for a catch basin and the cycle still works: inspect, order, close.
+@N2pA-S02FgI|read
+1131|من Scene Viewer أضف مباني المدينة ثلاثية الأبعاد من Living Atlas.|In Scene Viewer add the city’s 3D buildings from Living Atlas.
+1209|لوّن المباني بحسب عدد الطوابق.|Colour buildings by number of floors.
+1299|أخفِ مباني موقع المشروع بـSpatial Filter.|Hide buildings on the project site with a spatial filter.
+1369|أضف طبقة مواقع الحوادث وارفعها قليلًا لتظهر.|Add the accident locations layer and lift it to be seen.
+1436|من Instant Apps اختر 3D Viewer.|In Instant Apps choose 3D Viewer.
+1508|أضف القياس والمقطع والقطع وضوء النهار ثم انشر.|Add measure, elevation profile, slice and daylight, then publish.
+1783|لتطبيق تحرير ثنائي الأبعاد افتح الخريطة في Experience Builder بقالب فيه أداة Edit.|For a 2D editing app open the map in Experience Builder with a template that has the Edit widget.
+2122|شارك موقع العاملين من Field Maps.|Share worker locations from Field Maps.
+2344|ارسم منطقة محظورة ليصل تنبيه لمن يدخلها (Geofence).|Draw a no-entry area so anyone entering gets an alert (geofence).
+3029|وزّع التراخيص بحسب الدور: مشاهد، أو محرر، أو عامل ميداني.|Give licences by role: viewer, editor or mobile worker.
+!لا تعتمد على التنبيه وحده في السلامة، فالموقع في الفيديو يتحدث كل 30 ثانية تقريبًا.|Do not rely on the alert alone for safety: in the video the position updates about every 30 seconds.
