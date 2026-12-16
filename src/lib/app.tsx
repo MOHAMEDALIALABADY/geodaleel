@@ -12,6 +12,7 @@ interface AppState {
   /** Picks the current language, from a pair or from a record. */
   t: (ar: string | L, en?: string) => string
   num: (n: number, digits?: number) => string
+  date: (time: number, short?: boolean) => string
   open: (id: string, at?: number) => void
   playing: { id: string; at: number } | null
   close: () => void
@@ -53,6 +54,8 @@ export function AppProvider({ children }: { children: ReactNode }) {
     setLang,
     t: (ar, en) => (typeof ar === 'string' ? (lang === 'ar' ? ar : en!) : ar[lang]),
     num: (n, digits = 0) => n.toLocaleString('en-US', { maximumFractionDigits: digits }),
+    // Gregorian months with western digits, to match the rest of the site.
+    date: (time, short) => new Date(time).toLocaleDateString(lang === 'ar' ? 'ar-EG-u-ca-gregory-nu-latn' : 'en-GB', { day: 'numeric', month: short ? 'short' : 'long', ...(!short && { year: 'numeric' }) }),
     open: (id, at = 0) => setPlaying({ id, at: Math.max(0, at) }),
     playing,
     close: () => setPlaying(null),

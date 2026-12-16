@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { ExpertCards } from './Expert'
+import { Resume } from './Progress'
 import { ProblemSearch, SolutionCard } from '../components/bits'
 import { Terrain, ViewSwitch, type View } from '../components/Terrain'
 import { firms } from '../content/firms'
@@ -33,6 +34,7 @@ export function Home() {
           )}
         </p>
         <ProblemSearch value={q} onChange={setQ} onSubmit={go} />
+        <Resume />
       </section>
 
       <section>

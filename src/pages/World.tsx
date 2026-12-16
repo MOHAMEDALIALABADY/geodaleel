@@ -1,10 +1,12 @@
 import { useMemo, useState } from 'react'
 import { workflows, workflowById } from '../content/workflows'
+import { Mark, MarkBar } from '../components/bits'
 import { sandboxed, store, useApp } from '../lib/app'
 import { clock, levels } from '../lib/data'
 import { normalize } from '../lib/match'
+import { currentLog, setDone, useLog } from '../lib/progress'
 import type { L } from '../lib/types'
-import { blank, countries, countryById, esriById, esriVideos, flagUrl, flowOf, isDone, loadProgress, noChannel, parseTime, regions, stepsOf, successor, type Country, type EsriVideo, type Progress, type Region } from '../lib/world'
+import { blank, countries, countryById, esriById, esriVideos, flagUrl, flowOf, isComplete, loadProgress, noChannel, parseTime, regions, stepsOf, successor, type Country, type EsriVideo, type Progress, type Region } from '../lib/world'
 
 const watch = (id: string, at = 0) => `https://www.youtube.com/watch?v=${id}${at ? `&t=${at}s` : ''}`
 /** Twelve stops, from opening the program to running the system, each a new task from a new country. */
@@ -28,7 +30,8 @@ function WorldHome() {
   const [tab, setTab] = useState<Tab>(() => store.get<Tab>('world-tab', 'places'))
   const pick = (x: Tab) => { setTab(x); store.set('world-tab', x) }
   const withVideos = countries.filter((c) => esriVideos.some((v) => v.cc === c.cc))
-  const done = esriVideos.filter((v) => isDone(v, loadProgress())).length
+  const log = useLog()
+  const done = esriVideos.filter((v) => `v:${v.id}` in log).length
   return (
     <>
       <h1>{t('Esri حول العالم', 'Esri around the world')}</h1>
@@ -37,7 +40,7 @@ function WorldHome() {
         <div><dt>{t('دولة ومنطقة لها فيديوهات', 'places with videos')}</dt><dd>{num(withVideos.length)}</dd></div>
         <div><dt>{t('فيديو مع مسار', 'videos with a workflow')}</dt><dd>{num(esriVideos.length)}</dd></div>
         <div><dt>{t('مهمة مختلفة', 'different tasks')}</dt><dd>{num(workflows.length)}</dd></div>
-        <div><dt>{t('مسارات أتممتها', 'workflows you finished')}</dt><dd>{num(done)}</dd></div>
+        <div><dt>{t('فيديوهات أنهيتها', 'videos you finished')}</dt><dd>{num(done)}</dd></div>
       </dl>
 
       <Tour />
@@ -72,9 +75,9 @@ function WorldHome() {
 
 function Tour() {
   const { t } = useApp()
-  const all = loadProgress()
+  const log = useLog()
   const list = tour.map((id) => esriById.get(id)!)
-  const done = list.filter((v) => isDone(v, all)).length
+  const done = list.filter((v) => `v:${v.id}` in log).length
   return (
     <section className="block">
       <div className="bar">
@@ -85,9 +88,9 @@ function Tour() {
       <ol className="tour">
         {list.map((v) => (
           <li key={v.id}>
-            <a href={`#world--${v.id}`} className={isDone(v, all) ? 'done' : undefined}>
+            <a href={`#world--${v.id}`} className={`v:${v.id}` in log ? 'done' : undefined}>
               <Flag cc={v.cc} size={30} />
-              <span><b>{t(flowOf(v).title)}</b><small>{t(countryById.get(v.cc)!)} · <bdi>{clock(v.seconds)}</bdi>{isDone(v, all) && ` · ${t('مكتمل', 'Done')}`}</small></span>
+              <span><b>{t(flowOf(v).title)}</b><small>{t(countryById.get(v.cc)!)} · <bdi>{clock(v.seconds)}</bdi>{`v:${v.id}` in log && ` · ${t('مكتمل', 'Done')}`}</small></span>
             </a>
           </li>
         ))}
@@ -98,7 +101,7 @@ function Tour() {
 
 function Places() {
   const { t, num } = useApp()
-  const all = loadProgress()
+  const log = useLog()
   return (
     <>
       {(Object.keys(regions) as Region[]).map((r) => (
@@ -107,7 +110,7 @@ function Places() {
           <ul className="flags">
             {countries.filter((c) => c.region === r).map((c) => {
               const list = esriVideos.filter((v) => v.cc === c.cc)
-              const done = list.filter((v) => isDone(v, all)).length
+              const done = list.filter((v) => `v:${v.id}` in log).length
               return (
                 <li key={c.cc}>
                   <a href={`#world--${c.cc}`}>
@@ -174,13 +177,14 @@ function Search() {
   const [flow, setFlow] = useState('')
   const [kind, setKind] = useState('')
   const [more, setMore] = useState(40)
+  const log = useLog()
   const shown = useMemo(() => {
     const words = normalize(q).split(' ').filter(Boolean)
     return esriVideos
       .filter((v) => (!cc || v.cc === cc) && (!flow || v.flow === flow))
-      .filter((v) => (kind === 'went' ? v.how === 'read' || v.how === 'seen' || v.how === 'part' : kind === 'own' ? !!v.own : kind === 'stops' ? v.chapters.length > 0 : kind === 'short' ? v.seconds <= 600 : kind === 'new' ? v.year >= 2025 : true))
+      .filter((v) => (kind === 'left' ? !(`v:${v.id}` in log) : kind === 'went' ? v.how === 'read' || v.how === 'seen' || v.how === 'part' : kind === 'own' ? !!v.own : kind === 'stops' ? v.chapters.length > 0 : kind === 'short' ? v.seconds <= 600 : kind === 'new' ? v.year >= 2025 : true))
       .filter((v) => words.every((w) => hay.get(v.id)!.includes(w)))
-  }, [q, cc, flow, kind])
+  }, [q, cc, flow, kind, log])
   return (
     <>
       <div className="filters four">
@@ -195,6 +199,7 @@ function Search() {
         </select>
         <select value={kind} onChange={(e) => setKind(e.target.value)} aria-label={t('النوع', 'Type')}>
           <option value="">{t('الكل', 'Everything')}</option>
+          <option value="left">{t('لم أنهها بعد', 'Not finished yet')}</option>
           <option value="went">{t('راجعناها بأنفسنا', 'We went through it')}</option>
           <option value="own">{t('بخطوات الفيديو نفسه', 'With the video’s own steps')}</option>
           <option value="stops">{t('بمحطات زمنية', 'With timed stops')}</option>
@@ -212,6 +217,7 @@ function Search() {
 export function Rows({ list, flag = true }: { list: EsriVideo[]; flag?: boolean }) {
   const { t, lang } = useApp()
   const all = loadProgress()
+  const log = useLog()
   return (
     <ul className="wrows">
       {list.map((v) => {
@@ -227,10 +233,11 @@ export function Rows({ list, flag = true }: { list: EsriVideo[]; flag?: boolean 
                 <small>
                   {flag && <>{t(countryById.get(v.cc)!)} · <bdi>{clock(v.seconds)}</bdi> · </>}{t(f.title)} · {v.year}
                   {v.how === 'read' || v.how === 'seen' ? ` · ${t('راجعناه بأنفسنا', 'we went through it')}` : v.how === 'part' ? ` · ${t('قرأنا أجزاء منه', 'we read parts of it')}` : v.own ? ` · ${t('خطوات الفيديو نفسه', 'the video’s own steps')}` : v.chapters.length > 0 && ` · ${t('بمحطات زمنية', 'timed stops')}`}
-                  {n > 0 && ` · ${n >= stepsOf(v).length ? t('مكتمل', 'done') : t(`أنجزت ${n} من ${stepsOf(v).length}`, `${n} of ${stepsOf(v).length} steps`)}`}
+                  {n > 0 && !(`v:${v.id}` in log) && ` · ${t(`أنجزت ${n} من ${stepsOf(v).length}`, `${n} of ${stepsOf(v).length} steps`)}`}
                 </small>
               </span>
             </a>
+            <Mark k={`v:${v.id}`} name={lang === 'ar' ? v.ar : v.title} />
           </li>
         )
       })}
@@ -303,6 +310,10 @@ function VideoFlow({ v }: { v: EsriVideo }) {
     const all = { ...loadProgress(), [v.id]: next }
     if (!next.done.length && !Object.keys(next.at).length && !next.note) delete all[v.id]
     store.set('world', all)
+    // Ticking the last step finishes the video, and unticking any step then reopens it.
+    const was = isComplete(v, { [v.id]: p })
+    const now = isComplete(v, { [v.id]: next })
+    if (was !== now && now !== `v:${v.id}` in currentLog()) setDone(`v:${v.id}`, now)
   }
   const copy = async (text: string) => {
     try {
@@ -356,6 +367,7 @@ function VideoFlow({ v }: { v: EsriVideo }) {
               </li>
             ))}
           </ol>
+          <MarkBar k={`v:${v.id}`} todo={t('أنهيت هذا الفيديو', 'I finished this video')} />
           {v.tip && <p className="warn"><b>{t('انتبه', 'Note')}:</b> {t(v.tip)}</p>}
           {v.own ? <p className="sub">{v.how === 'read' ? t('كتبنا هذه الخطوات بعد قراءة نص الفيديو كاملًا، بترتيب المتحدث. النص الآلي قد يخطئ في بعض الكلمات.', 'We wrote these after reading the video’s full transcript, in the speaker’s order. Automatic captions can get words wrong.') : v.how === 'seen' ? t('ليس للفيديو نص، فكتبنا هذه الخطوات من 12 لقطة موزعة على مدته، دون سماع الشرح. قد تفوتنا تفاصيل بين اللقطات.', 'The video has no captions, so we wrote these from 12 frames across it, without the audio. Details between frames may be missing.') : v.how === 'part' ? t('الفيديو طويل، فكتبنا هذه الخطوات من 12 مقطعًا من نصه موزعة على مدته، لا من النص كاملًا. قد تفوتنا تفاصيل بينها.', 'The video is long, so we wrote these from 12 passages of its transcript spread across it, not the whole text. Details in between may be missing.') : t('هذه خطوات الفيديو بترتيبه، أخذناها من عناوين محطاته الزمنية.', 'These are the video’s own steps in order, taken from its timed stops.')} {t('اضغط الوقت لتشاهد الخطوة. وللصورة الكاملة راجع', 'Press a time to watch that step. For the wider picture see')} <a href={`#world--task-${f.id}`}>{t('خطوات المهمة العامة', 'the general steps')}</a>.</p> : <p className="sub">{t('كتبنا هذه الخطوات للمهمة التي يشرحها الفيديو، وليست نصًا منه. اكتب بجوار كل خطوة دقيقتها في الفيديو، مثل 3:20، لتعود إليها.', 'We wrote these steps for the task the video covers; they are not a transcript. Type each step’s minute, such as 3:20, so you can return to it.')}</p>}
           {mustDo.map(([h, x]) => <div key={h.en}><h3>{t(h)}</h3><p>{t(x)}</p></div>)}

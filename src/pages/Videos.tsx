@@ -3,6 +3,7 @@ import { VideoRow } from '../components/bits'
 import { useApp } from '../lib/app'
 import { levels, topics, videos } from '../lib/data'
 import { normalize } from '../lib/match'
+import { useLog } from '../lib/progress'
 import type { Level } from '../lib/types'
 
 const sorts = {
@@ -19,15 +20,16 @@ export function Videos() {
   const [level, setLevel] = useState('')
   const [only, setOnly] = useState('')
   const [sort, setSort] = useState<keyof typeof sorts>('new')
+  const log = useLog()
 
   const shown = useMemo(() => {
     const words = normalize(q).split(' ').filter(Boolean)
     return videos
       .filter((v) => (!topic || v.topic === topic) && (!level || v.level === level))
-      .filter((v) => (only === 'ar' ? v.arabic : only === 'ch' ? v.chapters.length > 0 : true))
+      .filter((v) => (only === 'left' ? !(`v:${v.id}` in log) : only === 'ar' ? v.arabic : only === 'ch' ? v.chapters.length > 0 : true))
       .filter((v) => words.every((w) => text.get(v.id)!.includes(w)))
       .sort(sorts[sort])
-  }, [q, topic, level, only, sort])
+  }, [q, topic, level, only, sort, log])
 
   /** Points a search at the chapter that answers it. */
   const chapterFor = (v: (typeof videos)[0]) => {
@@ -50,6 +52,7 @@ export function Videos() {
         </select>
         <select value={only} onChange={(e) => setOnly(e.target.value)} aria-label={t('النوع', 'Type')}>
           <option value="">{t('الكل', 'Everything')}</option>
+          <option value="left">{t('لم أنهها بعد', 'Not finished yet')}</option>
           <option value="ar">{t('عناوين عربية', 'Arabic titles')}</option>
           <option value="ch">{t('بفصول زمنية', 'With chapters')}</option>
         </select>

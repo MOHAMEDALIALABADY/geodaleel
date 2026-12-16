@@ -1,7 +1,8 @@
-import { useEffect } from 'react'
+import { useEffect, useReducer } from 'react'
 import { Player } from './components/Player'
 import { useApp, useRoute } from './lib/app'
 import { index } from './lib/data'
+import { useLog, weekly } from './lib/progress'
 import { Ai } from './pages/Ai'
 import { Analysis } from './pages/Analysis'
 import { Expert } from './pages/Expert'
@@ -9,6 +10,7 @@ import { Firms } from './pages/Firms'
 import { Home } from './pages/Home'
 import { KnowledgeMap } from './pages/KnowledgeMap'
 import { Paths } from './pages/Paths'
+import { Progress, Ring, loadGoal } from './pages/Progress'
 import { Roi } from './pages/Roi'
 import { SolutionPage, Solutions } from './pages/Solutions'
 import { Topics } from './pages/Topics'
@@ -30,11 +32,30 @@ const nav = [
   ['map', 'خريطة المعرفة', 'Knowledge map'],
   ['analysis', 'تحليل المحتوى', 'Content analysis'],
 ] as const
+/** Has its own button in the header, so it stays out of the long list of sections. */
+const mine = ['progress', 'تقدمي', 'My progress'] as const
+
+function Mine({ current }: { current: boolean }) {
+  const { t } = useApp()
+  const [, refresh] = useReducer((n: number) => n + 1, 0)
+  useEffect(() => {
+    addEventListener('goal', refresh)
+    return () => removeEventListener('goal', refresh)
+  }, [])
+  const week = weekly(useLog(), Date.now(), 1)[0].count
+  const goal = loadGoal()
+  return (
+    <a className="mine" href="#progress" aria-current={current ? 'page' : undefined} title={t(`هذا الأسبوع: ${week} من ${goal}`, `This week: ${week} of ${goal}`)}>
+      <Ring n={week} of={goal} size={22} />
+      {t(mine[1], 'Progress')}
+    </a>
+  )
+}
 
 export function App() {
   const { t, lang, setLang, num } = useApp()
   const [page, arg] = useRoute()
-  const current = nav.find(([id]) => id === page) ?? nav[0]
+  const current = page === mine[0] ? mine : nav.find(([id]) => id === page) ?? nav[0]
 
   useEffect(() => {
     document.title = `${t(current[1], current[2])} | ${t(site.name)}`
@@ -58,6 +79,7 @@ export function App() {
             </a>
           ))}
         </nav>
+        <Mine current={current === mine} />
         <button className="lang" lang={lang === 'ar' ? 'en' : 'ar'} onClick={() => setLang(lang === 'ar' ? 'en' : 'ar')}>
           {lang === 'ar' ? 'English' : 'العربية'}
         </button>
@@ -71,6 +93,7 @@ export function App() {
           : page === 'world' ? <World key={arg} id={arg} />
           : page === 'roi' ? <Roi key={arg} id={arg} />
           : page === 'paths' ? <Paths />
+          : page === 'progress' ? <Progress />
           : page === 'videos' ? <Videos />
           : page === 'map' ? <KnowledgeMap key={arg} id={arg} />
           : page === 'analysis' ? <Analysis />

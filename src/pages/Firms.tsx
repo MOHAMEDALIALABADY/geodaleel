@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { VideoRow } from '../components/bits'
+import { Badge, MarkBar, VideoRow } from '../components/bits'
 import { firms, firmTopics, places, stageNames, stageOrder, type Firm, type Source } from '../content/firms'
 import { solutions } from '../content/solutions'
 import { store, useApp } from '../lib/app'
@@ -35,7 +35,7 @@ function FirmsHome() {
       <div className="cards">
         {firms.map((f) => (
           <a key={f.id} className="card" href={`#firms--${f.id}`}>
-            <small>{t(evidence[f.evidence])}</small>
+            <small>{t(evidence[f.evidence])}<Badge k={`f:${f.id}`} /></small>
             <h3><bdi>{f.name}</bdi></h3>
             <p>{t(f.summary)}</p>
           </a>
@@ -81,6 +81,7 @@ function FirmPage({ f }: { f: Firm }) {
       <p className="crumb"><a href="#firms">{t('الشركات', 'Firms')}</a> / {t(evidence[f.evidence])}</p>
       <h1><bdi>{f.name}</bdi></h1>
       <p className="lead">{t(f.summary)}</p>
+      <MarkBar k={`f:${f.id}`} todo={t('درست مسارات هذه الشركة', 'I studied this firm’s workflows')} />
       <div className="split">
         <div>
           {f.flows.map((w) => (

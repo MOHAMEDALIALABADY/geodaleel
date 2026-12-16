@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'react'
-import { Chain, ProblemSearch, SolutionCard, VideoRow } from '../components/bits'
+import { Chain, MarkBar, ProblemSearch, SolutionCard, VideoRow } from '../components/bits'
 import { depth } from '../content/depth'
 import { solutions, teams, type Team } from '../content/solutions'
 import { store, useApp } from '../lib/app'
@@ -53,6 +53,7 @@ export function SolutionPage({ id }: { id: string }) {
       <h1>{t(s.title)}</h1>
       <p className="lead">{t(s.summary)}</p>
       <Chain tools={s.tools} />
+      <MarkBar k={`s:${s.id}`} todo={t('طبّقت هذا الحل', 'I applied this solution')} />
       <div className="split">
         <div>
           <h2>{t('خطوات التنفيذ', 'Steps')}</h2>

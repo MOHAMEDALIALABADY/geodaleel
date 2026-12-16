@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
+import { MarkBar } from './bits'
 import { sandboxed, useApp } from '../lib/app'
 import { byId, clock, entityById, levels } from '../lib/data'
 
@@ -51,6 +52,7 @@ export function Player() {
               {t('افتح في يوتيوب', 'Open on YouTube')}
             </a>
           </p>
+          <MarkBar k={`v:${video.id}`} todo={t('أنهيت هذا الفيديو', 'I finished this video')} />
           <ul className="tags">
             {Object.keys(video.tags).map((id) => (
               <li key={id}>

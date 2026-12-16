@@ -57,7 +57,8 @@ export interface Progress { done: number[]; at: Record<string, number>; note: st
 export type AllProgress = Record<string, Progress>
 export const blank: Progress = { done: [], at: {}, note: '' }
 export const loadProgress = () => store.get<AllProgress>('world', {})
-export const isDone = (v: EsriVideo, all: AllProgress) => (all[v.id]?.done.length ?? 0) >= stepsOf(v).length
+/** Every step ticked. Whether the video counts as finished is in progress.ts, since it can also be marked directly. */
+export const isComplete = (v: EsriVideo, all: AllProgress) => (all[v.id]?.done.length ?? 0) >= stepsOf(v).length
 
 /** "1:05", "01:02:03" or "90" to seconds. Undefined when it is not a time. */
 export function parseTime(text: string): number | undefined {

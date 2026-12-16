@@ -1,43 +1,32 @@
-import { useState } from 'react'
 import { VideoRow } from '../components/bits'
 import { paths, type Path } from '../content/paths'
-import { store, useApp } from '../lib/app'
+import { useApp } from '../lib/app'
 import { levels, pick } from '../lib/data'
-
-function useProgress() {
-  const [done, setDone] = useState<string[]>(() => store.get('done', []))
-  const toggle = (id: string) => {
-    const next = done.includes(id) ? done.filter((x) => x !== id) : [...done, id]
-    setDone(next)
-    store.set('done', next)
-  }
-  return { done, toggle }
-}
+import { useLog } from '../lib/progress'
 
 export function Paths() {
   const { t } = useApp()
-  const progress = useProgress()
   return (
     <>
       <h1>{t('مسارات التعلّم', 'Learning paths')}</h1>
       <p className="lead">{t('اختر المسار حسب هدفك. علّم الدرس بعد إنهائه، ويُحفظ تقدمك على هذا الجهاز.', 'Choose a path by goal. Mark lessons as you finish; progress is kept on this device.')}</p>
-      <div className="paths">{paths.map((p) => <PathCard key={p.id} p={p} {...progress} />)}</div>
+      <div className="paths">{paths.map((p) => <PathCard key={p.id} p={p} />)}</div>
     </>
   )
 }
 
 /** One path on its own, for pages about a single subject. Shares progress with the Paths page. */
 export function SinglePath({ id }: { id: string }) {
-  const progress = useProgress()
-  return <div className="paths"><PathCard p={paths.find((p) => p.id === id)!} {...progress} /></div>
+  return <div className="paths"><PathCard p={paths.find((p) => p.id === id)!} /></div>
 }
 
-function PathCard({ p, done, toggle }: { p: Path; done: string[]; toggle: (id: string) => void }) {
+function PathCard({ p }: { p: Path }) {
+  const log = useLog()
   const { t, num } = useApp()
   const list = pick(p.videos)
-  const n = list.filter((v) => done.includes(v.id)).length
+  const n = list.filter((v) => `v:${v.id}` in log).length
   return (
-    <details className="path">
+    <details className="path" id={`path-${p.id}`}>
       <summary>
         <span>
           <small>{t(levels[p.level])} · {num(Math.round(list.reduce((s, v) => s + v.seconds, 0) / 60))} {t('دقيقة', 'min')}</small>
@@ -51,10 +40,7 @@ function PathCard({ p, done, toggle }: { p: Path; done: string[]; toggle: (id: s
       </summary>
       <ol>
         {list.map((v) => (
-          <li key={v.id}>
-            <input type="checkbox" checked={done.includes(v.id)} onChange={() => toggle(v.id)} aria-label={t(`أنهيت: ${v.title}`, `Finished: ${v.title}`)} />
-            <VideoRow video={v} />
-          </li>
+          <li key={v.id}><VideoRow video={v} /></li>
         ))}
       </ol>
     </details>
