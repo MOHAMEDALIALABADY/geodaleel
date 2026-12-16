@@ -4006,3 +4006,60 @@
 5421|اجمع آراء السكان على الخريطة.|Collect residents’ wishes on the map.
 5932|قرر: خادم خاص أم مستأجر.|Decide: own server or rented.
 !قائمة مشاكل البيانات عند الدقيقة 48 تصلح قائمة فحص لأي بيانات تستلمها.|The data-fault list at minute 48 works as a checklist for any data you receive.
+@ZTHkoFjx-Qk|read
+1082|المثال الأول: اطلب من مساعد Survey123 نموذج بلاغ عن الأشجار الخطرة في الرياض.|First case: ask the Survey123 assistant for a report form on dangerous trees in Riyadh.
+1118|أجب عن أسئلة المساعد، ثم اطلب إضافة أنواع الأشجار المحلية.|Answer the assistant’s questions, then ask it to add local tree types.
+1951|اعرف خطوات GeoAI الأربع: عينات، تصدير، تدريب، تطبيق.|Know the four GeoAI steps: samples, export, train, apply.
+2191|ابحث أولًا عن نموذج جاهز: لدى Esri السعودية خمسة مدربة على بيانات محلية.|First look for a ready model: Esri Saudi Arabia has five trained on local data.
+2457|في Pro ارسم العينات، واستخدم Auto Detect لتسريع الرسم.|In Pro draw samples, using Auto Detect to go faster.
+2514|صدّر العينات بصيغة تناسب المهمة.|Export samples in a format that fits the task.
+2551|شغّل Train Deep Learning Model وأوقفه آليًا إذا لم يتحسن.|Run Train Deep Learning Model and let it stop when it no longer improves.
+2616|طبّق Classify Pixels على منطقة أخرى.|Apply Classify Pixels to another area.
+2653|حوّل النتيجة من راستر إلى مضلعات.|Turn the raster result into polygons.
+2739|للفريق الكبير: أنشئ مشروع عينات على الويب وقسّم المنطقة مربعات.|For a large team: create a web labelling project and split the area into tiles.
+2884|راجع العينات واعتمدها قبل التصدير.|Review and approve samples before export.
+3205|افحص تقرير النموذج قبل أن تعتمد عليه.|Check the model’s report before relying on it.
+3264|جرّب Text SAM: اكتب «سيارات حمراء» فيحددها.|Try Text SAM: type “red cars” and it finds them.
+3745|إذا ضعفت النتيجة أكمل تدريب النموذج بعينات قليلة من منطقتك.|If results are weak, tune the model with a few local samples.
+!بالعربية ومن السعودية، وهو أفضل بداية لك في GeoAI. ذكر المحاضر أن 20 صورة محلية فقط حسّنت نموذجه كثيرًا.|In Arabic and from Saudi Arabia: the best start in GeoAI. The speaker says just 20 local images greatly improved his model.
+@ysxBD0xDBw0|seen
+52|حدد المستفيدين: موظف وفني وزائر وإدارة.|Identify the users: staff, technician, visitor, management.
+85|ابحث عن شخص أو غرفة داخل المبنى.|Search for a person or room in the building.
+118|افتح بيانات المكتب من الخريطة.|Open the office’s details on the map.
+183|راجع مواعيدك من تطبيق الجوال.|Check your calendar in the mobile app.
+216|أرسل بلاغ عطل، ومعه رقم الموقع واسم المبنى والدور.|Send a fault report that carries the location, building and floor.
+249|اكتب الوصف وأرفق صورة ثم أرسل.|Write the description, attach a photo and submit.
+281|ارسم الطريق من مبنى إلى آخر.|Get directions from one building to another.
+314|تابع نسبة إشغال المكاتب على لوحة.|Follow office occupancy on a dashboard.
+347|اعرض استخدام الغرف ثلاثي الأبعاد.|View room use in 3D.
+!فكرة مفيدة: البلاغ يُفتح من العنصر نفسه فيصل ومعه موقعه ورقمه.|A useful idea: the report opens from the asset itself, so it arrives with its location and number.
+@iINb7sTfx24|part
+1232|فعّل Information Banner واكتب رسالة لكل المؤسسة.|Turn on the information banner and write a message to the whole organisation.
+1640|رتب النافذة المنبثقة وأضف إليها صورة أو مخططًا.|Arrange the pop-up and add an image or chart.
+1700|اجمع الطبقات المتشابهة في Group Layer.|Put related layers in a group layer.
+2043|استخدم Blend Mode بوضع Multiply بدل الشفافية.|Use Multiply blending instead of transparency.
+2444|ابنِ طرقك الخاصة في Navigator للمناطق البعيدة.|Build your own routes in Navigator for remote areas.
+2851|جهّز أزرار QuickCapture للرصد السريع.|Set up QuickCapture buttons for fast recording.
+3253|في Field Maps ارسم ملاحظة على الخريطة وشاركها.|In Field Maps draw a note on the map and share it.
+3663|في اللوحة احسب القيم غير الفارغة فقط.|On a dashboard count only non-empty values.
+5272|في Experience Builder اربط القائمة بالخريطة: تكبير وتصفية.|In Experience Builder link list and map: zoom and filter.
+6487|عرّف البيانات الحية: الإحداثيات والوقت ورقم المسار.|Define live data: coordinates, time and track ID.
+11333|في Urban أنشئ سيناريو وغيّر استخدام القطع.|In Urban create a scenario and change parcel use.
+13754|قاعدة GeoAI: ما تراه العين في ثانيتين يمكن للنموذج كشفه.|A GeoAI rule: what the eye sees in two seconds, a model can detect.
+!لقاء من 4 ساعات عام 2021، قرأت 36 مقطعًا منه. بعض ما وُصف بأنه جديد تغيّر اسمه، فـAnalytics for IoT أصبح Velocity.|A four-hour 2021 session; we read 36 passages. Some “new” items have new names: Analytics for IoT is now Velocity.
+@kPQmT2pGhEI|part
+1089|اضبط منطقة التحليل على مستوى الخريطة مرة واحدة.|Set the analysis extent once, at map level.
+1447|احسب الظل لكل مربع سكني ثم اربط الجدول بـJoin Features.|Get tree cover per city block, then link the table with Join Features.
+1801|صفِّ البيانات قبل التحليل لتوفير النقاط.|Filter data before analysis to save credits.
+2509|افتح ModelBuilder من Map Viewer واربط الأدوات.|Open ModelBuilder in Map Viewer and chain tools.
+2868|أعد التشغيل: لا ينفذ إلا الخطوات التي تغيرت.|Rerun: only the changed steps execute.
+4288|لا تستبدل قاعدة بياناتك بـData Store، فلكل منهما دور.|Do not replace your database with Data Store; each has its role.
+5003|جهّز موقع تعافٍ في مدينة ثانية بالترخيص نفسه.|Prepare a recovery site in a second city on the same licence.
+6067|قبل Kubernetes تأكد من موزع الأحمال والتخزين.|Before Kubernetes check the load balancer and storage.
+7488|خطط لنقل تراخيص ArcMap إلى أنواع المستخدمين.|Plan the move from ArcMap licences to user types.
+8200|أنشئ Feed وحدد منطقته.|Create a feed and set its extent.
+8559|ادمج مصدرين للمركبات ثم صفِّ ما دخل المنطقة الحارة.|Merge two vehicle sources, then filter those in the hot area.
+9632|سجّل الدخول والخروج من منطقة التنبيه في طبقتين.|Record entry to and exit from the alert zone in two layers.
+12468|في Web Editor ثبّت طول الخط وزاويته أثناء الرسم.|In Web Editor fix a line’s length and angle while drawing.
+13177|عدّل عدة عناصر معًا، وحرّك العنصر مع خطوطه المتصلة.|Edit several features at once, and move one with its connected lines.
+!أربع ورش في 4 ساعات من مؤتمر 2026، قرأت 40 مقطعًا منها. ورشتا Enterprise (من 58:06) والبيانات اللحظية (من 2:09:00) هما الأهم لك.|Four workshops in four hours from the 2026 conference; we read 40 passages. The Enterprise (from 58:06) and real-time (from 2:09:00) workshops matter most here.
