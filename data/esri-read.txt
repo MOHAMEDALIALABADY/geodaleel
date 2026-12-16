@@ -2940,3 +2940,747 @@
 1907|ارسم كل العناصر داخل مربع التدريب.|Draw every object inside the training area.
 2365|أضف مناطق بلا عناصر لتقليل الأخطاء.|Add empty areas to cut false results.
 !آخر نصيحتين تحلان أغلب مشاكل التدريب.|The last two tips solve most training problems.
+@PaMNnWwPDT0|part
+285|فرّق بين المساعدات وGeoAI: الثاني يستخرج معلومات.|Tell assistants from GeoAI: the second extracts information.
+530|للمؤسسة: خادم بكرت شاشة وترخيص وتفعيل خدمة GPU.|For the enterprise: a GPU server, licence, and the GPU service turned on.
+762|ابحث عن DLPK في Living Atlas.|Search DLPK in Living Atlas.
+1023|اقرأ حدود النموذج: أين دُرّب وبأي دقة.|Read the model’s limits: where and at what resolution it was trained.
+1262|ارسم كل عنصر في مربع التدريب.|Draw every feature in the training tile.
+1475|أضف حقل الصنف ثم صدّر بصيغة TIFF.|Add a class field, then export as TIFF.
+1726|قارن قبل الضبط وبعده.|Compare before and after fine-tuning.
+2005|افحص الأخطاء لكل صنف وحده.|Check errors class by class.
+2443|اسأل: هل تخرج صورك إلى الإنترنت مع هذا النموذج؟|Ask whether this model sends your images outside.
+2683|للفحص من الصور المائلة استخدم نموذج رؤية ولغة.|For inspection from oblique photos use a vision-language model.
+!سؤال خروج الصور مهم جدًا للجهات الحكومية.|Whether images leave your network matters greatly for government bodies.
+@OtE8AT9ihWw|part
+633|اعرف قدرات الصور: إدارة وعرض وتحليل ومحتوى.|Know imagery abilities: manage, show, analyse, content.
+877|اجمع الصور في مجموعة واحدة.|Gather images in one collection.
+1069|للكميات الكبيرة استخدم Raster Analytics.|For large sets use raster analytics.
+1283|افهم الفرق: ذكاء اصطناعي، ثم تعلم آلي، ثم عميق.|Understand AI, machine learning, then deep learning.
+1696|المثال: عدّ أشجار النخيل وصحتها.|The example: count palm trees and their health.
+1943|اجمع العينات من مناطق مختلفة.|Collect samples from different areas.
+2162|درّب النموذج ثم اكشف الأشجار.|Train, then detect the trees.
+2435|صدّر العينات مربعات صغيرة.|Export samples as small tiles.
+2651|تحقق من النتيجة بنقاط ميدانية.|Check the result with field points.
+@YAf0zFx9E2c|part
+440|حمّل مكتبة رموز جاهزة وطبّقها.|Load a ready style and apply it.
+689|اربط حجم الرمز ولونه ودورانه بحقول مختلفة.|Drive symbol size, colour and rotation from different fields.
+959|رتب الرموز داخل المضلع: عشوائي أو منتظم.|Arrange symbols in polygons: random or fixed.
+1195|أنشئ حركة بلقطات متتابعة.|Make an animation with keyframes.
+1406|أضف أشجارًا ثلاثية الأبعاد من مكتبة الأنماط.|Add 3D trees from the styles.
+1736|حوّل بيانات 2D إلى مشهد 3D بالرموز.|Turn 2D data into a 3D scene with symbols.
+1923|عدّل النص مباشرة في التخطيط.|Edit text directly on the layout.
+2119|أضف مخططًا مرتبطًا بالخريطة.|Add a chart tied to the map.
+2429|اجعل المفتاح يعرض ما يظهر فقط.|Have the legend show only what is visible.
+@C0DownWXwiU|part
+296|اعرف أين تُخزَّن البيانات الضخمة.|Know where big data is stored.
+541|اعرضها بلوحة أو Insights أو Notebook.|Show it in a dashboard, Insights or a notebook.
+770|اكشف تجاوز الحد في قراءات الحساسات.|Detect sensor readings above a limit.
+1024|استخدم الأدوات الجاهزة قبل كتابة كود.|Use ready tools before writing code.
+1254|ابدأ بأدوات GeoAnalytics في Desktop.|Start with the desktop GeoAnalytics tools.
+1508|حوّل نقاط GPS إلى مسارات.|Turn GPS points into tracks.
+1753|اقرأ من مصادر متعددة دون تحويل.|Read several sources without converting.
+2223|احسب كلفة السحابة حسب عدد مرات التشغيل.|Work out cloud cost by how often you run it.
+2473|راجع جودة أسماء الشوارع قبل الاعتماد عليها.|Check street-name quality before relying on it.
+2676|افصل تعديل البيانات عن معالجتها.|Keep editing apart from processing.
+@opWCWJ43JzM|part
+591|المشكلة: الأصل الواحد موصوف في أنظمة كثيرة.|The problem: one asset described in many systems.
+830|مثال: المضخة تُنشأ في SAP ثم تنتقل إلى GIS.|Example: a pump is created in SAP then passed to GIS.
+1044|زامن التسلسل الهرمي لا السمات فقط.|Sync the hierarchy, not only attributes.
+1272|اضبط الربط بالإعداد لا بالبرمجة.|Configure the link rather than coding it.
+1495|أنشئ نقطة خدمة من الخريطة.|Create a service point from the map.
+1734|ارسم المبنى والمضخة في GIS.|Draw the building and pump in GIS.
+1986|تأكد أن النظامين متطابقان.|Check both systems match.
+2245|اربط البلاغ بالكابل الأقرب آليًا.|Link a notice to the nearest cable automatically.
+2713|حدد النظام الرئيسي لكل عملية.|Decide which system leads for each process.
+!السؤال الأهم في أي ربط بين نظام الأصول وGIS: من هو المصدر الرئيسي لكل معلومة؟|The key question in linking assets and GIS: which system owns each piece of data?
+@xmKhCD_Uyj8|part
+287|اكتب تعبير Arcade للرموز.|Write an Arcade expression for symbols.
+549|أضف نصًا يوضح معنى الرقم في التسمية.|Add words that explain the number in a label.
+848|استخدم Dictionary لتلوين الحالة في النافذة.|Use a dictionary to colour the status in the pop-up.
+1104|أوقف التعبير مبكرًا إن لم توجد نتيجة.|Stop early when nothing is found.
+1354|حدد عناصر بالتعبير في Experience Builder.|Select features by expression in Experience Builder.
+1566|احسب حقل النموذج آليًا.|Calculate a form field automatically.
+1807|صفِّ بحقل غير موجود في الطبقة.|Filter by a field the layer lacks.
+2021|تتبع الخطأ بـConsole.|Trace errors with Console.
+2503|جرّب مساعد Arcade.|Try the Arcade assistant.
+2729|تأكد من إصدار Arcade في Enterprise لديك.|Check the Arcade version in your Enterprise.
+@YsCUHGYEYpQ|part
+233|استورد ملفات S-57 إلى قاعدة البيانات.|Import S-57 files into the database.
+414|أنشئ حدود المنتجات.|Create product footprints.
+614|انشر البيانات بخدمة بحرية.|Publish through the maritime service.
+823|صدّر إصدارًا جديدًا من المخطط الإلكتروني.|Export a new electronic chart edition.
+1158|اسحب جزءًا من البيانات للتعديل.|Check out part of the data to edit.
+1402|أضف العائق من إشعار البحارة.|Add an obstruction from a notice to mariners.
+1712|أعد التعديل إلى القاعدة الرئيسية.|Check the edit back in.
+2217|شغّل أتمتة المخطط الورقي.|Run the paper chart automation.
+2456|نسّق الرموز يدويًا.|Finish the symbols by hand.
+2765|صدّر PDF وانشر الإصدار.|Export a PDF and publish the edition.
+!على ArcMap القديم. المفيد: مصدر واحد تخرج منه كل المنتجات.|On old ArcMap. The useful idea: one source feeds every product.
+@JRYNuXD-nSA|part
+258|ابدأ من صفحة StoryMaps واختر القالب.|Start at StoryMaps and pick a template.
+698|جهّز النقاط في ملف CSV من Excel.|Prepare points in a CSV from Excel.
+944|اختر التصميم: خريطة أم صورة بارزة.|Choose the layout: map or photo forward.
+1449|اسحب الصور واكتب اسمًا ووصفًا.|Drag in photos with name and caption.
+1700|أو أنشئ القصة من خريطة جاهزة.|Or build it from an existing map.
+2189|عدّل الإعدادات في أي وقت دون تغيير الرابط.|Change settings any time with the same link.
+2434|استخدم صورًا بحجم مناسب للويب.|Use web-sized photos.
+2713|راجع أعمدة الملف: اسم ووصف وإحداثيات ورابط.|Check the columns: name, text, coordinates, link.
+!بالقوالب القديمة. استخدم ArcGIS StoryMaps الآن بالفكرة نفسها.|Uses the old templates. Use ArcGIS StoryMaps now with the same idea.
+@HJua_6qa1Wg|part
+278|اجمع المشهد الثلاثي والقائمة واربطهما بالأفعال.|Put the 3D scene and a list together and link them with actions.
+509|اربط بيانات من مصادر مختلفة في تطبيق واحد.|Link data from different sources in one app.
+748|افتح Survey123 معبأ ببيانات طفاية الحريق.|Open Survey123 pre-filled with the extinguisher’s data.
+1218|اعرض نماذج BIM داخل Experience Builder.|Show BIM models in Experience Builder.
+1463|حمّل ملف IFC من التطبيق مباشرة.|Upload an IFC file from the app.
+1698|صفِّ اللوحة بمعامل في الرابط.|Filter a dashboard with a URL parameter.
+1932|اختر العنصر من الخريطة فتتحدث اللوحة.|Select on the map and the dashboard updates.
+2174|أنشئ بطاقة معلومات سكانية.|Build a demographic infographic.
+2427|اختر الموقع وزمن القيادة واعرض السكان.|Pick a site and drive time, and see the population.
+!تعبئة نموذج الصيانة من العنصر المحدد فكرة تصلح لأصول الطرق.|Pre-filling a maintenance form from the selected asset suits road assets.
+@EhFIdSVeJVw|part
+510|لخّص البيانات بجدول محوري في Excel.|Summarise data with an Excel pivot table.
+771|لوّن الخلايا فتظهر خريطة.|Colour the cells and a map appears.
+1051|كرر الفكرة على الأعاصير.|Repeat it on tornadoes.
+1286|قارن عدة خرائط صغيرة ثم حركها.|Compare small maps, then animate them.
+1509|اعرض البيانات بأكثر من طريقة.|Show the same data in several ways.
+1741|ادرس أعمال الخرائطيين الكبار.|Study the great cartographers.
+2232|لوّن السفح المضيء بالدافئ والظل بالأزرق.|Warm tones on lit slopes, blue in shade.
+2460|نزّل النمط الجاهز وطبّقه في Pro.|Download the ready style and use it in Pro.
+@7MGeccyJHQ4|part
+53|افهم معنى API بمثال المطبخ.|Understand an API through a kitchen example.
+473|اعرف الغرض: أتمتة ArcGIS Online وEnterprise.|Know its purpose: automating Online and Enterprise.
+705|جهّز إصدار Python المناسب وحسابًا.|Have the right Python version and an account.
+931|ابدأ بوحدة GIS لإدارة المحتوى.|Start with the GIS module for content.
+1163|أتمت إنشاء الخرائط ونشرها.|Automate making and publishing maps.
+1418|تعلم خلايا Notebook: كود ونص.|Learn notebook cells: code and text.
+1652|اعرض خريطة بسطر واحد.|Show a map in one line.
+2307|سجّل الدخول وابحث عن المحتوى.|Sign in and search content.
+2609|اعرف arcgis.learn للنماذج الجاهزة.|Know arcgis.learn for ready models.
+@ONGF9bVyRKE|part
+62|ابدأ بتخصيص الشريط.|Start by customising the ribbon.
+291|رتب النوافذ التي تستخدمها يوميًا.|Arrange the panes you use daily.
+567|أضف أمرًا إلى قائمة الزر الأيمن.|Add a command to the right-click menu.
+779|أنشئ قالب مشروع.|Create a project template.
+1053|أضف مجلداتك وقواعدك إلى المفضلة.|Add folders and databases to favourites.
+1284|استورد مكتبة رموز خاصة.|Import your own symbol library.
+1523|ضع أدواتك المتكررة في مجموعة واحدة.|Put repeated tools in one group.
+2032|افصل الخريطة إلى شاشة ثانية.|Move the map to a second screen.
+2504|اضبط نظام الإحداثيات الافتراضي للأدوات.|Set the default output coordinate system.
+2762|أضف الأنماط المعتمدة إلى المشروع.|Add official styles to the project.
+@NdQwzODexD8|part
+60|اعرف الطرق الثلاث: Python وModelBuilder وTasks.|Know the three: Python, ModelBuilder, tasks.
+355|جرّب Get Count في نافذة Python.|Try Get Count in the Python window.
+632|احفظ الأوامر ملفًا أو Notebook.|Save commands as a file or notebook.
+886|اسحب الأدوات إلى ModelBuilder.|Drag tools into ModelBuilder.
+1116|شغّل النموذج وتابع خطواته.|Run the model and watch each step.
+1369|حدد العناوين القريبة ثم لخّصها.|Select nearby addresses, then summarise.
+1613|غيّر المعامل وأعد التشغيل.|Change the parameter and rerun.
+1812|أنشئ Task من لوحة المصمم.|Create a task in the designer.
+2062|أضف خطوة بأداة محددة مسبقًا.|Add a step with a preset tool.
+2275|شغّل الخطوات أو تخطَّ بعضها.|Run the steps or skip some.
+!استخدم ModelBuilder لما يتكرر، وTasks لما يحتاج قرارًا بشريًا بين الخطوات.|Use ModelBuilder for repeats, and tasks where a person decides between steps.
+@mo8LgXzXVUY|part
+349|اعرف الطرق الثلاث: جاهز، أو ضبط، أو تدريب كامل.|Know three ways: ready, fine-tuned, or fully trained.
+589|جهّز كرت الشاشة والترخيص والمكتبات.|Prepare graphics card, licence and libraries.
+815|للمناطق الغائمة استخدم صور الرادار.|For cloudy areas use radar images.
+1087|اكتب cars في Text SAM ليجد السيارات.|Type cars in Text SAM to find cars.
+1315|اضبط نموذج المواقف الأمريكي على بلدك.|Tune the US parking model to your country.
+1562|اختر صيغة التصدير حسب المهمة.|Choose the export format by task.
+1794|كرر الطريقة لكشف الأعشاب.|Use the same way to find weeds.
+2026|قارن النتيجة بتحديد خبير.|Compare with an expert’s marks.
+2689|اجعل دقة الصورة مناسبة لحجم الهدف.|Match image resolution to the target size.
+@C1iMxjOeQZc|part
+328|افهم التعلم الآلي بمثال القط والجمل.|Understand machine learning: the cat and camel story.
+602|اعرف أين يوجد الذكاء في ArcGIS.|See where AI appears in ArcGIS.
+893|أمثلة: غطاء الأرض وتسرب النفط.|Examples: land cover and oil spills.
+1370|دع AutoDL يجرب عدة نماذج.|Let AutoDL try several models.
+1897|النموذج الجاهز: أداة، ثم صورة، ثم نتيجة.|A ready model: tool, image, result.
+2162|النموذج المخصص أدق لكنه أطول.|A custom model fits better but takes longer.
+2348|صدّر عينات النخيل ودرّب.|Export palm samples and train.
+2600|اكشف القوارب بـText SAM.|Find boats with Text SAM.
+2862|تحكم في الخريطة بالكلام.|Control the map by words.
+!من الإمارات: مثال النخيل يناسب بيئة الرياض.|From the UAE: the palm example suits Riyadh.
+@my4pTbe7KeY|part
+332|سمِّ النموذج من خصائصه.|Name the model in its properties.
+563|اضبط بيئة العمل للنموذج كله.|Set the environment for the whole model.
+855|استخدم المتغير %workspace% في أسماء المخرجات.|Use %workspace% in output names.
+1334|رتب العناصر آليًا.|Lay out elements automatically.
+1563|حوّل سجل الأدوات إلى نموذج بالسحب.|Drag tool history into a model.
+1840|اجمع الخطوات في مجموعات.|Group the steps.
+2343|كرر الأداة على قيم مختلفة.|Repeat a tool over different values.
+2866|افحص رسائل الخطأ واختلاف الإصدارات.|Check messages and version differences.
+!سحب السجل إلى النموذج أسرع طريقة لأتمتة ما أنجزته يدويًا.|Dragging history into a model is the fastest way to automate manual work.
+@A9bF--rdWN8|part
+51|اعرف أنواع التحليل المكاني الستة.|Know the six families of spatial analysis.
+328|ابدأ بالجمع الحسابي للشبكات.|Start with raster algebra.
+573|احصل على خريطة نعم أو لا للموقع المناسب.|Get a yes-or-no suitability map.
+847|أضف المعايير: بعد الطرق والميل والمياه.|Add criteria: roads, slope, water.
+1141|حدد عدد المناطق ومساحتها وتباعدها.|Set number, size and spacing of regions.
+1387|استكشف الجوار قبل النقاط الساخنة.|Explore neighbourhoods before hot spots.
+1608|اقرأ قيمة p لمعرفة الدلالة.|Read the p-value for significance.
+2056|استوفِ القيم ثلاثيًا بـIDW.|Interpolate in 3D with IDW.
+2282|زد كثافة العينات في المنطقة المهمة.|Sample more densely in the key area.
+2565|أنشئ طبقة Voxel للعمق.|Create a voxel layer for depth.
+@1Zack6u9NQQ|part
+318|اعرف أن المعالج مبني على Pix4D.|Know the engine is built on Pix4D.
+502|اعرف النواتج: صورة وسطوح ونقاط ونموذج.|Know the outputs: image, surfaces, points, mesh.
+659|شارك النموذج برابط.|Share the model with a link.
+865|شغّل عدة مشاريع بالتتابع ليلًا.|Batch several projects overnight.
+1079|اضبط خيارات القالب قبل المعالجة.|Set template options before processing.
+1283|فرّق بين نموذج السطح ونموذج الأرض.|Tell surface model from terrain model.
+1525|راجع تقرير الجودة بعد الخطوة الأولى.|Read the quality report after step one.
+1985|افحص سحابة النقاط بالشدة والعوائد.|Inspect the cloud by intensity and returns.
+2252|استخدم نقاط ضبط لتثبيت الموقع.|Use control points for position.
+@vk77sJdGyjY|part
+350|ابدأ بسيناريو: إعصار يتحرك.|Start with a case: a moving hurricane.
+589|طابق مخطط البيانات ثم أثرِها من طبقة أخرى.|Map the schema, then enrich from another layer.
+855|احذف السجلات الأقدم من ست ساعات.|Delete records older than six hours.
+1377|مثال ثانٍ: حساسات منسوب المياه.|Second case: water level sensors.
+1640|صنّف المنسوب إلى درجات.|Class the level into stages.
+1896|اربط الجدول بالموقع بعلاقة.|Relate the table to the location.
+2158|أرسل الفرق مع مراعاة الطرق المغلقة.|Send crews around closed roads.
+2664|أثرِ البيانات من ملف.|Enrich from a file.
+2942|تابع المهام التي لم تُسند بعد.|Track jobs not yet assigned.
+!مثال منسوب المياه قريب من مراقبة مصائد السيول بالحساسات.|The water-level case is close to watching storm drains with sensors.
+@KP1HMa24LEM|part
+43|اعرف الأقسام الخمسة للصور.|Know the five parts of imagery.
+330|قدّر حجم الصور: تيرابايت لا ميغابايت.|Plan for terabytes, not megabytes.
+567|اجمعها في Mosaic Dataset دون نسخ.|Combine them in a mosaic dataset without copying.
+848|خزّن الصور مربعات وأهرامات لتسرع.|Store tiles and pyramids for speed.
+1079|اختر طريقة الوصول: مربعات جاهزة أم حية.|Choose access: cached tiles or dynamic.
+1893|اتبع التسلسل: عينات، تدريب، كشف.|Follow: label, train, detect.
+2176|استخدمه لحصر المباني المتضررة.|Use it to count damaged buildings.
+2399|اعرض النتيجة في لوحة للإدارة.|Show results on a dashboard.
+2685|اختر النشر: Pro، أم Enterprise، أم Online.|Choose where: Pro, Enterprise or Online.
+@3ltWVlUrPm8|part
+385|ابدأ بالنظر: رؤية الطبقات معًا تحليل.|Start by looking: seeing layers together is analysis.
+636|حلل في Map Viewer من المتصفح.|Analyse in Map Viewer.
+953|لخّص النتيجة في لوحة تفاعلية.|Summarise in an interactive dashboard.
+1187|ابحث عن العقارات التي يقطعها مسار.|Find properties crossed by a trail.
+1453|في Pro جهّز الحدود والارتفاعات.|In Pro prepare boundary and heights.
+1494|احسب المسافة التراكمية لأبعد نقطة.|Use distance accumulation for the remotest point.
+1728|اجمع الخطوات في نموذج.|Put the steps in a model.
+1989|اعرف أنواعًا أخرى: مسارات ومناطق خدمة.|Know others: routes and service areas.
+2548|انتبه: Online يستهلك نقاطًا وEnterprise لا.|Note: Online uses credits, Enterprise does not.
+@Y2YnF_XklM0|part
+322|اعرف ما يميز Pro: متعدد المعالجة وشريط متغير.|Know what sets Pro apart: many cores and a changing ribbon.
+589|أنشئ قالبًا يرسم السياج وأعمدته معًا.|Make a template that draws fence and posts together.
+1123|أنتج سلسلة خرائط لكل بلدية.|Produce a map series per municipality.
+1406|اكتب تعبير Arcade للتسمية والتلوين.|Write Arcade for labels and colour.
+1640|ضع مخططًا على التخطيط.|Put a chart on the layout.
+1934|حلل ثم انشر الطبقة.|Analyse, then publish the layer.
+2209|استخدم قواعد السمات لضبط الإدخال.|Use attribute rules to control entry.
+2753|حرر بلا اتصال ثم زامن.|Edit offline, then sync.
+3044|امنع الرسم خارج الحدود بقاعدة.|Block drawing outside the boundary with a rule.
+@t1kjKgnqfKE|part
+288|ابدأ بالتحدي: جفاف وحرائق.|Start with the challenge: drought and fires.
+535|حدد الاختناق: تقرير يأخذ أسبوعين.|Find the bottleneck: a report that takes two weeks.
+1103|اعرف نماذج Living Atlas الجاهزة.|Know the ready Living Atlas models.
+1667|ادمج حدود الحقول مع صحة النبات.|Combine field limits with plant health.
+1924|اطلب من مساعد Survey123 بناء النموذج.|Ask the Survey123 assistant to build the form.
+2228|أنشئ تطبيق Data Explorer للسؤال بالكلام.|Create a Data Explorer app to ask in words.
+2532|أعطِ الوكيل معرفة وإجراءات جهتك.|Give the agent your own procedures.
+3051|اطلب منه إظهار خطواته ومصادره.|Have it show steps and sources.
+@jvzLf1zsEWw|part
+468|الشريط يعرض ما يناسب الطبقة المحددة.|The ribbon shows what suits the layer.
+736|بدّل بين 2D و3D فتتغير الأدوات.|Switch 2D and 3D and tools change.
+1012|أنشئ قالب مشروع للفريق.|Make a project template for the team.
+1272|اتبع Task لإضافة مبنى خطوة بخطوة.|Follow a task to add a building.
+1533|استورد مشروع ArcMap.|Import an ArcMap project.
+1783|أضف خريطة وغيّر الخلفية.|Add a map and change the basemap.
+2120|ارسم مبنى مع Snapping.|Draw a building with snapping.
+2486|اربط العرضين 2D و3D.|Link the 2D and 3D views.
+2776|أنشئ خطوط الرؤية لتحليل ما يُرى.|Construct sight lines to test visibility.
+@mkLrva7DUNU|part
+342|افهم التوأم الرقمي: صورة حية للواقع على الخريطة.|Understand the digital twin: the real world mirrored in GIS.
+608|اعرف المدخلات: درون وجوي وقمر صناعي وليدار.|Know the inputs: drone, aerial, satellite, lidar.
+896|اختر True Ortho لاستخراج المباني بدقة.|Choose a true ortho to extract buildings accurately.
+1175|Site Scan: خطط الطيران ثم عالج في السحابة.|Site Scan: plan the flight, then process in the cloud.
+1471|قِس المساحة ومقطع الارتفاع على النموذج.|Measure area and elevation profile on the model.
+1733|Drone2Map: أنشئ المشروع وحدد المنتجات.|Drone2Map: create a project and pick products.
+2035|ArcGIS Reality في Pro: لكل مصادر الصور.|ArcGIS Reality in Pro: for every image source.
+2603|راجع الشبكة ثلاثية الأبعاد وشغّل محاكاة عليها.|Review the 3D mesh and run simulations on it.
+2890|Reality Studio: للمدن والمساحات الكبيرة.|Reality Studio: for cities and large areas.
+!اختر حسب الحجم: موقع واحد Drone2Map أو Site Scan، ومدينة كاملة Reality Studio.|Choose by size: one site, Drone2Map or Site Scan; a whole city, Reality Studio.
+@om0JahVChCc|part
+330|ابدأ من ArcGIS Solutions: أكثر من 150 حلًا جاهزًا.|Start from ArcGIS Solutions: over 150 ready solutions.
+627|رتب العمل على مراحل إدارة الطوارئ.|Arrange work by the stages of emergency management.
+1038|لاحظ الأدوات معًا: لوحة وSurvey123 وQuickCapture وField Maps.|See the tools together: dashboard, Survey123, QuickCapture, Field Maps.
+1195|انشر حل تقييم الأضرار بضغطة زر.|Deploy the damage assessment solution with a click.
+1456|أدخل اتجاه الرياح وسرعتها لتقدير نطاق الحريق.|Enter wind direction and speed to estimate the fire’s reach.
+1752|افتح موقع Hub ليبلّغ الناس.|Open a Hub site so the public can report.
+2020|تابع الأضرار والشدة على اللوحة.|Follow damage and severity on the dashboard.
+2300|افتح مهمة الفحص من رابط في Field Maps.|Open the inspection from a link in Field Maps.
+2602|لمحاكاة الفيضان جهّز نموذج ارتفاعات أولًا.|For flood simulation, prepare an elevation model first.
+2866|جرّب عمقًا مختلفًا وشاهد المناطق المتأثرة.|Try another depth and see the affected areas.
+!حل تأثير الفيضان الجاهز مفيد قبل موسم الأمطار: ارتفاعات ثم عمق ثم المباني والطرق المتأثرة.|The ready flood-impact solution helps before the rainy season: elevation, depth, then affected buildings and roads.
+@6zLzq-7eLME|part
+50|افهم خدمة الويب: بيانات تُطلب عبر الشبكة.|Understand a web service: data requested over the network.
+337|Feature Service للتحرير، وMap Service للعرض.|Feature service for editing, map service for viewing.
+616|اعرف WFS: طلب العناصر بشروط.|Know WFS: request features with conditions.
+898|استخدم خدمة الفهرس للبحث بالبيانات الوصفية.|Use a catalogue service to search metadata.
+1201|انشر الراستر خدمة صور.|Publish a raster as an image service.
+1488|راجع أنواع الملفات التي يمكن استضافتها.|Check which file types can be hosted.
+1750|ارفع الملف مع خيار إنشاء طبقة مستضافة.|Upload the file and choose to create a hosted layer.
+2052|ملف بلا إحداثيات يصبح جدولًا لا طبقة.|A file without coordinates becomes a table, not a layer.
+2333|اختر نوع الخريطة الموضوعية المناسب.|Pick the right thematic map.
+2886|طبّق الألوان لتعطي البيانات معنى.|Apply colour to give the data meaning.
+@956vNypziz0|part
+335|قرر أين تنشر: Online أم Enterprise.|Decide where to publish: Online or Enterprise.
+616|اعرف طرق الإنشاء: Pro، أو قالب، أو رفع ملف.|Know the ways: Pro, a template, or a file upload.
+917|افصل الطبقات في خدمات مستقلة عند الحاجة.|Split layers into separate services when useful.
+1187|فعّل بيانات GPS وقيم Z إن احتجتها في الميدان.|Enable GPS metadata and Z values for field use.
+1491|أنشئ View يخفي الحقول عن العامة.|Make a view that hides fields from the public.
+1762|اختر خدمة صور ديناميكية للتحليل.|Choose a dynamic image service for analysis.
+2046|اعرف قيد المشاركة للصور الديناميكية في Online.|Know the sharing limit on dynamic imagery in Online.
+2330|أنشئ بلاطات متجهة للعرض السريع.|Create vector tiles for fast display.
+2631|قبل النشر للعامة أوقف التحرير والمزامنة.|Before going public, turn off editing and sync.
+2913|حدّث البيانات دون تغيير الرابط: أضف أو حدّث أو استبدل.|Update without a new link: append, update or overwrite.
+!خطوة مهمة لأي خريطة عامة: View بحقول محددة، وتحرير مغلق، ومدة تخزين مؤقت أطول.|Key for any public map: a view with chosen fields, editing off, and longer caching.
+@uuFGKDBAe6M|part
+338|اختر ألوانًا متباينة من دائرة الألوان.|Choose contrasting colours from the colour wheel.
+355|استعن بـColorBrewer للتدرج.|Use ColorBrewer for ramps.
+617|رتب الأهمية البصرية: الموضوع أولًا ثم المرجع.|Set visual hierarchy: subject first, reference after.
+909|غيّر حجم الرموز والتسميات حسب المقياس.|Vary symbol and label size by scale.
+1188|صفِّ الطبقة بـDefinition Query.|Filter the layer with a definition query.
+1479|بعثر النقاط المتراكبة بصريًا دون تغيير البيانات.|Spread overlapping points visually without changing data.
+1766|انشر الأنماط لتظهر في Map Viewer.|Publish styles so they appear in Map Viewer.
+2045|أنتج سلسلة خرائط من تخطيط واحد.|Produce a map series from one layout.
+2635|امزج الطبقة مع ظل التضاريس بـBlending.|Blend a layer with the hillshade.
+2904|اجمع بلاطات الارتفاع وطبّق دوال الراستر.|Combine elevation tiles and apply raster functions.
+3189|عدّل نمط الخلفية المتجهة.|Change the vector basemap style.
+@QUl8dq5cuWU|part
+352|اعرف أنواع المستخدمين قبل الشراء.|Know user types before buying.
+626|ارسم التدفق: تخطيط، ثم تنقل، ثم جمع، ثم متابعة.|Draw the flow: plan, navigate, collect, monitor.
+910|في الموقع: اعرض الطبقات واقرأ بيانات القطعة.|On site: view layers and read the parcel’s data.
+1198|اربط Survey123 بخدمات أخرى مثل التوقيع.|Link Survey123 with other services such as signing.
+1501|ادرس حالة هيئة بيئية تغطي دولة كاملة.|Study an environmental agency covering a whole country.
+1789|تابع انتهاء طفايات الحريق وارسم طريق استبدالها.|Track extinguisher expiry and route the replacement.
+2061|اتبع مسارات تعلم مرتبة من الأساسي.|Follow learning paths from the basics.
+2346|داخل المباني تحتاج دقة موقع أعلى.|Indoors you need finer positioning.
+2928|Survey123 لإدخال جديد، وField Maps لتحديث موجود.|Survey123 for new entries, Field Maps to update existing ones.
+@6Pv25Zb1FXc|part
+341|اعرف لماذا الرادار: يعمل ليلًا ومع الغيوم.|Know why radar: it works at night and through cloud.
+624|عالج الصورة أولًا: محاذاة وإزالة تشويش.|Pre-process first: co-registration and speckle filter.
+1203|ميّز أنواع خزانات النفط وقدّر محتواها.|Tell oil tank types apart and estimate their contents.
+1486|حدد المناطق المغمورة بالماء.|Map flooded areas.
+1772|استخدم Coherence لمعرفة ما جرفه السيل.|Use coherence to find what was washed away.
+1794|افهم الصورة: سعة وطور.|Understand the image: amplitude and phase.
+2061|حوّل الطور إلى ارتفاع.|Turn phase into height.
+2370|قِس هبوط المنحدر بالمليمتر.|Measure slope movement in millimetres.
+2929|اكشف السفن وتسرب النفط.|Detect ships and oil spills.
+3230|اختر الأداة حسب الهدف: تغير سطح أم هبوط.|Pick the tool by aim: surface change or deformation.
+!قياس الهبوط من الرادار يفيد متابعة الطرق والجسور. بيانات Sentinel-1 مجانية لكن SARscape مرخص.|Radar deformation helps watch roads and bridges. Sentinel-1 data is free, but SARscape is licensed.
+@3voyyopbhrc|part
+340|اعرف الفائدة: حساب واحد وأمان الجهة نفسه.|Know the gain: one account and your organisation’s own security.
+637|قرر قبل البدء: مؤسسة جديدة أم الحالية.|Decide first: a new organisation or the current one.
+653|اجعل خبير الدخول الموحد مخولًا بفتح بلاغات الدعم.|Let the sign-on expert open support cases.
+929|راجع الأخطاء الشائعة عند فريق الدعم.|Review the faults support sees most.
+1234|اختر إعدادات الأمان مع فريق تقنية المعلومات.|Choose security settings with your IT team.
+1820|قدّر وقت النقل والوقت الفني كلًا على حدة.|Estimate migration and technical time separately.
+2120|يمكن إبقاء حسابات عادية مع الدخول الموحد.|You can keep ordinary accounts beside single sign-on.
+2391|اتبع دليل Microsoft لضبط المعرّف.|Follow Microsoft’s guide to set the identifier.
+2691|انقل المحتوى بأداة أو سكربت وجرّب أولًا.|Move content with a tool or script, testing first.
+!سجّل تاريخ انتهاء شهادة SAML في التقويم، فانتهاؤها يوقف دخول الجميع.|Put the SAML certificate’s expiry in your calendar; when it lapses, sign-in stops.
+@mI5pg0xnVBo|part
+358|افهم دور النظام البلدي: قلب المعلومات.|Understand the municipal system as the information core.
+633|اعرف أجزاء السجل: موقع ومالك وقيمة.|Know the cadastre’s parts: location, owner, value.
+942|أدخل ملفات CAD واكشف التداخل والفجوات.|Bring in CAD and find overlaps and gaps.
+1235|ابدأ التوأم الرقمي من بياناتك الموجودة.|Start the digital twin from data you have.
+1518|حلل ظل المباني خلال اليوم.|Study building shadows over the day.
+1807|حدد العقارات غير المسجلة.|Find unregistered properties.
+2114|اعرض الفراغات غير المرسومة على الخريطة.|Show unmapped gaps on the map.
+2415|وجّه فريق الميدان إلى كل موقع.|Direct field staff to each site.
+2710|تابع المتأخرين في السداد على اللوحة.|Track overdue accounts on the dashboard.
+@rfF6R6-OzRU|part
+346|رتب النوافذ التي تستخدمها معًا.|Dock the panes you use together.
+655|حوّل جدول إحداثيات إلى نقاط.|Turn a coordinate table into points.
+931|اربط النقاط بالمناطق واعرض العدد بالألوان.|Join points to areas and colour by count.
+1239|ابنِ رمزًا من عدة طبقات.|Build a symbol from several layers.
+1530|احفظ ألوانك في نمط خاص.|Save your colours in your own style.
+1825|نظّف الجدول بـData Engineering قبل التحليل.|Clean the table with Data Engineering first.
+2116|غيّر حجم الصفحة مع تغيير العناصر آليًا.|Resize the page with elements scaling along.
+2396|استخدم Geodatabase بدل Shapefile.|Use a geodatabase, not shapefiles.
+2704|شارك التخطيط ملفًا مع زملائك.|Share the layout as a file.
+3274|أخفِ التبويبات التي لا تحتاجها.|Hide tabs you do not need.
+@uy-W801i5ok|part
+344|حدد: هل تحتاج بيانات لحظية فعلًا؟|Decide whether you truly need live data.
+640|مثال: تنبيه المستشفى قبل وصول الإسعاف.|Example: alert the hospital before the ambulance arrives.
+958|ابدأ بتدفق بسيط ثم زد التعقيد.|Start simple, then add complexity.
+1242|جرّب بملف نصي يحاكي نقطة متحركة.|Test with a text file that mimics a moving point.
+1540|حدد حقل المسار ثم احفظ الـFeed.|Set the track field, then save the feed.
+1834|أضف مصادر وسياجًا جغرافيًا في التحليل.|Add sources and a geofence to the analytic.
+2134|اضبط كشف الحوادث لكل مسار ومدة الانتظار.|Set incident detection per track and a time window.
+2428|شغّل التحليل وافحص السجل والطبقة الناتجة.|Start it and check the log and output layer.
+3047|خطط للانتقال من GeoEvent بلا استعجال.|Plan the move from GeoEvent without rushing.
+!عن Velocity داخل Enterprise. مهم لمن يعتمد على GeoEvent Server.|About Velocity inside Enterprise. Matters if you rely on GeoEvent Server.
+@ThWxq3aHYaU|part
+368|اعرف خصائص البيانات: موقع وسمات ووصف.|Know data’s parts: location, attributes, metadata.
+657|سجّل وأكمل البيانات الوصفية في البوابة الوطنية.|Register and fill in metadata on the national portal.
+959|ضع رابط البوابة الجغرافية في موقع البلدية.|Link the geoportal from the municipality’s site.
+1280|انتقل من المنطقة إلى البلدية بضغطة.|Go from district to municipality with a click.
+1563|تعلم من بلدية بدأت بلا خبير.|Learn from a municipality that began with no expert.
+1886|احصر الأراضي غير المسجلة لزيادة الإيراد.|List unregistered land to raise revenue.
+2181|أضف السكان والمرافق لجذب الاستثمار.|Add population and services to attract investors.
+2774|ارسم الأراضي من وثائق الجهات ثم سجّلها.|Draw land from agency records, then register it.
+@zjQhPOi35mM|part
+350|اعرف المواعيد: توقف دعم ArcMap.|Know the dates: ArcMap support ends.
+676|اعرف التغيير: ترخيص Pro بحساب مستخدم.|Know the change: Pro is licensed by named user.
+967|صنّف الموظفين: ميداني ومحلل ومتابع.|Group staff: field, analyst, viewer.
+980|اختر نوع المستخدم المناسب لكل مجموعة.|Give each group its user type.
+1282|استفد من المدة المتبقية للانتقال بهدوء.|Use the remaining term to move calmly.
+1587|اعرف المقابل: Basic يصبح Creator.|Know the match: Basic becomes Creator.
+2199|في Pro غيّر الترخيص إلى Named User وأضف رابط البوابة.|In Pro switch to Named User and add your portal address.
+2501|احسب الحسابات المرفقة مع Enterprise.|Count the accounts that come with Enterprise.
+3109|Contributor يحرر من تطبيق جاهز دون Pro.|A Contributor can edit through a ready app without Pro.
+!العنوان عن البيانات الضخمة، لكن ما قرأته في النص عن تغيير ترخيص ArcGIS Pro.|The title says big data, but the transcript I read is about the ArcGIS Pro licence change.
+@aEiKCFwjwOQ|part
+358|أضف المجلدات والخوادم إلى المفضلة.|Add folders and servers to favourites.
+682|أعد ترتيب النوافذ إذا ضاعت.|Re-dock panes if they get lost.
+973|تذكر: الأدوات تتغير حسب نوع البيانات.|Remember tools change with the data type.
+1301|افهم المنطق قبل النتيجة.|Learn the logic before the result.
+1606|رتب الرموز والأسماء بوضوح.|Tidy symbols and labels.
+1920|اربط الشفافية بقيمة الحقل.|Tie transparency to a field.
+2223|كرر الأداة من السجل بدل ملئها من جديد.|Rerun a tool from history instead of refilling it.
+2532|انتبه للطبقة المحددة قبل الضغط على الأداة.|Check the selected layer before clicking a tool.
+2851|حلل الأخطاء قبل المشاركة.|Analyse for errors before sharing.
+@GV1MPhZ2Fpg|part
+379|استورد ملف MXD من Insert ثم Import Map.|Import the MXD from Insert, then Import Map.
+699|تحكم في التحديد والالتقاط من قائمة المحتويات.|Control selection and snapping from the contents.
+1004|اجمع البيانات من مصادر مختلفة في مكان واحد.|Bring data from many sources together.
+1621|غيّر استخدام القطعة من Map Viewer.|Change a parcel’s use in Map Viewer.
+1942|حرر القطعة نفسها من Field Maps.|Edit the same parcel in Field Maps.
+2240|اطلب من المساعد إنشاء النموذج.|Ask the assistant to make the form.
+2552|استخدم صور Living Atlas بمؤشرات جاهزة.|Use Living Atlas images with ready indices.
+2863|اكشف العناصر بنموذج تعلم عميق.|Detect objects with a deep learning model.
+3199|اعرض 2D و3D جنبًا إلى جنب.|Show 2D and 3D side by side.
+@LCr0zHmUOuU|part
+66|اعرف المثالين: عدّ النخيل واستخراج المباني.|Know the two cases: palm counting and building extraction.
+677|نفّذ كل الخطوات داخل Pro: عينات وتدريب وكشف.|Do it all in Pro: samples, training, detection.
+1004|اختر عينات تمثل كل أشكال الهدف.|Choose samples that cover every form of the target.
+1303|افهم كيف تقسم الطريقة الصورة إلى خلايا.|See how the method splits the image into cells.
+1631|كرر العد كل عدة أشهر لمتابعة التغير.|Repeat the count every few months to track change.
+1946|حوّل مربعات الكشف إلى نقاط.|Turn detection boxes into points.
+2259|استخدم المباني لمعرفة توزيع السكان.|Use buildings to see where people live.
+2886|إذا اختلطت الأنواع المتشابهة فراجع العينات.|If similar types get mixed, review the samples.
+3202|راجع مواصفات الجهاز قبل التدريب.|Check computer specifications before training.
+!النص الآلي ضعيف، فكتبت الخطوات الواضحة فقط.|The captions are weak, so only the clear steps are listed.
+@Py1rYBRL8rs|part
+382|ابدأ باللوائح: ما المسموح في بلدك؟|Start with rules: what does your country allow?
+690|تأكد من شهادة التشغيل.|Check the operating certificate.
+1005|اطلب إذن الطيران عن طريق طيار معتمد.|Request flight permission through a certified pilot.
+1326|املأ سجل كل رحلة ووقّعه.|Fill in and sign a log for each flight.
+1662|اختر درون بتحديد RTK لدقة السنتيمتر.|Choose an RTK drone for centimetre accuracy.
+2610|خطط رحلة آلية بتداخل بين الصور.|Plan an automatic flight with image overlap.
+2944|افتح النتائج مباشرة في Pro.|Open the results directly in Pro.
+3243|استخرج المباني من سحابة النقاط.|Extract buildings from the point cloud.
+!اللوائح هنا لكوستاريكا. راجع متطلبات الطيران المدني في بلدك.|The rules here are for Costa Rica. Check your own civil aviation requirements.
+@WVqYj-_G4HU|part
+373|حدد الجمهور والرسالة قبل التصميم.|Set audience and message before design.
+692|اختر التفاصيل المناسبة للمقياس.|Choose detail to fit the scale.
+1034|لا تزد عن ستة أصناف في التدرج.|Keep to six classes at most.
+1357|بسّط: لا تعرض كل المضلعات على مستوى الدولة.|Simplify: do not show every polygon nationally.
+1678|حوّل النص إلى حقول رقمية.|Turn text into numeric fields.
+1998|ادمج الوحدات بـDissolve مع الإحصاء.|Dissolve units with statistics.
+2322|احسب الفرق بين تعدادين.|Calculate the change between two censuses.
+2648|خفف الألوان المشبعة.|Soften saturated colours.
+2966|اضبط حجم التسمية حسب المقياس.|Set label size by scale.
+3285|أضف العنوان والمفتاح والمقياس والمصدر.|Add title, legend, scale and source.
+3596|صدّر PDF له إحداثيات.|Export a georeferenced PDF.
+@vSYGirtGVrk|part
+391|اربط الميدان بالمكتب في دورة كاملة.|Connect field and office in one full cycle.
+700|اجمع البيانات من الجوال أو المتصفح.|Collect from phone or browser.
+1038|افتح البلاغ ونموذجه معبأ ببياناته.|Open the fault with its form pre-filled.
+1357|اكشف البلاغات المكررة في الموقع نفسه.|Spot repeat reports at one place.
+1992|حدد المشكلة: أوراق وتأخير إغلاق الطلبات.|Name the problem: paper and slow closing of orders.
+2655|اجمع متطلبات المستخدم والتقنية معًا.|Gather user and technical needs together.
+2961|حدد مدة الاستجابة حسب خطورة البلاغ.|Set response time by how serious the fault is.
+3285|خصص وقتًا كافيًا للتطوير: نحو سنة.|Allow enough time to build: about a year.
+!نموذج جيد لبلاغات الصيانة: كشف التكرار، ولون للحالة، ومهلة لكل نوع.|A good model for maintenance reports: catch repeats, colour the status, a deadline per type.
+@G2nDZN-kEZc|part
+391|اعرف المحاور: إنشاء وتحليل ومشاركة.|Know the themes: create, analyse, share.
+724|اعرف معيار I3S لطبقات المشهد.|Know the I3S standard for scene layers.
+1038|اكتب قواعد تحول القطعة إلى مبنى.|Write rules that turn a plot into a building.
+1369|اختر موقع الكاميرا بمخروط الرؤية.|Place a camera using its viewing cone.
+1695|احصل على سياق المدينة من OSM في CityEngine.|Get city context from OSM in CityEngine.
+2032|انشر الأثاث الحضري رموزًا ثلاثية الأبعاد.|Publish street furniture as 3D symbols.
+2379|انشر الشبكة ملف SLPK.|Publish the mesh as an SLPK file.
+2689|أنشئ فيديو من المشهد.|Make a video from the scene.
+3016|صفِّ المباني حسب الطابق والاستخدام.|Filter buildings by floor and use.
+!من 2017. المفاهيم صحيحة، لكن الواجهات تغيرت.|From 2017. The ideas hold, but the screens have changed.
+@jzTXN6shEdY|part
+402|ابدأ بالعمل: ما الذي يحتاجه فعلًا؟|Start with the business: what does it truly need?
+724|اكتب عدد المستخدمين وأنواعهم ومستوى الخدمة.|Write down user numbers, types and service level.
+1088|راجع موقع Well-Architected Framework.|Read the Well-Architected Framework site.
+1397|قارن القدرات بين Online وEnterprise من الجدول.|Compare Online and Enterprise in its table.
+1736|أتمت النشر بسكربت.|Automate deployment with scripts.
+2069|سجّل كل خطوة ليسهل تتبع الخطأ.|Log every step so faults can be traced.
+2410|افحص الأمان بأداة Security Advisor.|Check security with Security Advisor.
+2750|فضّل إرسال البيانات عند التغير على السحب المتكرر.|Prefer pushing on change over constant pulling.
+3103|راقب الخدمات قليلة الاستخدام.|Watch for rarely used services.
+3416|لا تشترِ توافرًا عاليًا إن لم يطلبه العمل.|Do not buy high availability the business does not need.
+!السؤال العملي: كم ساعة توقف يتحملها العمل؟ جوابه يحدد التصميم والكلفة.|The practical question: how many hours of downtime can the business bear? It sets design and cost.
+@HzrbcvvcQ5o|part
+723|اعرف نموذج LADM: ناس وأرض وحقوق.|Know the LADM model: people, land, rights.
+1082|اربط النموذج بمنصة ArcGIS.|Connect the model with ArcGIS.
+1403|حدد الفائدة: دقة أعلى وانتظار أقل.|State the gain: more accuracy, less waiting.
+1741|أنشئ القطع بخطوط ونقاط ومضلعات.|Build parcels with lines, points and polygons.
+2090|تتبع تاريخ القطعة حتى وثيقتها.|Trace a parcel’s history to its document.
+2436|اصنع Task لدمج القطع خطوة بخطوة.|Make a task to merge parcels step by step.
+2760|أدر الوحدات الرأسية أيضًا.|Manage vertical units too.
+3091|انشر نقاط الخلاف للمفتشين.|Publish problem points for inspectors.
+3428|سجّل سبب التغيير من الموقع.|Record the reason for change on site.
+@GzgLNFKiipc|part
+390|أنشئ مشروعًا فارغًا وتعرّف على الشريط.|Create a blank project and meet the ribbon.
+731|استورد مشروع ArcMap.|Import an ArcMap project.
+1091|غيّر رموز المباني.|Change the building symbols.
+1422|ارفع المباني بارتفاعها Extrude.|Extrude buildings by height.
+1778|أضف واجهات جاهزة للمباني.|Add ready facades.
+2093|اربط العرضين 2D و3D.|Link 2D and 3D views.
+2439|ارسم مع الالتقاط على الشبكة.|Draw with snapping to the grid.
+2777|انسخ البيانات قبل التحليل.|Copy the data before analysing.
+3120|اربط الحوادث بمقاطع الطريق.|Join crashes to road segments.
+3140|احسب معدل الحوادث لكل مقطع.|Calculate a crash rate per segment.
+3456|لوّن المقاطع الخطرة بالأحمر.|Colour risky segments red.
+3794|انشر النتيجة طبقة ويب.|Publish the result as a web layer.
+!المثال الأخير مناسب لعملك: نسخ، ثم ربط مكاني، ثم معدل حوادث لكل مقطع طريق.|The last example suits road work: copy, spatial join, then a crash rate per segment.
+@GZ2qU82wZCQ|part
+390|اعرف ما يُحفظ في البوابة من ملفات وتطبيقات.|Know what the portal holds: files and apps.
+741|اختر نوع المستخدم حسب الخبرة.|Choose a user type by experience.
+1103|املأ الاستبيان لتجرب Survey123.|Fill in the survey to try Survey123.
+1441|شاهد أمثلة على اللوحات.|See dashboard examples.
+1788|شارك القصة في موقعك.|Share the story on your site.
+2131|أضف طبقة النتائج إلى الخريطة.|Add the results layer to the map.
+2460|افتح كل التطبيقات من زر واحد.|Open all apps from one button.
+2804|انشر الاستبيان برابط ورمز QR.|Publish the survey with a link and QR code.
+3165|أضف طبقات من Living Atlas.|Add layers from Living Atlas.
+3493|اضغط النقطة لقراءة الإجابة.|Click a point to read the answer.
+@NORP04j_lXU|part
+396|قارن القمرين: مسح يومي بثلاثة أمتار، وتصوير عند الطلب بنصف متر.|Compare the two: daily scan at 3 m, tasked images at half a metre.
+761|اعرف النطاقات الثمانية وفائدتها.|Know the eight bands and their use.
+1433|صفِّ البحث بنوع الصورة.|Filter the search by image type.
+1786|للكميات الكبيرة استخدم Image Server.|For large volumes use Image Server.
+2121|ابحث عن الصورة وصدّرها من المتصفح.|Find and export images in the browser.
+2462|قص الصورة على منطقتك ثم قارن التغير.|Clip to your area, then measure change.
+2811|ارسم عينات المباني.|Draw building samples.
+3155|درّب Mask R-CNN بمربعات 224.|Train Mask R-CNN with 224 tiles.
+3862|تحتاج كرت شاشة بذاكرة 8 جيجابايت تقريبًا.|You need a graphics card with about 8 GB.
+@w6D7X7Y0KE8|part
+429|حدد شروط الموقع: قرب الطريق والمسافة من المركز.|Set site conditions: near the road, distance from the centre.
+768|استبعد المواقع البعيدة عن الطرق الرئيسية.|Drop sites far from main roads.
+1140|افهم الأداة: نافذة تأخذ المدخلات.|Understand a tool: a window that takes inputs.
+1482|أضف السكربت إلى Toolbox.|Add the script to a toolbox.
+1855|تحقق من المدخل قبل التشغيل، كمنع مسافة سالبة.|Check input before running, such as blocking a negative distance.
+2212|اختبر الأداة على جهازك قبل النشر.|Test the tool locally before publishing.
+2571|ثبّت القيم التي لا يحتاج المستخدم تغييرها.|Fix the values users need not change.
+2927|شغّلها من Pro أو Python أو تطبيق ويب.|Run it from Pro, Python or a web app.
+3285|اضبط مشاركة الأداة ليستطيع غيرك استخدامها.|Set sharing so others can use it.
+!النص الآلي ضعيف. الفكرة: حوّل تحليلك المتكرر إلى أداة يشغلها غير المختص.|The captions are weak. The idea: turn a repeated analysis into a tool anyone can run.
+@4HOSf1Upu28|part
+437|صنّف الصورة: تقسيم، ثم عينات، ثم فحص الدقة.|Classify: segment, sample, then check accuracy.
+797|اكشف التغير من صنف إلى صنف محدد.|Detect change from one class to another.
+1172|قلل نطاقات الصورة الطيفية بـPCA.|Reduce hyperspectral bands with PCA.
+1536|احفظ سلسلة دوال الراستر قالبًا.|Save a chain of raster functions as a template.
+1919|استخرج سطح الماء من الرادار.|Extract water from radar.
+2645|أنشئ Mosaic Dataset خطوة بخطوة.|Create a mosaic dataset step by step.
+3009|اعمل على السحابة مع الكميات الكبيرة.|Work in the cloud for large volumes.
+3380|انشر الصور من صفحة المحتوى.|Publish imagery from the content page.
+3750|طبّق قالبًا لكشف الطحالب.|Apply a template to find algae.
+4122|احسب NDVI على الخادم لا على جهازك.|Compute NDVI on the server, not your machine.
+@JytknyJeDHc|part
+437|اسأل المساعد أي سير عمل يناسبك.|Ask the assistant which workflow suits you.
+817|حلل صورة الميدان آليًا في Survey123.|Analyse the field photo automatically in Survey123.
+1189|نظّم صور الشوارع في Oriented Imagery.|Manage street photos as oriented imagery.
+1570|درّب، ثم اكشف العناصر أو صنّف البكسلات.|Train, then detect objects or classify pixels.
+1934|استخدم نموذجًا دُرّب على صور الأقمار لا الصور العادية.|Use a model trained on satellite images, not ordinary photos.
+2296|راجع مصفوفة الدقة لكل محصول.|Read the accuracy matrix per crop.
+2671|حدد الطرق المتضررة بمقارنة ما قبل الانهيار وبعده.|Find damaged roads by comparing before and after a landslide.
+3043|اربط النتائج بنموذج التفتيش الميداني.|Connect this to the field inspection form.
+3432|جرّب Location Embeddings في Pro 3.7.|Try location embeddings in Pro 3.7.
+!كشف الطرق المتضررة بمقارنة صورتين قريب من عملك بعد السيول.|Finding damaged roads from two images is close to your work after floods.
+@oRMWoWHlTpY|part
+65|جهّز Pro وإضافة Image Analyst.|Prepare Pro and Image Analyst.
+454|ثبّت مكتبات متوافقة مع إصدارك.|Install libraries that match your version.
+837|اختبر التثبيت بنموذج جاهز من Living Atlas.|Test the setup with a ready Living Atlas model.
+1209|قلل Batch Size إذا امتلأت ذاكرة كرت الشاشة.|Lower the batch size if graphics memory runs out.
+1590|ارسم مستطيلًا حول كل هدف ثم درّب.|Box each target, then train.
+1994|استخدم التعلم العميق حين تتشابه الألوان.|Use deep learning when colours look alike.
+2359|فكّر في التعرف على العنصر من صورة الجوال.|Consider recognising an object from a phone photo.
+3144|ابدأ من أمثلة Esri لمعرفة القيم المناسبة.|Begin with Esri’s examples to learn good values.
+3532|أكمل تدريب النموذج الجاهز ببياناتك.|Continue training a ready model with your data.
+4287|اعرف ترخيص الخادم قبل التوسع.|Know the server licence before scaling.
+!رسالة الذاكرة الممتلئة أشهر خطأ عند البداية، وحلها تصغير Batch Size.|An out-of-memory message is the usual first error; a smaller batch size fixes it.
+@9cQnEXs3XnY|part
+454|افهم الموضوعين: الخريطة والإرجاع المكاني.|Know the two topics: maps and georeferencing.
+849|فرّق بين الدرجات والوحدات المترية.|Tell degrees from metric units.
+1226|اعرف النظام الرسمي المعتمد في بلدك.|Know your country’s official system.
+1623|اختره برقم WKID الصحيح.|Choose it by the right WKID.
+2016|حدد نقطتي ضبط على الأقل لملف CAD.|Set at least two control points for a CAD file.
+2030|افتح Georeference واربط النقاط.|Open Georeference and match the points.
+2796|أنشئ Layout واختر حجم الورق.|Create a layout and paper size.
+3194|أضف خريطة موقع صغيرة.|Add a small locator map.
+3584|اضبط وحدات مقياس الرسم وتقسيماته.|Set scale bar units and divisions.
+@rupCaWUzd44|part
+457|اعرف المساعدات: للتوثيق وللدعم وللتنفيذ.|Know the assistants: documentation, support, action.
+862|اسأل بياناتك بالكلام في Data Explorer.|Ask your data in words with Data Explorer.
+1251|استخدم مساعد Pro لإدارة المحتوى.|Use the Pro assistant to manage content.
+1648|اكتب الطلب بلغتك: حرم حول النهر بمسافة.|Ask in your language: a buffer around the river.
+2052|اطلب من Survey123 بناء النموذج.|Ask Survey123 to build the form.
+2444|راجع المسودة وعدّل الأسئلة.|Review the draft and adjust questions.
+3232|اربط قاعدة البيانات قبل استخدام أمر الاستعلام.|Register the database before using queries.
+3645|اطلب تلوين مناطق الفيضان حسب الفئة.|Ask to colour flood areas by class.
+4032|افهم بياناتك لتكتب طلبًا صحيحًا.|Know your data to write a good request.
+4419|للأرقام اطلب شرطًا: الماء أعلى من متر.|For numbers ask a condition: water above one metre.
+@MfSgzIJwhoc|part
+479|ارسم حرم عشرة كيلومترات حول كل مركز صحي.|Buffer ten kilometres around each health centre.
+886|اربط كل قرية بالمركز الذي تفضله.|Link each village to its preferred centre.
+1317|افتح أدوات Network Analyst.|Open the Network Analyst tools.
+1737|احسب منطقة الوصول بالدقائق لا بالمسافة.|Work out reach by minutes, not distance.
+2153|ابحث عن أقرب مرفق من جدول المسارات.|Find the nearest facility from the routes table.
+2568|أضف عنصر الزمن إلى النقاط الساخنة.|Add time to the hot spots.
+2970|حدد التجمعات البعيدة عن الخدمة.|Select clusters far from service.
+3387|للبيانات الضخمة استخدم GeoAnalytics Desktop.|For big data use GeoAnalytics Desktop.
+3825|صدّر النموذج سكربت Python.|Export the model as Python.
+4238|جدول الأداة لتعمل وPro مغلق.|Schedule a tool to run while Pro is closed.
+!جدولة الأدوات من Pro توفر عليك كتابة سكربت للمهام الليلية.|Scheduling from Pro saves writing a script for nightly jobs.
+@gu-wNfd-mIM|part
+471|اعرف أن الملاحة تنتقل إلى Field Maps.|Know that navigation is moving into Field Maps.
+910|سهّل الإدخال بتعبيرات Arcade.|Ease data entry with Arcade.
+1333|اجعل التطبيق جزءًا من عمل الجهة.|Make the app part of the organisation’s process.
+1751|اعرف مشاركة الموقع: آخر نقطة أم المسار كاملًا.|Know location sharing: last point or whole track.
+2177|أرسل إشعارًا لنظام آخر عند إغلاق المهمة.|Notify another system when a task closes.
+2596|حدد المكلف أو اتركها لمن في الموقع.|Assign a person, or leave it open to the field.
+3024|أضف حالة: متوقفة مؤقتًا.|Add a status: paused.
+3445|ابنِ لوحة المتابعة بنفسك، فلا توجد واحدة جاهزة كما في Workforce.|Build your own monitoring page; none is bundled as in Workforce.
+4288|انقل الخريطة غير المتصلة إلى الأجهزة عبر المحتوى.|Deliver offline maps to devices through content.
+4710|راجع نسخة التعديلات قبل دمجها في Default.|Review the replica version before posting to default.
+!مهم لمن يستخدم Workforce: Tasks في Field Maps هي البديل.|Matters to Workforce users: tasks in Field Maps are the replacement.
+@OV7QOXJifvU|part
+907|اعرف برامج التعليم والتدريب المجانية.|Know the free education and training resources.
+1352|اربط النماذج بالمكان لا بالإحصاء وحده.|Tie models to place, not statistics alone.
+1763|حوّل الخريطة إلى وثيقة استثمار.|Turn the map into an investment document.
+1781|قارن سجل الأراضي وحالتها القانونية.|Compare the land register with legal status.
+3495|درّب الطلاب على بناء قاعدة مكانية.|Train students to build a geodatabase.
+3927|اسأل دائمًا عن مصدر البيانات.|Always ask where the data came from.
+!لقاء تجارب لا درس تطبيقي.|A meeting to share experience, not a hands-on lesson.
+@CItSAmYczAA|part
+480|حدد المشكلة: بيانات غير محدثة أو غير مترابطة.|Name the problem: stale or disconnected data.
+1339|أظهر طبقات المحولات والأعمدة والخطوط.|Show transformers, poles and lines.
+1358|صفِّ مهامك حسب القرب.|Filter your tasks by distance.
+1764|تابع الانقطاعات بالوقت والموقع.|Follow outages by time and place.
+2193|أكمل المهام وراقبها على اللوحة.|Complete tasks and watch them on the dashboard.
+2646|ابدأ من حل Electric Distribution الجاهز.|Start from the ready electric distribution solution.
+3071|حدّث الصفحة لترى تعديل الميدان.|Refresh to see the field edit.
+3498|قارن صورة ليلية بقائمة أعمدة الإنارة.|Compare a night image with the streetlight list.
+3922|تتبع الشبكة أعلى وأسفل بـUtility Network.|Trace up and down the network with Utility Network.
+4774|اربط تنبيهات SCADA بالخريطة.|Bring SCADA alarms onto the map.
+!مقارنة الصور الليلية بسجل أعمدة الإنارة فكرة مفيدة لصيانة إنارة الطرق.|Checking night images against the streetlight register helps road-lighting maintenance.
+@McHgZZ8I90I|part
+508|حدد الدقة المطلوبة: السنتيمتر يحتاج درون.|Set the accuracy: centimetres call for a drone.
+946|حدد كم مرة تحتاج تحديث الصور.|Decide how often images must be renewed.
+1388|الدرون للخطوط والأصول، والقمر للمساحات الكبيرة.|Drone for lines and assets, satellite for large areas.
+1833|اتبع: صور، ثم نقاط، ثم سطح، ثم أورثو.|Follow: images, points, surface, ortho.
+2693|اطرح سطحًا قديمًا من الجديد لحساب الحجم.|Subtract an old surface from a new one for volume.
+3157|أعطِ عينات ليستخرج الطرق والمياه.|Give samples to extract roads and water.
+4017|قِس فرق الارتفاع بين السهل والنهر.|Measure height between plain and river.
+4461|حاكِ المطر: أدخل الشدة لكل ساعة.|Simulate rain: enter intensity per hour.
+4477|شاهد أين يتجمع الماء مع الوقت.|See where water gathers over time.
+!محاكاة المطر ساعة بساعة تبين أين يتجمع الماء على الطريق. تحتاج نموذج ارتفاعات دقيقًا.|Hour-by-hour rain simulation shows where water pools on roads. It needs a precise elevation model.
+@19GadRnVbdg|part
+493|حدد ما يبحث عنه المستخدم: قطعة أو مالك.|Decide what users search: parcel or owner.
+932|خطط لأكثر من عارض حسب الجمهور.|Plan more than one viewer by audience.
+1377|حلل الخريطة وأصلح الأخطاء قبل النشر.|Analyse the map and fix errors before publishing.
+1839|اضبط مقياس ظهور الطبقات.|Set the scales where layers show.
+2268|أخفِ الحقول دون حذفها من القاعدة.|Hide fields without deleting them.
+2712|أضف البحث والتصفية والجدول.|Add search, filter and table.
+3153|أضف الشعار والألوان.|Add logo and colours.
+3576|اربط النتيجة: تكبير وتحريك وإظهار.|Link results: zoom, pan, show.
+3595|جرّب المعاينة قبل النشر.|Test in preview before publishing.
+4038|اطبع منطقة العرض ملف PDF.|Print the view to PDF.
+4473|لا تكثر الأدوات: القليل أوضح.|Do not overload with widgets: fewer is clearer.
+!وصفة كاملة لبناء عارض بيانات عام من البداية إلى الطباعة.|A full recipe for a public viewer, from start to printing.
+@KkXeiHwJar0|part
+506|اعرف ما يقدمه Pro: 3D ورموز متحركة.|Know what Pro offers: 3D and animated symbols.
+943|افهم أنواع الترخيص الثلاثة.|Understand the three licence types.
+1390|نزّل البرنامج من حسابك.|Download the software from your account.
+1817|ثبّت متطلب Microsoft .NET أولًا.|Install the Microsoft .NET requirement first.
+2273|استورد MXD، ولا يمكن الرجوع منه.|Import an MXD; there is no way back.
+3160|أنشئ المشروع وافهم محتوياته.|Create a project and learn its parts.
+3598|اختر الطبقة فتظهر تبويباتها.|Select a layer and its tabs appear.
+4044|انشر الخريطة للعرض فقط.|Publish the map for viewing only.
+@39fIL0MwKss|part
+72|افهم التوأم الرقمي: أكثر من نموذج ثلاثي الأبعاد.|A digital twin is more than a 3D model.
+582|اعرف مراحل النضج: من شكل إلى بيانات لحظية.|Know the maturity steps: from shape to live data.
+1110|اعرف النواتج: نقاط وسطح وأورثو وشبكة.|Know the outputs: points, surface, ortho, mesh.
+2154|نظّم الصور ووحّدها قبل التدريب.|Organise and standardise images before training.
+2660|شغّل المحاذاة أولًا وافحصها.|Run alignment first and check it.
+3196|ضع حدود المباني فوق الشبكة لتحديدها.|Drape footprints on the mesh to select buildings.
+3702|صنّف سحابة النقاط: أرض ومبانٍ.|Classify the cloud: ground and buildings.
+4220|احذف التشويش بحد ارتفاع مناسب.|Remove noise with a height limit.
+4761|حوّل نقاط المباني إلى راستر.|Turn building points into a raster.
+5268|عدّل الحواف بـRegularize Building Footprint.|Square the edges with Regularize Building Footprint.
+!سلسلة كاملة من صور الدرون إلى حدود مبانٍ نظيفة.|A full chain from drone images to clean building footprints.
+@svYV9EcQg9g|part
+606|اجمع الردود وافحص المواقع المفقودة.|Gather replies and check missing locations.
+1140|خصص قالب التقرير بالتعبيرات.|Customise the report template with expressions.
+1156|صفِّ الردود بالتاريخ.|Filter replies by date.
+1677|لوّن النقاط حسب الفئة.|Colour points by category.
+2223|ابدأ اللوحة من خريطة فيها الطبقات.|Start the dashboard from a map that has its layers.
+2239|احفظ الخريطة بعد كل تعديل.|Save the map after each change.
+2770|أضف محدد فئة للتصفية.|Add a category selector.
+3329|أنشئ مؤشرًا ونسّق ألوانه.|Create an indicator and style it.
+3869|أضف قائمة للتفاصيل.|Add a list for detail.
+4940|اربط التحديد بتكبير الخريطة.|Link selection to map zoom.
+5486|ضع خريطة ثانية في تبويب.|Put a second map in a tab.
+6031|للمتقدم استخدم Survey123 Connect بملف Excel.|For advanced work use Survey123 Connect with Excel.
+@_aiq-r-spSE|part
+615|تعرف على صفحات البوابة.|Meet the portal’s pages.
+1175|حدد من يحرر الطبقة.|Decide who can edit the layer.
+1710|احفظ الخريطة بعد إنشائها.|Save the map once created.
+2279|صفِّ الطبقة وأضف تأثيرات.|Filter the layer and add effects.
+2816|فرّق بين محرر الويب وConnect.|Tell the web designer from Connect.
+3388|استخدم الاختيارات بدل النص الحر.|Use choices rather than free text.
+3945|سجّل الموقع تلقائيًا وأخفِ السؤال.|Capture location automatically and hide the question.
+4496|استخدم القائمة المنسدلة إذا كثرت الخيارات.|Use a drop-down for many options.
+5053|فرّق بين اختيار واحد ومتعدد.|Know single from multiple choice.
+5610|احفظ ثم انشر النموذج.|Save, then publish the form.
+6155|فعّل مساعد Survey123 من الإضافات.|Turn on the Survey123 assistant in extensions.
+@iMtVSt_yjaU|part
+621|اجمع الأنظمة في توأم رقمي واحد.|Join the systems in one digital twin.
+1164|اعرض BIM في المشهد واللوحات.|Show BIM in scenes and dashboards.
+1744|حاكِ حركة الهواء بين المباني.|Simulate airflow between buildings.
+2291|جرّب Gaussian Splat للتفاصيل الرفيعة كالحواجز.|Try Gaussian splats for thin detail such as guard rails.
+2846|اجمع ملفات LAZ في Mosaic Dataset قابل للتحديث.|Combine LAZ files in an updatable mosaic dataset.
+3402|افحص وضوح اللوحات من منظور الشخص.|Check sign legibility from eye level.
+3961|اتصل بملفات Revit وIFC في Autodesk من Pro.|Connect to Revit and IFC in Autodesk from Pro.
+4515|افحص إسقاط IFC: ابحث عن IfcMapConversion.|Check IFC georeferencing: look for IfcMapConversion.
+5072|اختر: نموذج بسيط لمبانٍ كثيرة، أو مفصل لمبنى واحد.|Choose: simple objects for many buildings, detail for one.
+5635|أضف الخدمات الأرضية وابحث عن التعارض.|Add underground utilities and look for clashes.
+6186|اربط مستكشف الوثائق بالخريطة الصحيحة.|Connect the document explorer to the right map.
+!قبل تحميل أي IFC افتحه نصًا وابحث عن IfcMapConversion وIfcProjectedCRS. إن غابا فلن يقع في مكانه.|Before loading an IFC, open it as text and look for IfcMapConversion and IfcProjectedCRS. Without them it will not land in place.
+@UD94S_o90l8|part
+775|احفظ المشروع مع نسخة احتياطية.|Save the project with a backup.
+1485|ابحث عن الفجوات والتداخل في الطرق.|Look for gaps and overlaps in the roads.
+2200|أنشئ Topology بقاعدتين: لا تداخل ولا نهايات سائبة.|Create a topology with two rules: no overlaps, no dangles.
+2896|استخدم Feature To Line لتقسيم الخطوط.|Use Feature To Line to split lines.
+3623|ضع الطبقة داخل Feature Dataset قبل الـTopology.|Put the layer in a feature dataset before the topology.
+4314|احسب أقصر طريق واقرأ طوله.|Solve the shortest route and read its length.
+5050|أنشئ منطقة خدمة بعشرة كيلومترات.|Create a ten-kilometre service area.
+5754|حوّل المضلعات إلى راستر بحقل السكان.|Turn polygons into raster by population.
+6464|اجمع الطبقات بـWeighted Overlay.|Combine layers with Weighted Overlay.
+7191|نعّم الحدود بحذر فقد تتغير المساحة.|Smooth boundaries with care; areas may change.
+!تنظيف الطرق بالـTopology هو الخطوة التي ينساها كثيرون قبل بناء الشبكة.|Cleaning roads with a topology is the step many forget before building a network.
+@ZTm2QOmYgsk|part
+71|أنشئ مشروعًا من قالب خريطة.|Create a project from a map template.
+826|أضف أوامرك المتكررة إلى الشريط السريع.|Add frequent commands to the quick toolbar.
+1583|اضغط العنصر واقرأ بياناته.|Click a feature and read its data.
+2361|افتح القاعدة واسحب الطبقة.|Open the geodatabase and drag the layer.
+3119|اختر طريقة التصنيف وعدد الفئات.|Choose classification method and class count.
+3890|راجع السجل بعد تشغيل الأداة.|Check the history after a run.
+4650|انشر الخريطة على الويب.|Publish the map to the web.
+6176|تأكد من تطابق الأسماء قبل Join.|Check names match before a join.
+6947|أنشئ أكثر من فئة للتسمية.|Create more than one label class.
+7712|أضف سهم الشمال وعناصر الخريطة.|Add the north arrow and map elements.
+8474|اضبط الشبكة الإحداثية حول الخريطة.|Set the grid around the map.
+!خطأ الإملاء في الاسم يفشل الربط. استخدم رمزًا رقميًا بدل الاسم.|A spelling slip breaks a join. Use a numeric code instead of the name.
